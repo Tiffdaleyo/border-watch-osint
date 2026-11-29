@@ -442,6 +442,14 @@ smuggling ring appears in both Passports & Documents and Immigration.
 
 All tools are part of this site and use only the collected news and public reference lists.
 
+**Checks: where to look next** (top of the Tools menu) is a click-to-open chart for the question "I have this in front of me, where do I look next?". Main branches: Travel documents, Visas and entry rules, Flights and routes, People and companies, and Trafficking and smuggling signs. Click a branch to open it, click a source to visit it; drag to move, scroll or + and − to zoom, and use the search box to open only the matching paths. On a phone it opens as a list (the chart is one tap away). Tags: **L** official access only, **K** needs a sign-in, **$** paid, **A** the person may be able to see that you looked.
+
+*Adding a source.* The whole chart comes from one text file, `watch/tools/checks.md`. On GitHub, open that file, click the pencil (Edit), add one line under the right heading and click **Commit changes**; the site shows it within about 5 minutes. Line format: `# Name` main branch, `## Name` branch under it, `### Name` one level further, `> text` a tip, and `- Name | link | tags` a source (tags optional). Example:
+
+`- PRADO, public register of identity documents | https://www.consilium.europa.eu/prado/ | `
+
+The rules are also written at the top of the file. Do not add ship-tracking sites.
+
 | Tool | What it does |
 |---|---|
 | **Travel document check** | Type or paste the machine-readable zone (MRZ) of a passport, ID card or visa. The page reads every field and checks it against the ICAO Doc 9303 rules: check digits, real dates, known country codes and layout. It flags a birth or expiry date that cannot exist (such as 31 February) even when the check digits are correct, an expiry date before the birth date, a letter typed where only digits belong ("letter O found in the date of birth; did you mean 0?"), an expired or nearly expired document, a minor, an issuing state that differs from the nationality, a possibly truncated name and specimen documents, and lists what to check next. It works only in the browser and nothing typed is saved or sent. A passing check only means the MRZ is consistent, because forgers can calculate check digits too |
@@ -689,3 +697,4 @@ Privacy rules are in `watch/privacy.py`.
 | 2026-11-28 | New **How to read this site** page for any visitor, linked at the top of the side menu and by "New here?" under the page title. The dashboard's opening note now says a click on a bar or map bubble shows the stories behind it. |
 | 2026-11-28 | **Stricter journeys:** an interception is recorded only when the report says someone or something was stopped there, not because an airport or port is mentioned (interceptions went from 208 to 109). Origin and destination come from the opening of the article, and "nationals from X" no longer counts as an origin; older reads keep them only if the stored opening still names that country (origins went from 315 to 192), and recent ones are read again with the new rules. Cooperation news with no action reported (joining a network, signing an agreement) is now an Update (11 reports). |
 | 2026-11-28 | **Phone view:** compact side menu with Tools & settings, slimmer search, filters folded behind More filters and no longer pinned, story lists as a bottom sheet, and taller charts so legends fit. |
+| 2026-11-29 | New **Checks** tab: a click-to-open chart of where to look next (travel documents, visas, flights, people and companies, trafficking signs), drawn from one text file, `watch/tools/checks.md`, that can be edited on GitHub with one line per source. |
