@@ -160,6 +160,9 @@ def write_tools(out_dir):
             with open(path, encoding="utf-8") as f:
                 extra[name] = f.read()
     for fn in os.listdir(src):
+        if fn == "checks.md":  # the Checks tab's source list, copied as it is
+            with open(os.path.join(src, fn), encoding="utf-8") as f, open(os.path.join(dst, fn), "w", encoding="utf-8") as g:
+                g.write(f.read())
         if fn.endswith(".html"):
             with open(os.path.join(src, fn), encoding="utf-8") as f:
                 page = f.read().replace("__ICAO__", icao)

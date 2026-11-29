@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checks · Border Watch OSINT</title>
+<script src="../vendor/echarts.min.js"></script>
+<style>
+  :root { --ink:#1d2430; --muted:#5b6575; --line:#dde2ea; --bg:#f3f5f9; --panel:#fff; --navy:#13294b; --teal:#0e7490; --tip:#b54708; --off:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter,Segoe UI,Arial,sans-serif; background:var(--bg); color:var(--ink); font-size:14px; line-height:1.5; }
+  .top { background:var(--navy); color:#fff; } .top .in { max-width:1300px; margin:0 auto; padding:12px 18px; display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+  .top a { color:#cfe0ff; text-decoration:none; font-size:13px; } .top a.on { color:#fff; font-weight:600; border-bottom:2px solid #fff; padding-bottom:2px; } .top .sp { flex:1; }
+  .wrap { max-width:1300px; margin:18px auto; padding:0 18px; }
+  h1 { margin:0 0 4px; font-size:24px; color:var(--navy); } .sub { color:var(--muted); font-size:13px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-top:14px; }
+  .bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .bar input { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; min-width:240px; flex:1; max-width:380px; }
+  button { font:inherit; border:1px solid var(--line); background:#fff; border-radius:8px; padding:7px 12px; cursor:pointer; }
+  button.on { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .zoom button { width:36px; padding:7px 0; font-weight:700; }
+  #found { color:var(--muted); font-size:12.5px; }
+  #tree { height:72vh; min-height:480px; margin-top:10px; border:1px solid var(--line); border-radius:10px; background:#fbfcfe; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12.5px; color:var(--muted); margin-top:10px; }
+  .t { display:inline-block; min-width:20px; text-align:center; padding:0 5px; border-radius:6px; font-size:11px; font-weight:700; color:#fff; background:#667085; margin-right:4px; }
+  .t.L { background:#b42318; } .t.K { background:#1d4ed8; } .t.P { background:#067647; } .t.A { background:#b54708; }
+  .note { background:#fff4e5; border:1px solid #f5c27a; border-radius:10px; padding:10px 12px; font-size:13px; margin-top:12px; }
+  #list { margin-top:10px; } #list details { margin:2px 0 2px 14px; } #list > details { margin-left:0; }
+  #list summary { cursor:pointer; padding:3px 0; font-weight:600; color:var(--navy); }
+  #list ul { margin:2px 0 6px 18px; padding:0; } #list li { margin:3px 0; list-style:none; }
+  #list a { color:var(--teal); } #list .tipl { color:var(--tip); font-style:italic; }
+  #list mark { background:#fde68a; }
+  @media (max-width:720px) { #tree { height:64vh; min-height:380px; } .bar input { min-width:0; max-width:none; flex:1 1 100%; } .bar .sp { display:none; } }
+</style></head><body>
+<div class="top"><div class="in"><a href="../index.html">← Border Watch dashboard</a><span class="sp"></span>
+  <a href="checks.html" class="on">Checks</a><a href="travel-document.html">Travel document check</a><a href="visa.html">Visa requirements</a><a href="flight.html">Flight tracker</a></div></div>
+<div class="wrap">
+  <h1>Checks: where to look next</h1>
+  <div class="sub">Start from what is in front of you (a passport, a visa, a flight, a name) and open the branches to see which public sources can help confirm it.
+    Click a branch to open or close it, click a source to visit it. Drag to move around, scroll or use + and − to zoom.</div>
+  <div class="note">These are other organisations' websites; Border Watch is not connected to them and cannot vouch for what they show. Sources marked <span class="t L">L</span> are open only to officials through their own agency.</div>
+  <div class="card">
+    <div class="bar">
+      <input id="q" type="search" placeholder="Search the branches, e.g. visa, PRADO, flight">
+      <span id="found"></span>
+      <span class="sp" style="flex:1"></span>
+      <span class="zoom"><button id="zin" title="Zoom in">+</button> <button id="zout" title="Zoom out">−</button></span>
+      <button id="open">Open all</button><button id="reset">Reset</button>
+      <button id="vtree" class="on">Chart</button><button id="vlist">List</button>
+    </div>
+    <div id="tree"></div>
+    <div id="list" hidden></div>
+    <div class="legend">
+      <span><span class="t L">L</span>official access only (law enforcement or government)</span>
+      <span><span class="t K">K</span>needs a sign-in</span>
+      <span><span class="t P">$</span>paid</span>
+      <span><span class="t A">A</span>the person may be able to see that you looked</span>
+    </div>
+  </div>
+</div>
+<script>
+// The branches come from one plain text file, checks.md. The copy on GitHub is read first so that an edit shows
+// within minutes; the copy published with this page is the fallback.
+const LIVE = "https://raw.githubusercontent.com/Tiffdaleyo/border-watch-osint/main/watch/tools/checks.md";
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let ROOT, chart, zoom = 1, view = "tree";
+
+function parse(text) {
+  text = text.replace(/<!--[\s\S]*?-->/g, "");
+  const root = { name: "What is in front of you?", kind: "root", children: [] };
+  const stack = [root];
+  for (let line of text.split(/\r?\n/)) {
+    line = line.trim();
+    if (!line) continue;
+    const h = line.match(/^(#{1,4})\s+(.+)$/);
+    if (h) {
+      const depth = h[1].length, node = { name: h[2].trim(), kind: "branch", children: [] };
+      stack.length = Math.min(depth, stack.length);
+      (stack[stack.length - 1] || root).children.push(node);
+      stack.push(node);
+      continue;
+    }
+    const parent = stack[stack.length - 1];
+    if (line.startsWith(">")) { parent.children.push({ name: line.slice(1).trim(), kind: "tip" }); continue; }
+    if (line.startsWith("-") || line.startsWith("*")) {
+      const [name, url = "", tags = ""] = line.slice(1).split("|").map(s => s.trim());
+      if (name) parent.children.push({ name, url, tags: tags.toUpperCase().split(/[\s,]+/).filter(t => /^[LKA$]$/.test(t)), kind: "src" });
+    }
+  }
+  return root;
+}
+
+const words = s => s.length > 32 ? s.replace(/(.{1,30})(\s|$)/g, "$1\n").trim() : s;
+function toData(n, depth, match) {
+  const hit = match && match(n);
+  const d = { name: n.name, kind: n.kind, url: n.url, tags: n.tags };
+  if (n.kind === "src") {
+    d.label = { formatter: () => "{s|" + words(n.name).replace(/\n/g, "}\n{s|") + "}" + (n.tags.length ? " " + n.tags.map(t => "{" + (t === "$" ? "P" : t) + "| " + t + " }").join(" ") : "") };
+    d.itemStyle = { color: "#0e7490", borderColor: "#0e7490" };
+  } else if (n.kind === "tip") {
+    d.label = { formatter: () => "{tip|" + words(n.name).replace(/\n/g, "}\n{tip|") + "}" };
+    d.symbol = "diamond"; d.itemStyle = { color: "#b54708", borderColor: "#b54708" };
+  } else {
+    d.label = { formatter: () => "{b|" + words(n.name).replace(/\n/g, "}\n{b|") + "}" };
+    d.itemStyle = { color: "#13294b", borderColor: "#13294b" };
+  }
+  if (n.kind === "root") { d.label.position = "left"; d.label.align = "right"; }
+  if (hit) { d.label.backgroundColor = "#fde68a"; d.label.padding = [2, 4]; d.label.borderRadius = 4; }
+  if (n.children) {
+    d.children = n.children.map(c => toData(c, depth + 1, match));
+    const inside = match ? d.children.some(c => c._keep) : false;
+    d.collapsed = match ? !inside : depth >= 1;
+    d._keep = hit || inside;
+  } else d._keep = hit;
+  return d;
+}
+
+function draw(match) {
+  const data = toData(ROOT, 0, match);
+  chart.setOption({
+    tooltip: { trigger: "item", confine: true, formatter: p => p.data.kind === "src" ? esc(p.data.name) + (p.data.url ? "<br><span style='color:#5b6575'>" + esc(p.data.url) + "</span>" : "") : (p.data.kind === "branch" ? "Click to open or close" : "") },
+    series: [{
+      type: "tree", data: [data], orient: "LR", roam: true, zoom, expandAndCollapse: true, initialTreeDepth: -1,
+      left: 190, right: 250, top: 20, bottom: 20, symbolSize: 9, animationDuration: 300, animationDurationUpdate: 300,
+      lineStyle: { color: "#c3cad6", width: 1.2, curveness: .5 },
+      label: { position: "right", verticalAlign: "middle", align: "left", fontSize: 12.5, color: "#1d2430", backgroundColor: "rgba(251,252,254,.92)", padding: [2, 4], borderRadius: 4,
+        rich: { b: { fontWeight: 700, color: "#13294b", fontSize: 13, lineHeight: 17 }, s: { color: "#0e7490", fontSize: 12.5, lineHeight: 16 }, tip: { color: "#b54708", fontStyle: "italic", fontSize: 12, lineHeight: 16 },
+          L: { backgroundColor: "#b42318", color: "#fff", borderRadius: 4, fontSize: 10, fontWeight: 700, padding: [1, 2] },
+          K: { backgroundColor: "#1d4ed8", color: "#fff", borderRadius: 4, fontSize: 10, fontWeight: 700, padding: [1, 2] },
+          P: { backgroundColor: "#067647", color: "#fff", borderRadius: 4, fontSize: 10, fontWeight: 700, padding: [1, 2] },
+          A: { backgroundColor: "#b54708", color: "#fff", borderRadius: 4, fontSize: 10, fontWeight: 700, padding: [1, 2] } } },
+      emphasis: { focus: "ancestor" }
+    }]
+  }, true);
+}
+
+function drawList(q) {
+  const hl = s => q ? esc(s).replace(new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "<mark>$1</mark>") : esc(s);
+  const has = n => !q || n.name.toLowerCase().includes(q) || (n.children || []).some(has);
+  const tagHtml = n => (n.tags || []).map(t => `<span class="t ${t === "$" ? "P" : t}">${t}</span>`).join("");
+  const walk = n => {
+    const kids = (n.children || []).filter(has);
+    const leaves = kids.filter(c => c.kind !== "branch").map(c => c.kind === "tip" ? `<li class="tipl">◆ ${hl(c.name)}</li>`
+      : `<li>${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${hl(c.name)}</a>` : hl(c.name)} ${tagHtml(c)}</li>`).join("");
+    const branches = kids.filter(c => c.kind === "branch").map(c => `<details${q ? " open" : ""}><summary>${hl(c.name)}</summary>${walk(c)}</details>`).join("");
+    return (leaves ? `<ul>${leaves}</ul>` : "") + branches;
+  };
+  $("list").innerHTML = walk(ROOT) || "<p>Nothing matches.</p>";
+}
+
+function search() {
+  const q = $("q").value.trim().toLowerCase();
+  if (!q) { $("found").textContent = ""; draw(); drawList(""); return; }
+  let count = 0;
+  const all = n => { if (n.name.toLowerCase().includes(q) || (n.url || "").toLowerCase().includes(q)) count++; (n.children || []).forEach(all); };
+  all(ROOT);
+  $("found").textContent = count ? count + (count === 1 ? " match" : " matches") : "No matches";
+  draw(n => n.kind !== "root" && (n.name.toLowerCase().includes(q) || (n.url || "").toLowerCase().includes(q)));
+  drawList(q);
+}
+
+function setView(v) {
+  view = v; $("tree").hidden = v !== "tree"; $("list").hidden = v !== "list";
+  $("vtree").classList.toggle("on", v === "tree"); $("vlist").classList.toggle("on", v === "list");
+  if (v === "tree") chart.resize();
+}
+
+async function load() {
+  const get = url => fetch(url, { cache: "no-store" }).then(r => { if (!r.ok) throw 0; return r.text(); });
+  let text;
+  try { text = await get(LIVE); } catch (e) { text = await get("checks.md"); }
+  ROOT = parse(text);
+  chart = echarts.init($("tree"));
+  draw(); drawList("");
+  chart.on("click", p => { if (p.data && p.data.kind === "src" && p.data.url) window.open(p.data.url, "_blank", "noopener"); });
+  chart.on("treeroam", p => { if (p.zoom) zoom *= p.zoom; });
+  addEventListener("resize", () => chart.resize());
+  if (innerWidth < 720) setView("list");  // the list is easier to read on a phone; the chart is one tap away
+}
+
+let timer;
+$("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(search, 200); });
+$("zin").onclick = () => { zoom = Math.min(zoom * 1.25, 4); chart.setOption({ series: [{ zoom }] }); };
+$("zout").onclick = () => { zoom = Math.max(zoom / 1.25, .3); chart.setOption({ series: [{ zoom }] }); };
+$("open").onclick = () => { $("q").value = ""; $("found").textContent = ""; drawList(""); document.querySelectorAll("#list details").forEach(d => d.open = true);
+  const openAll = d => { if (d.children) { d.collapsed = false; d.children.forEach(openAll); } return d; };
+  chart.setOption({ series: [{ data: [openAll(toData(ROOT, 0))] }] }); };
+$("reset").onclick = () => { $("q").value = ""; $("found").textContent = ""; zoom = innerWidth < 720 ? .7 : 1; draw(); drawList(""); };
+$("vtree").onclick = () => setView("tree");
+$("vlist").onclick = () => setView("list");
+if (innerWidth < 720) zoom = .7;
+load();
+</script>
+</body></html>

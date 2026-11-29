@@ -1355,13 +1355,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Thailand; transit: Bangladesh; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -1387,7 +1380,14 @@
    "BWO-2026-3060",
    "BWO-2026-2451",
    "BWO-2026-2105"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Guatemala detiene a 13 en operativo contra narco y tráfico de migrantes hacia México",
@@ -1766,28 +1766,6 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: Mexico; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis",
-   "Firearms",
-   "Ammunition"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "81 bolsitas",
-    "qty": 81.0,
-    "unit": "pellets",
-    "std_qty": 81.0,
-    "std_unit": "pellets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -1809,7 +1787,29 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis",
+   "Firearms",
+   "Ammunition"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cannabis",
+    "suspected": false,
+    "original": "81 bolsitas",
+    "qty": 81.0,
+    "unit": "pellets",
+    "std_qty": 81.0,
+    "std_unit": "pellets",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Indian Students & Professionals Alert! December–January 26-27 to See Big Study, Work Visa Rule Changes: Check Country-Wise List",
@@ -3682,24 +3682,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "83 drug pills",
-    "qty": 83.0,
-    "unit": "tablets",
-    "std_qty": 83.0,
-    "std_unit": "tablets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -3721,7 +3703,25 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "83 drug pills",
+    "qty": 83.0,
+    "unit": "tablets",
+    "std_qty": 83.0,
+    "std_unit": "tablets",
+    "qualifier": "Exact",
+    "background": false,
+    "main": false
+   }
+  ]
  },
  {
   "title": "FIA arrests eight human smugglers from Faisalabad",
@@ -6071,6 +6071,26 @@
    "basis": "Explicitly stated in article",
    "text": "Turkey → Kuwait"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Arab Times Kuwait News",
+     "url": "https://www.arabtimesonline.com/news/turkish-woman-caught-hiding-100000-cocaine-in-her-underwear-at-kuwait-airport/",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-11-29",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -6118,27 +6138,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Arab Times Kuwait News",
-     "url": "https://www.arabtimesonline.com/news/turkish-woman-caught-hiding-100000-cocaine-in-her-underwear-at-kuwait-airport/",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": []
+  ]
  },
  {
   "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
@@ -6851,6 +6851,29 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "巴士的報",
+     "url": "https://www.bastillepost.com/global/article/6405978-hong-kong-customs-seizes-6-7kg-of-cannabis-arrests-two-men-at-airport",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-11-29",
+  "related": [
+   "BWO-2026-0283",
+   "BWO-2026-1694"
+  ],
   "insider_roles": [
    "Customs officer"
   ],
@@ -6874,29 +6897,6 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "巴士的報",
-     "url": "https://www.bastillepost.com/global/article/6405978-hong-kong-customs-seizes-6-7kg-of-cannabis-arrests-two-men-at-airport",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": [
-   "BWO-2026-0283",
-   "BWO-2026-1694"
   ]
  },
  {
@@ -7259,13 +7259,6 @@
    "basis": "Explicitly stated in article",
    "text": "Transit: Puerto Rico; origin not reported; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -7287,7 +7280,14 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Firearms"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "UK Study Dream Hit: Student Visa Approvals Plunge, Indian Students Face 29% Drop | Key Reasons",
@@ -7422,139 +7422,6 @@
    "relationship": "Single source"
   },
   "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": []
- },
- {
-  "title": "Ogun Police dismantle suspected human trafficking network",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2RMZVpvMF8yVUEtZWQ2TTZ3NHVYQzByUl9KV3hNaUlqNUVCNFhIeGEtbF9HZkNUZ2FmM09hRGtSUjBhcVF6UG81N1QzYW1OUnItbWhlcEFDQlF3ZmZmNFJ2enVOd2F1WnRVeVZsdlFZOXlvMkZPc3JlcXpqRVplM0RJQnhpR0F0MlFUWE53TWNLdw?oc=5",
-  "date": "2026-11-29",
-  "source": "The Nation Newspaper",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Incident",
-  "categories": [
-   "Human trafficking"
-  ],
-  "matched_words": [
-   "human trafficking"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "6803c723e8a0",
-  "first_seen": "2026-11-29",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "The Nation Newspaper",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2RMZVpvMF8yVUEtZWQ2TTZ3NHVYQzByUl9KV3hNaUlqNUVCNFhIeGEtbF9HZkNUZ2FmM09hRGtSUjBhcVF6UG81N1QzYW1OUnItbWhlcEFDQlF3ZmZmNFJ2enVOd2F1WnRVeVZsdlFZOXlvMkZPc3JlcXpqRVplM0RJQnhpR0F0MlFUWE53TWNLdw?oc=5",
-    "date": "2026-11-29"
-   }
-  ],
-  "article": {
-   "fails": 1,
-   "tried": false
-  },
-  "score": 30,
-  "level": "Medium",
-  "reasons": [
-   "Organised network or ring (+15: network)",
-   "Exploitation or trafficking indicators (+15: human trafficking)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-3540",
-  "primary_category": "Human trafficking",
-  "tags": [],
-  "groups": [
-   "Human Trafficking"
-  ],
-  "published": "2026-11-29",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "exploitation": [],
-  "victim_assistance": "",
-  "specialist": [
-   [
-    "Human trafficking",
-    [
-     [
-      "Reported exploitation type",
-      ""
-     ],
-     [
-      "Potential / suspected victims (as stated)",
-      ""
-     ],
-     [
-      "Identified / rescued victims (as stated)",
-      ""
-     ],
-     [
-      "Assistance or referral reported",
-      ""
-     ],
-     [
-      "Proceedings",
-      ""
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "The Nation Newspaper",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2RMZVpvMF8yVUEtZWQ2TTZ3NHVYQzByUl9KV3hNaUlqNUVCNFhIeGEtbF9HZkNUZ2FmM09hRGtSUjBhcVF6UG81N1QzYW1OUnItbWhlcEFDQlF3ZmZmNFJ2enVOd2F1WnRVeVZsdlFZOXlvMkZPc3JlcXpqRVplM0RJQnhpR0F0MlFUWE53TWNLdw?oc=5",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened, where it happened, outcome"
-  ],
   "last_updated": "2026-11-29",
   "related": []
  },
@@ -8089,6 +7956,29 @@
    "basis": "Explicitly stated in article",
    "text": "Brazil → Turkey"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Haberler.com",
+     "url": "https://en.haberler.com/seized-600-million-tl-worth-of-cocaine-in-a-secret-2347178/",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cocaine: 136 kilograms, 298 kilograms, 4,162 kilograms, approximately 350 kilograms (may be separate seizures or totals)",
+   "Not stated in the report: when it happened"
+  ],
+  "last_updated": "2026-11-29",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -8148,30 +8038,7 @@
     "background": true,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Haberler.com",
-     "url": "https://en.haberler.com/seized-600-million-tl-worth-of-cocaine-in-a-secret-2347178/",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cocaine: 136 kilograms, 298 kilograms, 4,162 kilograms, approximately 350 kilograms (may be separate seizures or totals)",
-   "Not stated in the report: when it happened"
-  ],
-  "last_updated": "2026-11-29",
-  "related": []
+  ]
  },
  {
   "title": "Turkish authorities uncover 136 kg of cocaine hidden aboard ship from Brazil",
@@ -8577,6 +8444,34 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Brazil; destination not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/nation/turkish-authorities-uncover-136-kg-of-cocaine-hidden-aboard-ship-from-brazil-3233469",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cocaine: 136 kilograms, 300 pounds (may be separate seizures or totals)",
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-11-29",
+  "related": [
+   "BWO-2026-3524",
+   "BWO-2026-0828",
+   "BWO-2026-0802"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -8632,34 +8527,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Türkiye Today",
-     "url": "https://www.turkiyetoday.com/nation/turkish-authorities-uncover-136-kg-of-cocaine-hidden-aboard-ship-from-brazil-3233469",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cocaine: 136 kilograms, 300 pounds (may be separate seizures or totals)",
-   "Not stated in the report: when it happened",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-11-29",
-  "related": [
-   "BWO-2026-3524",
-   "BWO-2026-0828",
-   "BWO-2026-0802"
   ]
  },
  {
@@ -8870,7 +8737,7 @@
    ],
    "seizures": []
   },
-  "lead": "Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard i Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard in Teknaf, Cox's Bazar, on Sunday.",
+  "lead": "Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard i Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard in Teknaf, [name withheld], on Sunday.",
   "score": 25,
   "level": "Medium",
   "reasons": [
@@ -8902,7 +8769,7 @@
   "agencies": [
    "Coast Guard"
   ],
-  "summary_text": "Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard i Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard in Teknaf, Cox's Bazar, on Sunday. A total of 317 people were rescued while allegedly being prepared for a sea journey to Malaysia, and seven suspected traffickers were detained.",
+  "summary_text": "Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard i Rescued human trafficking victims, including women and children, sit on the premises of the Coast Guard in Teknaf, [name withheld], on Sunday. A total of 317 people were rescued while allegedly being prepared for a sea journey to Malaysia, and seven suspected traffickers were detained.",
   "caribbean_connection": [],
   "jamaica_connection": [],
   "exploitation": [],
@@ -10341,15 +10208,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Brazil; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -10384,7 +10242,16 @@
    "BWO-2026-3537",
    "BWO-2026-0828",
    "BWO-2026-0802"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Flying home from the UK for Christmas? Your eVisa must be linked to the passport you travel on",
@@ -10813,13 +10680,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -10841,7 +10701,14 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Coast Guard rescues 317 from Malaysia-bound boat, arrests 7 traffickers",
@@ -11483,7 +11350,7 @@
    ],
    "seizures": []
   },
-  "lead": "Ogun State SWAT Arrests Three Suspects in Human Trafficking Ring, Rescues Minor The Ogun State Police Command's Special Weapons and Tactics Unit has arrested three suspects and rescued a 15-year-old girl following an intelligence-led operation in Ado Odo/Ota.",
+  "lead": "Ogun State SWAT Arrests Three Suspects in Human Trafficking Ring, Rescues Minor The Ogun State Police Command's Special Weapons and Tactics Unit has arrested three suspects and rescued a 15-year-old girl following an intelligence-led operation in [name withheld]/Ota.",
   "score": 30,
   "level": "Medium",
   "reasons": [
@@ -11514,7 +11381,7 @@
   "outcome": "Arrested",
   "outcome_note": "",
   "agencies": [],
-  "summary_text": "Ogun State SWAT Arrests Three Suspects in Human Trafficking Ring, Rescues Minor The Ogun State Police Command's Special Weapons and Tactics Unit has arrested three suspects and rescued a 15-year-old girl following an intelligence-led operation in Ado Odo/Ota. Preliminary investigations indicate the network aimed to traffic victims through Sokoto and Niger Republic to Libya, with allegations involving financial recruitment and forced organ sales.",
+  "summary_text": "Ogun State SWAT Arrests Three Suspects in Human Trafficking Ring, Rescues Minor The Ogun State Police Command's Special Weapons and Tactics Unit has arrested three suspects and rescued a 15-year-old girl following an intelligence-led operation in [name withheld]/Ota. Preliminary investigations indicate the network aimed to traffic victims through Sokoto and Niger Republic to Libya, with allegations involving financial recruitment and forced organ sales.",
   "caribbean_connection": [],
   "jamaica_connection": [],
   "exploitation": [],
@@ -11917,26 +11784,6 @@
    "basis": "Place of interception stated in report",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "approximately 2.75 tonnes",
-    "qty": 2.75,
-    "unit": "tonnes",
-    "std_qty": 2750.0,
-    "std_unit": "kg",
-    "qualifier": "Approximate",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -11958,6 +11805,26 @@
   "last_updated": "2026-11-29",
   "related": [
    "BWO-2026-0815"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "approximately 2.75 tonnes",
+    "qty": 2.75,
+    "unit": "tonnes",
+    "std_qty": 2750.0,
+    "std_unit": "kg",
+    "qualifier": "Approximate",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -12704,7 +12571,8 @@
   "first_seen": "2026-11-29",
   "other_sources": [
    "The Guardian Nigeria News",
-   "The ICIR"
+   "The ICIR",
+   "The Nation Newspaper"
   ],
   "sources": [
    {
@@ -12720,6 +12588,11 @@
    {
     "publisher": "The ICIR",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTEhxNmkwNVFOQjZrcE40bkFTNTRDODlIVkJ5c21QTWRuX2thd2JXdUtpMGpEY0o0SV9acU0ta1FLLUR6TE9aM2xtRU1BUXFnUWdRUFNWdkhKVUNpckk2QXR4SWZCbkdxTVB1U1VUOU9qY1NWM1ZmYXhXdkptVDVEMjExeFF3WVJMRkM4ZF8yS09FWmk5Nk4yQml1b25KczFNZldEcUVaYTdjODQ4TEpFRw?oc=5",
+    "date": "2026-11-29"
+   },
+   {
+    "publisher": "The Nation Newspaper",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2RMZVpvMF8yVUEtZWQ2TTZ3NHVYQzByUl9KV3hNaUlqNUVCNFhIeGEtbF9HZkNUZ2FmM09hRGtSUjBhcVF6UG81N1QzYW1OUnItbWhlcEFDQlF3ZmZmNFJ2enVOd2F1WnRVeVZsdlFZOXlvMkZPc3JlcXpqRVplM0RJQnhpR0F0MlFUWE53TWNLdw?oc=5",
     "date": "2026-11-29"
    }
   ],
@@ -12886,6 +12759,7 @@
   "event_id": "BWO-2026-3509",
   "merged_ids": [
    "BWO-2026-3523",
+   "BWO-2026-3540",
    "BWO-2026-3541"
   ],
   "primary_category": "Human trafficking",
@@ -12984,13 +12858,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "The Nation Newspaper",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2RMZVpvMF8yVUEtZWQ2TTZ3NHVYQzByUl9KV3hNaUlqNUVCNFhIeGEtbF9HZkNUZ2FmM09hRGtSUjBhcVF6UG81N1QzYW1OUnItbWhlcEFDQlF3ZmZmNFJ2enVOd2F1WnRVeVZsdlFZOXlvMkZPc3JlcXpqRVplM0RJQnhpR0F0MlFUWE53TWNLdw?oc=5",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 2,
+   "supporting": 3,
    "independent": 1,
-   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 3 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Journey only partly stated"
@@ -13662,28 +13544,6 @@
    "basis": "Explicitly stated in article",
    "text": "United Kingdom → Thailand"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "15kg",
-    "qty": 15.0,
-    "unit": "kg",
-    "std_qty": 15.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -13705,6 +13565,28 @@
   "last_updated": "2026-11-29",
   "related": [
    "BWO-2026-2184"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cannabis",
+    "suspected": false,
+    "original": "15kg",
+    "qty": 15.0,
+    "unit": "kg",
+    "std_qty": 15.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -13866,13 +13748,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Wildlife"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -13894,7 +13769,14 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Wildlife"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Dubai Customs Helps Foil Smuggling of 2.24 Million Narcotic Tablets into Africa",
@@ -13906,6 +13788,7 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
+   "Cargo operations",
    "Drug trafficking"
   ],
   "matched_words": [
@@ -13921,7 +13804,7 @@
   "destination": "",
   "documents_count": 0,
   "people_count": 0,
-  "weight_kg": 0.0,
+  "weight_kg": 1400.0,
   "id": "f3378cec540b",
   "first_seen": "2026-11-28",
   "other_sources": [
@@ -14131,14 +14014,19 @@
     }
    ]
   },
-  "score": 0,
-  "level": "Low",
-  "reasons": [],
+  "score": 30,
+  "level": "Medium",
+  "reasons": [
+   "Transit or onward route (+10: transit)",
+   "Very large quantity: about 1400 kg (+20)"
+  ],
   "home": false,
   "region": false,
   "event_id": "BWO-2026-3407",
   "primary_category": "Drug trafficking",
-  "tags": [],
+  "tags": [
+   "Cargo operations"
+  ],
   "groups": [
    "Seizures & Contraband"
   ],
@@ -14307,6 +14195,7 @@
    "BWO-2026-3428",
    "BWO-2026-3588"
   ],
+  "lead": "Intelligence shared by Dubai Customs enables African authorities to seize the shipments Dubai: Dubai Customs has helped authorities in an African country thwart the smuggling of 2.24 million narcotic pills, weighing more than 1.4 tonnes, in three air cargo…",
   "insider_roles": [],
   "substances": [],
   "concealment_types": [],
@@ -16856,26 +16745,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "200 kilo",
-    "qty": 200.0,
-    "unit": "kg",
-    "std_qty": 200.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -16897,7 +16766,27 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "200 kilo",
+    "qty": 200.0,
+    "unit": "kg",
+    "std_qty": 200.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Latvia's 'golden visa' scheme under renewed scrutiny / Article",
@@ -18450,375 +18339,6 @@
   "related": []
  },
  {
-  "title": "Detienen a “La Chefona” por trata de personas de Brasil a EU que pasaba por México: revelan cómo operaba",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOUtWS0F4VDJYaG5XWUZGZW5jTEFlSnNLNG8wbXdBaGFkcXlHTU05bW9sSzlXUW1FcDhnU3M2YnEzeXA2ZjNaTU1BOFdocTRLVUpzZ0hzR0JjQjJERUc4Y1dCU0o5M2ZRdFdXaHQtN1VaLTFjZmI3ZkRIbUtGME1vUmpOU1l5bGROVEw2QVZSSVZkdHBpTV9yZFUyODBRVlQ5emZHNXlPcDhMZ2FSLXFxclFwODFSVFY2NUNzWEJ5Vnd0UWNZMkI4WFdWQVFXU1JoSXJzemt4XzBKQ29CblZBRF84WjQ0aHRZX01BTlRn?oc=5",
-  "date": "2026-11-28",
-  "source": "TV Azteca",
-  "lang": "es",
-  "via": "Google News MX",
-  "kind": "Incident",
-  "categories": [
-   "Human trafficking",
-   "Unspecified documents"
-  ],
-  "matched_words": [
-   "trata de personas"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [
-   "Brazil",
-   "Mexico",
-   "United States",
-   "China"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "aa571cd2a10e",
-  "first_seen": "2026-11-29",
-  "source_url": "https://www.tvazteca.com/aztecanoticias/detienen-a-la-chefona-por-trata-de-personas-de-brasil-a-eu-que-pasaba-por-mexico-revelan-como-operaba/?outputType=amp",
-  "article": {
-   "tried": true,
-   "read_on": "2026-11-29",
-   "event_date": "",
-   "event_date_quality": "unknown",
-   "read": true,
-   "kind": "Incident",
-   "lead": "Una mujer fue detenida al ser señalada de presuntamente dedicarse al tráfico de personas. La apodan “La Chefona” y las autoridades la detuvieron tras esconderse en Querétaro.",
-   "categories": [
-    "Human trafficking",
-    "Unspecified documents"
-   ],
-   "countries": [
-    "Brazil",
-    "Mexico",
-    "United States",
-    "China"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [
-    "banda",
-    "organizacion criminal",
-    "trata"
-   ],
-   "agencies": [],
-   "outcome": "Arrested",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Estados Unidos (United States)",
-     "California (United States)",
-     "Brasil (Brazil)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Una mujer fue detenida al ser señalada de presuntamente dedicarse al tráfico de personas. La apodan “La Chefona” y las autoridades la detuvieron tras esconderse en Querétaro. Junto con ellas fueron detenidas otras personas luego del cateo de inmuebles en Querétaro y Baja California. En un inmueble ubicado en El Pueblito, municipio de Corregidora, Querétaro, fue detenida Sylvia “N”, “La Chefona”.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Document fraud",
-     [
-      [
-       "Document type",
-       ""
-      ],
-      [
-       "Issuing country of the document",
-       ""
-      ],
-      [
-       "Reported fraud method",
-       "Forged / altered genuine document"
-      ],
-      [
-       "Number of documents",
-       ""
-      ],
-      [
-       "Blank versus issued documents",
-       ""
-      ],
-      [
-       "Detection stage",
-       ""
-      ]
-     ]
-    ],
-    [
-     "Human trafficking",
-     [
-      [
-       "Reported exploitation type",
-       ""
-      ],
-      [
-       "Potential / suspected victims (as stated)",
-       ""
-      ],
-      [
-       "Identified / rescued victims (as stated)",
-       ""
-      ],
-      [
-       "Assistance or referral reported",
-       ""
-      ],
-      [
-       "Proceedings",
-       "Arrested"
-      ]
-     ]
-    ]
-   ],
-   "transit": [
-    "Mexico"
-   ],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cash"
-    ],
-    [
-     "Confirmation status",
-     "Suspected"
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Arrest; Investigation"
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "Una mujer fue detenida al ser señalada de presuntamente dedicarse al tráfico de personas. La apodan “La Chefona” y las autoridades la detuvieron tras esconderse en Querétaro.",
-  "score": 30,
-  "level": "Medium",
-  "reasons": [
-   "Organised network or ring (+15: banda, organizacion criminal)",
-   "Exploitation or trafficking indicators (+15: trata)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-3476",
-  "primary_category": "Human trafficking",
-  "tags": [
-   "Unspecified documents"
-  ],
-  "groups": [
-   "Document & Identity Fraud",
-   "Human Trafficking"
-  ],
-  "published": "2026-11-28",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [
-    "Estados Unidos (United States)",
-    "California (United States)",
-    "Brasil (Brazil)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "Arrested",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Una mujer fue detenida al ser señalada de presuntamente dedicarse al tráfico de personas. La apodan “La Chefona” y las autoridades la detuvieron tras esconderse en Querétaro. Junto con ellas fueron detenidas otras personas luego del cateo de inmuebles en Querétaro y Baja California. En un inmueble ubicado en El Pueblito, municipio de Corregidora, Querétaro, fue detenida Sylvia “N”, “La Chefona”.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "exploitation": [],
-  "victim_assistance": "",
-  "specialist": [
-   [
-    "Document fraud",
-    [
-     [
-      "Document type",
-      ""
-     ],
-     [
-      "Issuing country of the document",
-      ""
-     ],
-     [
-      "Reported fraud method",
-      "Forged / altered genuine document"
-     ],
-     [
-      "Number of documents",
-      ""
-     ],
-     [
-      "Blank versus issued documents",
-      ""
-     ],
-     [
-      "Detection stage",
-      ""
-     ]
-    ]
-   ],
-   [
-    "Human trafficking",
-    [
-     [
-      "Reported exploitation type",
-      ""
-     ],
-     [
-      "Potential / suspected victims (as stated)",
-      ""
-     ],
-     [
-      "Identified / rescued victims (as stated)",
-      ""
-     ],
-     [
-      "Assistance or referral reported",
-      ""
-     ],
-     [
-      "Proceedings",
-      "Arrested"
-     ]
-    ]
-   ]
-  ],
-  "sources": [
-   {
-    "publisher": "TV Azteca",
-    "url": "https://www.tvazteca.com/aztecanoticias/detienen-a-la-chefona-por-trata-de-personas-de-brasil-a-eu-que-pasaba-por-mexico-revelan-como-operaba/?outputType=amp",
-    "date": "2026-11-28",
-    "lang": "es"
-   }
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-11-29"
-   }
-  ],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [
-    "Mexico"
-   ],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Partial",
-   "basis": "Explicitly stated in article",
-   "text": "Transit: Mexico; origin not reported; destination not reported"
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "TV Azteca",
-     "url": "https://www.tvazteca.com/aztecanoticias/detienen-a-la-chefona-por-trata-de-personas-de-brasil-a-eu-que-pasaba-por-mexico-revelan-como-operaba/?outputType=amp",
-     "date": "2026-11-28",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "es"
-    }
-   ],
-   "type": "News report",
-   "language": "es",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-11-29",
-  "related": []
- },
- {
   "title": "VIDEO. Des criminels recherchés par Interpol auraient fait suspendre leur notice rouge contre des millions de dollars",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUktnQlEzMU9CZ0Z3MUw0TzU1WlFHNmV4Z0hLVG53TkZ5Vm5LcEkzWGppRkZxRGNPbzM0eFJPQUl4VDZoTXo2anFFS3lCcmpQWFZ1cDZfLUdzNUlRTDZSdFdvazNtSnFZdkNGeldOTklVbEcxTTRuN3liNTNmcGFvZFl6bW9XVDJUYVh2Y2o2cnhpTFR3VkpXY2FoRTV3Rm5tUzBqa2dSWnZMQzZLR3dPSC1ybHdoa1lQZ25SclJtOHpHTWhGMmZxOEpsSTBNd2hUR1A1Rkg4T0hLRlRMS0JURnBaQ1F0VFJTT1ItODJfSWRRUjJFbXNHbnN1OGJjUWxJWXNFb3dSQ2M1RXExZmxWbmlOVzBfS3ZaYnFIMHc4Ny1FX2lpcmdjMw?oc=5",
@@ -19784,6 +19304,26 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/article-916375",
+     "date": "2026-11-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-11-29",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Firearms"
@@ -19815,27 +19355,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "The Jerusalem Post",
-     "url": "https://www.jpost.com/israel-news/article-916375",
-     "date": "2026-11-28",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": []
+  ]
  },
  {
   "title": "Notification of temporary travel ban via SMS, 5-step guide to handling the situation.",
@@ -20280,420 +19800,6 @@
    "relationship": "Single source"
   },
   "uncertainty": [
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-11-29",
-  "related": []
- },
- {
-  "title": "Detienen a red de tráfico de migrantes brasileños a EU por Tijuana",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcm05WXVCWlpEZTRVeTkzNUh0dl9DZHFFRE50aHJldGNtTXRERXE1bUpvUTBZb0pIMnQ4eVdfYXp6MlFUTEtzb3NmV1pLcDVUeWZKRFU2SlVmbTgyMWtKMEpLSmVPcFpTejJld1FiSGVMQlZacnY4ZEpfbHl5MTM3RWJ3RFRBaDBxYW51bzVsdTRfOTNfZ251dERJSDNvUHU4MU9xZg?oc=5",
-  "date": "2026-11-28",
-  "source": "Punto Norte",
-  "lang": "es",
-  "via": "Google News MX",
-  "kind": "Incident",
-  "categories": [
-   "Deportation and returns",
-   "Human trafficking",
-   "Irregular migration",
-   "Migrant smuggling"
-  ],
-  "matched_words": [
-   "migrants + detienen",
-   "trafico de migrantes"
-  ],
-  "action": true,
-  "document_types": [
-   "Passport"
-  ],
-  "countries": [
-   "Mexico",
-   "China",
-   "Brazil",
-   "United States"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "United States",
-  "documents_count": 0,
-  "people_count": 3,
-  "weight_kg": 0,
-  "id": "8ebc6c9fa427",
-  "first_seen": "2026-11-29",
-  "other_sources": [
-   "Guardia Nocturna"
-  ],
-  "sources": [
-   {
-    "publisher": "Punto Norte",
-    "url": "https://puntonorte.info/2026/11/28/detienen-a-red-de-trafico-de-migrantes-brasilenos-a-eu-por-tijuana/",
-    "date": "2026-11-28"
-   },
-   {
-    "publisher": "Guardia Nocturna",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzRlWkdpWF93WlBSRFVCRWR1dERES1VSeXlXX0hBNnNmQV8yN01UM3NuSFExYk1YVHJ2S2x1dHoyMDVBMnp2cHNqSmxsYUdtdzZod2NhNVNUVDZFYmxzazJwTS1KbndRYm85RWtURlA5bEVWOFhGX0poS092aThIVW1kR1ZfTWowYVU4cDhod2xkWV90akMzRWI0S3EtLWxMVnN5Y3RfZjdON3BKblptRElmbnVlczY3LWVkajltYnJMZXVtcmc?oc=5",
-    "date": "2026-11-29"
-   }
-  ],
-  "source_url": "https://puntonorte.info/2026/11/28/detienen-a-red-de-trafico-de-migrantes-brasilenos-a-eu-por-tijuana/",
-  "article": {
-   "tried": true,
-   "read_on": "2026-11-29",
-   "event_date": "",
-   "event_date_quality": "unknown",
-   "read": true,
-   "kind": "Incident",
-   "lead": "CDMX.- Dos mujeres y dos hombres, uno de ellos de nacionalidad china, señalados de integrar una banda trasnacional dedicada al tráfico de personas de Brasil, fueron detenidos por autoridades federales tras cateos en Tijuana y Querétaro.",
-   "categories": [
-    "Deportation and returns",
-    "Human trafficking",
-    "Irregular migration",
-    "Migrant smuggling"
-   ],
-   "countries": [
-    "Mexico",
-    "China",
-    "Brazil",
-    "United States"
-   ],
-   "airports": [],
-   "document_types": [
-    "Passport"
-   ],
-   "documents_count": 0,
-   "people_count": 3,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "United States",
-   "terms": [
-    "banda",
-    "organizacion criminal",
-    "trata"
-   ],
-   "agencies": [],
-   "outcome": "Arrested",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Estados Unidos (United States)",
-     "California (United States)",
-     "Tijuana (Mexico)",
-     "Brasil (Brazil)"
-    ],
-    "ports": [],
-    "crossings": [
-     "US–Mexico border"
-    ]
-   },
-   "summary_text": "CDMX.- Dos mujeres y dos hombres, uno de ellos de nacionalidad china, señalados de integrar una banda trasnacional dedicada al tráfico de personas de Brasil, fueron detenidos por autoridades federales tras cateos en Tijuana y Querétaro.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Migrant smuggling",
-     [
-      [
-       "Reported origin",
-       ""
-      ],
-      [
-       "Reported transit",
-       "Mexico"
-      ],
-      [
-       "Reported destination",
-       "United States"
-      ],
-      [
-       "Transport mode",
-       ""
-      ],
-      [
-       "People intercepted",
-       "3"
-      ],
-      [
-       "Alleged facilitators (role)",
-       ""
-      ],
-      [
-       "Reported fees and currency",
-       ""
-      ]
-     ]
-    ],
-    [
-     "Human trafficking",
-     [
-      [
-       "Reported exploitation type",
-       ""
-      ],
-      [
-       "Potential / suspected victims (as stated)",
-       ""
-      ],
-      [
-       "Identified / rescued victims (as stated)",
-       ""
-      ],
-      [
-       "Assistance or referral reported",
-       ""
-      ],
-      [
-       "Proceedings",
-       "Arrested"
-      ]
-     ]
-    ]
-   ],
-   "transit": [
-    "Mexico"
-   ],
-   "interception": "US–Mexico border",
-   "interception_country": "Mexico",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cash"
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "United States"
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Arrest; Investigation"
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "CDMX.- Dos mujeres y dos hombres, uno de ellos de nacionalidad china, señalados de integrar una banda trasnacional dedicada al tráfico de personas de Brasil, fueron detenidos por autoridades federales tras cateos en Tijuana y Querétaro.",
-  "score": 30,
-  "level": "Medium",
-  "reasons": [
-   "Organised network or ring (+15: banda, organizacion criminal)",
-   "Exploitation or trafficking indicators (+15: trata)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-3469",
-  "merged_ids": [
-   "BWO-2026-3535"
-  ],
-  "primary_category": "Human trafficking",
-  "tags": [
-   "Deportation and returns",
-   "Irregular migration",
-   "Migrant smuggling"
-  ],
-  "groups": [
-   "Migration & Facilitation",
-   "Human Trafficking"
-  ],
-  "published": "2026-11-28",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [
-    "Estados Unidos (United States)",
-    "California (United States)",
-    "Tijuana (Mexico)",
-    "Brasil (Brazil)"
-   ],
-   "ports": [],
-   "crossings": [
-    "US–Mexico border"
-   ]
-  },
-  "transport_mode": "",
-  "outcome": "Arrested",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "CDMX.- Dos mujeres y dos hombres, uno de ellos de nacionalidad china, señalados de integrar una banda trasnacional dedicada al tráfico de personas de Brasil, fueron detenidos por autoridades federales tras cateos en Tijuana y Querétaro.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "exploitation": [],
-  "victim_assistance": "",
-  "specialist": [
-   [
-    "Migrant smuggling",
-    [
-     [
-      "Reported origin",
-      ""
-     ],
-     [
-      "Reported transit",
-      "Mexico"
-     ],
-     [
-      "Reported destination",
-      "United States"
-     ],
-     [
-      "Transport mode",
-      ""
-     ],
-     [
-      "People intercepted",
-      "3"
-     ],
-     [
-      "Alleged facilitators (role)",
-      "Smuggling network / ring"
-     ],
-     [
-      "Reported fees and currency",
-      ""
-     ]
-    ]
-   ],
-   [
-    "Human trafficking",
-    [
-     [
-      "Reported exploitation type",
-      ""
-     ],
-     [
-      "Potential / suspected victims (as stated)",
-      ""
-     ],
-     [
-      "Identified / rescued victims (as stated)",
-      ""
-     ],
-     [
-      "Assistance or referral reported",
-      ""
-     ],
-     [
-      "Proceedings",
-      "Arrested"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "Brazil"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-11-29"
-   }
-  ],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [
-    "Mexico"
-   ],
-   "destination": "United States",
-   "interception": "US–Mexico border",
-   "interception_country": "Mexico",
-   "completeness": "Partial",
-   "basis": "Explicitly stated in article",
-   "text": "Transit: Mexico; Destination: United States; origin not reported"
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Punto Norte",
-     "url": "https://puntonorte.info/2026/11/28/detienen-a-red-de-trafico-de-migrantes-brasilenos-a-eu-por-tijuana/",
-     "date": "2026-11-28",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    },
-    {
-     "publisher": "Guardia Nocturna",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzRlWkdpWF93WlBSRFVCRWR1dERES1VSeXlXX0hBNnNmQV8yN01UM3NuSFExYk1YVHJ2S2x1dHoyMDVBMnp2cHNqSmxsYUdtdzZod2NhNVNUVDZFYmxzazJwTS1KbndRYm85RWtURlA5bEVWOFhGX0poS092aThIVW1kR1ZfTWowYVU4cDhod2xkWV90akMzRWI0S3EtLWxMVnN5Y3RfZjdON3BKblptRElmbnVlczY3LWVkajltYnJMZXVtcmc?oc=5",
-     "date": "2026-11-29",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 1,
-   "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened",
    "Journey only partly stated"
   ],
   "last_updated": "2026-11-29",
@@ -26415,6 +25521,26 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "مركز سوث24",
+     "url": "https://south24.net/news/newse.php?tags=abyan-security-forces-seize-aden-bound-shipment-of-ammunition-and-night-vision-devices&nid=5902",
+     "date": "2026-11-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-11-29",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Firearms",
@@ -26436,27 +25562,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "مركز سوث24",
-     "url": "https://south24.net/news/newse.php?tags=abyan-security-forces-seize-aden-bound-shipment-of-ammunition-and-night-vision-devices&nid=5902",
-     "date": "2026-11-28",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": []
+  ]
  },
  {
   "title": "Hungary Reverses Entry Ban on Ukrainian Drone Forces Commander Robert Brovdi",
@@ -28095,13 +27201,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: China; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Counterfeit goods"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -28124,7 +27223,14 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-11-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Counterfeit goods"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Advierte EU que su frontera seguirá cerrada a la migración irregular",
@@ -29530,15 +28636,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -29562,7 +28659,16 @@
   "last_updated": "2026-11-29",
   "related": [
    "BWO-2026-2769"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Drug smuggling cases do not define Malaysia’s security, home minister says after comparisons with Colombia",
@@ -31074,11 +30180,14 @@
   "id": "0e5157a4edec",
   "first_seen": "2026-11-29",
   "other_sources": [
+   "Guardia Nocturna",
    "Infobae",
    "La Verdad Noticias",
    "Los Noticieristas",
    "Ovaciones",
    "PAHER PORTAL",
+   "Punto Norte",
+   "TV Azteca",
    "TV Azteca Guerrero"
   ],
   "sources": [
@@ -31116,6 +30225,22 @@
     "publisher": "Infobae",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYTdpOHd0ZGdNbG1iTHlWN0RWRWp5Z2xaMlhXZk03bHcybHNaY04tSDRRMmxuN2YzZDBSb2ZxV2lpYUNkQnMybVBJSTNFaGFPa0xkUHpGYmxaUTlaY0tRbmx5ZklrSUtIb080YjJqSlBwMlVxSktiMkt6Yno5ekNnWmJraVBKUU1nRzBzbUd0R3JkRkIzY1BfSzk2bWlkWWJjdjdWMnNUSnhON3VOWU9MYmpxRDc4VjAzODE2cXlVRmFaQi1oeG9xelIzUlZqUUhr0gHrAUFVX3lxTE1NOWZ5aTJLSUpJXzZ0cWFlT0R2VWxVcDA3RlNwbXhaMWU0RTZUUFVJSVkyeXV0OW5qQy11YTNveUZwT0pLVlRfbWRnMk5rWE5uLTk2TTg2bVg0aTRsdkxtWVUza1BsMDB4ZVlKWndXaktER0l4bXlVbk1JZkxIUk9XY3R5b0h6RTVaU2U0TWpSek9WMEpMSm4tYmp6TGNxWFJFc2JLaW1RYVk2ejdWRUFtdkd2WGd6aUh0SmJySTBqdkd6VHAzSGpnamZEQnc5eFg1ZzNZMFVveWhSSTM3dl9CMlpyNjBIY2FjNkk?oc=5",
     "date": "2026-11-28"
+   },
+   {
+    "publisher": "Punto Norte",
+    "url": "https://puntonorte.info/2026/11/28/detienen-a-red-de-trafico-de-migrantes-brasilenos-a-eu-por-tijuana/",
+    "date": "2026-11-28"
+   },
+   {
+    "publisher": "Guardia Nocturna",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzRlWkdpWF93WlBSRFVCRWR1dERES1VSeXlXX0hBNnNmQV8yN01UM3NuSFExYk1YVHJ2S2x1dHoyMDVBMnp2cHNqSmxsYUdtdzZod2NhNVNUVDZFYmxzazJwTS1KbndRYm85RWtURlA5bEVWOFhGX0poS092aThIVW1kR1ZfTWowYVU4cDhod2xkWV90akMzRWI0S3EtLWxMVnN5Y3RfZjdON3BKblptRElmbnVlczY3LWVkajltYnJMZXVtcmc?oc=5",
+    "date": "2026-11-29"
+   },
+   {
+    "publisher": "TV Azteca",
+    "url": "https://www.tvazteca.com/aztecanoticias/detienen-a-la-chefona-por-trata-de-personas-de-brasil-a-eu-que-pasaba-por-mexico-revelan-como-operaba/?outputType=amp",
+    "date": "2026-11-28",
+    "lang": "es"
    }
   ],
   "source_url": "https://www.elimparcial.com/mexico/2026/11/28/cae-en-queretaro-la-chefona-senalada-como-operadora-de-una-red-que-trasladaba-migrantes-desde-brasil-hacia-estados-unidos-por-mexico-y-detienen-a-tres-presuntos-complices-en-tijuana/",
@@ -31354,7 +30479,10 @@
    "BWO-2026-3449",
    "BWO-2026-3452",
    "BWO-2026-3458",
-   "BWO-2026-3486"
+   "BWO-2026-3469",
+   "BWO-2026-3476",
+   "BWO-2026-3486",
+   "BWO-2026-3535"
   ],
   "primary_category": "Human trafficking",
   "tags": [
@@ -31559,13 +30687,37 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "Spanish"
+    },
+    {
+     "publisher": "Punto Norte",
+     "url": "https://puntonorte.info/2026/11/28/detienen-a-red-de-trafico-de-migrantes-brasilenos-a-eu-por-tijuana/",
+     "date": "2026-11-28",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "Spanish"
+    },
+    {
+     "publisher": "TV Azteca",
+     "url": "https://www.tvazteca.com/aztecanoticias/detienen-a-la-chefona-por-trata-de-personas-de-brasil-a-eu-que-pasaba-por-mexico-revelan-como-operaba/?outputType=amp",
+     "date": "2026-11-28",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "es"
+    },
+    {
+     "publisher": "Guardia Nocturna",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVzRlWkdpWF93WlBSRFVCRWR1dERES1VSeXlXX0hBNnNmQV8yN01UM3NuSFExYk1YVHJ2S2x1dHoyMDVBMnp2cHNqSmxsYUdtdzZod2NhNVNUVDZFYmxzazJwTS1KbndRYm85RWtURlA5bEVWOFhGX0poS092aThIVW1kR1ZfTWowYVU4cDhod2xkWV90akMzRWI0S3EtLWxMVnN5Y3RfZjdON3BKblptRElmbnVlczY3LWVkajltYnJMZXVtcmc?oc=5",
+     "date": "2026-11-29",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "Spanish"
     }
    ],
    "type": "News report",
    "language": "Spanish",
-   "supporting": 6,
+   "supporting": 9,
    "independent": 1,
-   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 9 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Not stated in the report: when it happened"
@@ -41884,144 +41036,6 @@
   "uncertainty": [],
   "last_updated": "2026-11-27",
   "related": []
- },
- {
-  "title": "Canada extends Ebola travel restrictions as outbreak rages on",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFFOWNaSTZKZmRuNFdLTWxDb3RqdkI4blpYRTFmSDVoc0Q0aE1sYmdSR3dBeERrYTNYaG44LVFESU1yLVhXc25nN0dyemd0MWFRRFJSUTNoeXUwVkUyd0FNbEV0MzR1alNPbWVFdDlmdFJtNUhTS0c2QmVMM01ScU8wRW8ybXY0cjMyeE1nYw?oc=5",
-  "date": "2026-11-27",
-  "source": "insauga.com",
-  "lang": "en",
-  "via": "Google News CA",
-  "kind": "Update",
-  "categories": [
-   "Health travel rules"
-  ],
-  "matched_words": [
-   "ebola",
-   "outbreak",
-   "travel restrictions"
-  ],
-  "action": false,
-  "document_types": [],
-  "countries": [
-   "Canada"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "cf3864affab3",
-  "first_seen": "2026-11-29",
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-3422",
-  "primary_category": "Health travel rules",
-  "tags": [],
-  "groups": [
-   "Policy & Systems"
-  ],
-  "published": "2026-11-27",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      ""
-     ],
-     [
-      "Affected travellers / documents",
-      ""
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-11-27"
-     ],
-     [
-      "Effective date",
-      ""
-     ],
-     [
-      "Exceptions",
-      ""
-     ],
-     [
-      "Status",
-      ""
-     ],
-     [
-      "Official guidance link",
-      "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada.html"
-     ]
-    ]
-   ]
-  ],
-  "sources": [
-   {
-    "publisher": "insauga.com",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFFOWNaSTZKZmRuNFdLTWxDb3RqdkI4blpYRTFmSDVoc0Q0aE1sYmdSR3dBeERrYTNYaG44LVFESU1yLVhXc25nN0dyemd0MWFRRFJSUTNoeXUwVkUyd0FNbEV0MzR1alNPbWVFdDlmdFJtNUhTS0c2QmVMM01ScU8wRW8ybXY0cjMyeE1nYw?oc=5",
-    "date": "2026-11-27",
-    "lang": "en"
-   }
-  ],
-  "nationality": [],
-  "corrections": [],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "insauga.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFFOWNaSTZKZmRuNFdLTWxDb3RqdkI4blpYRTFmSDVoc0Q0aE1sYmdSR3dBeERrYTNYaG44LVFESU1yLVhXc25nN0dyemd0MWFRRFJSUTNoeXUwVkUyd0FNbEV0MzR1alNPbWVFdDlmdFJtNUhTS0c2QmVMM01ScU8wRW8ybXY0cjMyeE1nYw?oc=5",
-     "date": "2026-11-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "en"
-    }
-   ],
-   "type": "News report",
-   "language": "en",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-11-29",
-  "related": [
-   "BWO-2026-3128",
-   "BWO-2026-3061",
-   "BWO-2026-1544"
-  ]
  },
  {
   "title": "Anguilla - Level 1: Exercise Normal Precautions",
@@ -54490,7 +53504,8 @@
    "CIC News",
    "Pulse Uganda",
    "The Economic Times",
-   "cedarnews.net"
+   "cedarnews.net",
+   "insauga.com"
   ],
   "sources": [
    {
@@ -54518,6 +53533,12 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzd0WWxnZ3ZIRXJPZ3AzMlJhT2xPZVBxYkJzN2pBM0U0dWlzaHhFTDRMTEFqSGpHX29qaXc4bmtTREl2bmttcDVSRkxPMFdnQ1d4eGxlckN1a2lSTWpTYS04MVNsRUs2ZjU4WE9oczMySkJmc2U4b0hpLVhycndBU3NzZy1yN1g4Y1piQ1pB?oc=5",
     "date": "2026-11-29",
     "lang": "en"
+   },
+   {
+    "publisher": "insauga.com",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFFOWNaSTZKZmRuNFdLTWxDb3RqdkI4blpYRTFmSDVoc0Q0aE1sYmdSR3dBeERrYTNYaG44LVFESU1yLVhXc25nN0dyemd0MWFRRFJSUTNoeXUwVkUyd0FNbEV0MzR1alNPbWVFdDlmdFJtNUhTS0c2QmVMM01ScU8wRW8ybXY0cjMyeE1nYw?oc=5",
+    "date": "2026-11-27",
+    "lang": "en"
    }
   ],
   "score": 0,
@@ -54530,6 +53551,7 @@
    "BWO-2026-3166",
    "BWO-2026-3290",
    "BWO-2026-3313",
+   "BWO-2026-3422",
    "BWO-2026-3423",
    "BWO-2026-3432",
    "BWO-2026-3558"
@@ -54622,6 +53644,14 @@
      "lang": "English"
     },
     {
+     "publisher": "insauga.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQnFFOWNaSTZKZmRuNFdLTWxDb3RqdkI4blpYRTFmSDVoc0Q0aE1sYmdSR3dBeERrYTNYaG44LVFESU1yLVhXc25nN0dyemd0MWFRRFJSUTNoeXUwVkUyd0FNbEV0MzR1alNPbWVFdDlmdFJtNUhTS0c2QmVMM01ScU8wRW8ybXY0cjMyeE1nYw?oc=5",
+     "date": "2026-11-27",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
+    },
+    {
      "publisher": "Pulse Uganda",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNW56RFhYWThnVWFYenhEdk42dDllSUExRThOU19MWnMtY3R6NV8zMlJjN0VyMjZFS1llWkhxWU1ZVFR4T0VWSDdTMnJadU1iMnMwVlY2OWZURlRubFE2bzJkV2ZGSzMzZmpqQzJOV19FR2VKbDRWMnQ1eGt3cnEtbG1TaXFoYlliM2Y1SUJGclhiczg2dmZkb21ZOGdIUzVs?oc=5",
      "date": "2026-11-28",
@@ -54648,16 +53678,16 @@
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 4,
+   "supporting": 5,
    "independent": 1,
-   "relationship": "1 independent source; 4 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 5 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-11-27",
   "related": [
-   "BWO-2026-3422",
    "BWO-2026-3061",
-   "BWO-2026-1544"
+   "BWO-2026-1544",
+   "BWO-2026-0768"
   ]
  },
  {
@@ -80288,7 +79318,6 @@
   "uncertainty": [],
   "last_updated": "2026-11-27",
   "related": [
-   "BWO-2026-3422",
    "BWO-2026-3128",
    "BWO-2026-1544"
   ]
@@ -272049,8 +271078,8 @@
   "last_updated": "2026-11-26",
   "related": [
    "BWO-2026-3128",
-   "BWO-2026-3422",
-   "BWO-2026-3061"
+   "BWO-2026-3061",
+   "BWO-2026-1760"
   ],
   "specialist": [
    [
