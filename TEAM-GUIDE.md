@@ -29,6 +29,8 @@ Everything runs automatically on GitHub, free of charge. No one needs to switch 
 1. **About 05:15 Jamaica time, every day:** GitHub starts the run (`.github/workflows/daily.yml`). A run takes
    about 30 minutes. GitHub sometimes starts scheduled runs hours late, so there are two back-up start times
    (07:15 and 10:15). A back-up runs only if that day's collection has not happened yet.
+   **A second collection runs about 12:45 Jamaica time** (back-up 14:45) so the site picks up the morning's news
+   the same day. It updates the site but sends no draft email: anything new it finds goes into the next morning's draft.
 2. **Collect:** it reads the official press releases first, then searches the news from the last 2 days
    (section 3).
 3. **Sort and extract:** it reads each headline and summary, decides which categories it belongs to, and pulls out the
@@ -698,3 +700,4 @@ Privacy rules are in `watch/privacy.py`.
 | 2026-11-28 | **Stricter journeys:** an interception is recorded only when the report says someone or something was stopped there, not because an airport or port is mentioned (interceptions went from 208 to 109). Origin and destination come from the opening of the article, and "nationals from X" no longer counts as an origin; older reads keep them only if the stored opening still names that country (origins went from 315 to 192), and recent ones are read again with the new rules. Cooperation news with no action reported (joining a network, signing an agreement) is now an Update (11 reports). |
 | 2026-11-28 | **Phone view:** compact side menu with Tools & settings, slimmer search, filters folded behind More filters and no longer pinned, story lists as a bottom sheet, and taller charts so legends fit. |
 | 2026-11-29 | New **Checks** tab: a click-to-open chart of where to look next (travel documents, visas, flights, people and companies, trafficking signs), drawn from one text file, `watch/tools/checks.md`, that can be edited on GitHub with one line per source. |
+| 2026-11-30 | The collection now also runs about 12:45 Jamaica time (back-up 14:45). It updates the site only; new alerts it finds go into the next morning's draft email. |

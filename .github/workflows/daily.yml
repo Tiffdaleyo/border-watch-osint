@@ -1,4 +1,4 @@
-# Runs the watch every morning, updates the live site and sends alert emails. Nothing waits for a review:
+# Runs the watch every morning and again a little after midday, updates the live site and sends alert emails. Nothing waits for a review:
 # reports listed in reviews.yaml get the "Reviewed" mark, the rest show as automatically collected.
 name: daily-border-watch-osint
 
@@ -7,6 +7,8 @@ on:
     - cron: "17 10 * * *"    # 10:17 UTC = 05:17 in Jamaica (GitHub often starts scheduled runs late, so start early)
     - cron: "17 12 * * *"    # back-up: 07:17 in Jamaica, runs only if the morning run has not happened yet
     - cron: "17 15 * * *"    # second back-up: 10:17 in Jamaica, same rule
+    - cron: "47 17 * * *"    # midday run: 12:47 in Jamaica (no draft email; new alerts go in the next morning's draft)
+    - cron: "47 19 * * *"    # back-up: 14:47 in Jamaica, runs only if the midday run has not happened yet
   workflow_dispatch:          # adds a "Run workflow" button so you can run it by hand
     inputs:
       days:
@@ -35,8 +37,11 @@ jobs:
       - name: Skip if today's collection already ran (back-up start times)
         id: guard
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && git log --since="$(date -u +%F)T00:00:00Z" --format=%s | grep -q "^Daily update"; then
-            echo "Today's collection already ran; nothing to do."; echo "skip=true" >> "$GITHUB_OUTPUT"
+          label="Daily update"
+          case "${{ github.event.schedule }}" in "47 "*) label="Midday update"; echo "midday=true" >> "$GITHUB_OUTPUT";; esac
+          echo "label=$label" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "schedule" ] && git log --since="$(date -u +%F)T00:00:00Z" --format=%s | grep -q "^$label"; then
+            echo "This collection already ran today; nothing to do."; echo "skip=true" >> "$GITHUB_OUTPUT"
           fi
       - uses: actions/setup-python@v5
         if: steps.guard.outputs.skip != 'true'
@@ -46,7 +51,7 @@ jobs:
         if: steps.guard.outputs.skip != 'true'
       - name: Search the news, analyse and rebuild the website
         if: steps.guard.outputs.skip != 'true'
-        run: python -u run.py --days "${{ github.event.inputs.days || '2' }}" ${{ github.event.inputs.official_only == 'true' && '--official-only' || '' }}
+        run: python -u run.py --days "${{ github.event.inputs.days || '2' }}" ${{ github.event.inputs.official_only == 'true' && '--official-only' || '' }} ${{ steps.guard.outputs.midday == 'true' && '--no-draft' || '' }}
         env:                  # email settings for alerts (kept as secrets; nothing is sent until they are added)
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
@@ -59,5 +64,5 @@ jobs:
           git config user.name  "border-watch-osint-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data docs
-          git diff --cached --quiet || git commit -m "Daily update $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "${{ steps.guard.outputs.label }} $(date -u +%F)"
           git push || (git pull --rebase -X theirs origin main && git push)

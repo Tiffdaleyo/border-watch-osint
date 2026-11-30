@@ -33,6 +33,7 @@ def main():
                     help="the reviewer checked the draft alerts: email them to the team (after applying reviews.yaml)")
     ap.add_argument("--publish", action="store_true",
                     help="rebuild the live site in docs/ (alerts are sent only with --send-alerts)")
+    ap.add_argument("--no-draft", action="store_true", help="collect and publish but do not email the draft alerts (midday run)")
     ap.add_argument("--official-only", action="store_true", help="only read the official press-release feeds (no news search)")
     args = ap.parse_args()
 
@@ -121,7 +122,7 @@ def main():
     # the rest stay "Automatically collected" (or "Awaiting review" when the outcome needs checking).
     # Alert email for new high-priority or home-country incidents: a DRAFT goes to the reviewer after each search run;
     # the team gets the alerts only when the reviewer runs send-alerts (--send-alerts).
-    if not args.rebuild and not args.demo and not args.draft:
+    if not args.rebuild and not args.demo and not args.draft and not args.no_draft:
         alerts.send(events, today, site, draft=True)
     if args.send_alerts:
         alerts.send(events, today, site)
