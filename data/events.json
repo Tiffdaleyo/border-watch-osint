@@ -925,7 +925,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -1779,6 +1779,29 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Hub News",
+     "url": "https://hubnetwork.in/northeast-emerges-as-key-corridor-in-indias-expanding-drug-smuggling-networks/",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for methamphetamine: 226.55 kg, 5 kg (may be separate seizures or totals)",
+   "Different quantities stated for heroin: 3.083 kg, 66.79 kg (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-06",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Heroin",
@@ -1849,30 +1872,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Hub News",
-     "url": "https://hubnetwork.in/northeast-emerges-as-key-corridor-in-indias-expanding-drug-smuggling-networks/",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for methamphetamine: 226.55 kg, 5 kg (may be separate seizures or totals)",
-   "Different quantities stated for heroin: 3.083 kg, 66.79 kg (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-06",
-  "related": []
+  ]
  },
  {
   "title": "Argentina's citizenship-by-investment scheme may require Schengen visa access: Advisers",
@@ -4015,469 +4015,6 @@
   "related": []
  },
  {
-  "title": "Hong Kong customs bust four drug smuggling cases at airport in two days",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVoyWDB4QjBlMW5GLWR4RTBrNE40MnA5TkNvRjVsS1pkS19YTVM0YTZ3TDQ2RUx3SnloT0s1T3FPaXU4SHF3ZmFBSU1uNldkZ3psVlR0dlhobDhqbURpNk5VV0NPdFJzLWRjV3ZVa21WZUwyem1menRuRWg4ckRoMGJCWkRFY1FWbEpJajI5VXVFdXRuaFlYQkQ4YVdubWc?oc=5",
-  "date": "2026-12-06",
-  "source": "China Labour Bulletin",
-  "lang": "en",
-  "via": "Google News GB",
-  "kind": "Incident",
-  "categories": [
-   "Drug trafficking"
-  ],
-  "matched_words": [
-   "drug smuggling"
-  ],
-  "action": false,
-  "document_types": [],
-  "countries": [
-   "Hong Kong",
-   "Thailand",
-   "Argentina"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 4,
-  "weight_kg": 17.3,
-  "id": "bdac893ea68f",
-  "first_seen": "2026-12-06",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "China Labour Bulletin",
-    "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-customs-bust-four-drug-smuggling-cases-at-airport-60d4a7",
-    "date": "2026-12-06"
-   }
-  ],
-  "source_url": "https://clb.org.hk/en/hong-kong/Hong-Kong-customs-bust-four-drug-smuggling-cases-at-airport-60d4a7",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-06",
-   "event_date": "2026-12-06",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Incident",
-   "lead": "Hong Kong Hong Kong customs bust four drug smuggling cases at airport in two days Hong Kong Customs arrested four passengers at the airport between 5 and 6 December 2026, seizing about 17.3kg of suspected cannabis, 3.6kg of suspected ice and 99 untaxed…",
-   "categories": [
-    "Drug trafficking"
-   ],
-   "countries": [
-    "Hong Kong",
-    "Thailand",
-    "Argentina"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 4,
-   "weight_kg": 17.3,
-   "origin": "",
-   "destination": "",
-   "terms": [
-    "airport"
-   ],
-   "agencies": [
-    "Customs"
-   ],
-   "outcome": "Charged",
-   "transport": "Air passenger",
-   "location": {
-    "cities": [
-     "Argentine (Argentina)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Hong Kong Hong Kong customs bust four drug smuggling cases at airport in two days Hong Kong Customs arrested four passengers at the airport between 5 and 6 December 2026, seizing about 17.3kg of suspected cannabis, 3.6kg of suspected ice and 99 untaxed cigarettes. Two suspects have been charged and will appear in court on 7 December.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [
-    "China",
-    "Argentina"
-   ],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Suspected cannabis; Suspected tobacco"
-    ],
-    [
-     "Confirmation status",
-     "Suspected"
-    ],
-    [
-     "Quantity and unit (original)",
-     "about 17.3kg (Cannabis); 3.6kg (Tobacco); 99 untaxed cigarettes (Tobacco); about 6.5 kilograms (Cannabis); about 7.8 kilograms (Cannabis)"
-    ],
-    [
-     "Standardised quantity",
-     "Same as original"
-    ],
-    [
-     "Quantity qualifier",
-     "Approximate; Exact"
-    ],
-    [
-     "Concealment method",
-     "hidden inside two boxes disguised as books in"
-    ],
-    [
-     "Concealment category",
-     "Luggage contents"
-    ],
-    [
-     "Shipment / transport type",
-     "Passenger baggage"
-    ],
-    [
-     "Declared commodity",
-     "books"
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     "Customs"
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Charged; Arrest"
-    ]
-   ],
-   "seizures": [
-    {
-     "substance": "Cannabis",
-     "suspected": true,
-     "original": "about 17.3kg",
-     "qty": 17.3,
-     "unit": "kg",
-     "std_qty": 17.3,
-     "std_unit": "kg",
-     "qualifier": "Approximate",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Tobacco",
-     "suspected": true,
-     "original": "3.6kg",
-     "qty": 3.6,
-     "unit": "kg",
-     "std_qty": 3.6,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Tobacco",
-     "suspected": true,
-     "original": "99 untaxed cigarettes",
-     "qty": 99.0,
-     "unit": "cigarettes",
-     "std_qty": 99.0,
-     "std_unit": "cigarettes",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Cannabis",
-     "suspected": true,
-     "original": "about 6.5 kilograms",
-     "qty": 6.5,
-     "unit": "kg",
-     "std_qty": 6.5,
-     "std_unit": "kg",
-     "qualifier": "Approximate",
-     "background": false,
-     "main": false
-    },
-    {
-     "substance": "Cannabis",
-     "suspected": true,
-     "original": "about 7.8 kilograms",
-     "qty": 7.8,
-     "unit": "kg",
-     "std_qty": 7.8,
-     "std_unit": "kg",
-     "qualifier": "Approximate",
-     "background": false,
-     "main": false
-    }
-   ]
-  },
-  "lead": "Hong Kong Hong Kong customs bust four drug smuggling cases at airport in two days Hong Kong Customs arrested four passengers at the airport between 5 and 6 December 2026, seizing about 17.3kg of suspected cannabis, 3.6kg of suspected ice and 99 untaxed…",
-  "score": 15,
-  "level": "Low",
-  "reasons": [
-   "Detected at an airport or border post (+5: airport)",
-   "Large quantity: about 17.3 kg (+10)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-6458",
-  "primary_category": "Drug trafficking",
-  "tags": [],
-  "groups": [
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-06",
-  "event_date": "2026-12-06",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "Argentine (Argentina)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Air passenger",
-  "outcome": "Charged",
-  "outcome_note": "",
-  "agencies": [
-   "Customs"
-  ],
-  "summary_text": "Hong Kong Hong Kong customs bust four drug smuggling cases at airport in two days Hong Kong Customs arrested four passengers at the airport between 5 and 6 December 2026, seizing about 17.3kg of suspected cannabis, 3.6kg of suspected ice and 99 untaxed cigarettes. Two suspects have been charged and will appear in court on 7 December.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Suspected cannabis; Suspected tobacco"
-     ],
-     [
-      "Confirmation status",
-      "Suspected"
-     ],
-     [
-      "Quantity and unit (original)",
-      "about 17.3kg (Cannabis); 3.6kg (Tobacco); 99 untaxed cigarettes (Tobacco); about 6.5 kilograms (Cannabis); about 7.8 kilograms (Cannabis)"
-     ],
-     [
-      "Standardised quantity",
-      "Same as original"
-     ],
-     [
-      "Quantity qualifier",
-      "Approximate; Exact"
-     ],
-     [
-      "Concealment method",
-      "hidden inside two boxes disguised as books in"
-     ],
-     [
-      "Concealment category",
-      "Luggage contents"
-     ],
-     [
-      "Shipment / transport type",
-      "Passenger baggage"
-     ],
-     [
-      "Declared commodity",
-      "books"
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      "Customs"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Charged; Arrest"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "China",
-   "Argentina"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-06"
-   }
-  ],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis",
-   "Tobacco"
-  ],
-  "concealment_types": [
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": true,
-    "original": "about 17.3kg",
-    "qty": 17.3,
-    "unit": "kg",
-    "std_qty": 17.3,
-    "std_unit": "kg",
-    "qualifier": "Approximate",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Tobacco",
-    "suspected": true,
-    "original": "3.6kg",
-    "qty": 3.6,
-    "unit": "kg",
-    "std_qty": 3.6,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Tobacco",
-    "suspected": true,
-    "original": "99 untaxed cigarettes",
-    "qty": 99.0,
-    "unit": "cigarettes",
-    "std_qty": 99.0,
-    "std_unit": "cigarettes",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Cannabis",
-    "suspected": true,
-    "original": "about 6.5 kilograms",
-    "qty": 6.5,
-    "unit": "kg",
-    "std_qty": 6.5,
-    "std_unit": "kg",
-    "qualifier": "Approximate",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Cannabis",
-    "suspected": true,
-    "original": "about 7.8 kilograms",
-    "qty": 7.8,
-    "unit": "kg",
-    "std_qty": 7.8,
-    "std_unit": "kg",
-    "qualifier": "Approximate",
-    "background": false,
-    "main": false
-   }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "China Labour Bulletin",
-     "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-customs-bust-four-drug-smuggling-cases-at-airport-60d4a7",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: about 17.3kg, about 6.5 kilograms, about 7.8 kilograms (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-06",
-  "related": [
-   "BWO-2026-1694",
-   "BWO-2026-0283",
-   "BWO-2026-6451"
-  ]
- },
- {
   "title": "China extends visa-free travel for UK travellers until end of 2028",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWU40bmQ2eU44MGU1eldONDZjaXhzWGUtNnQ0NFhfSGkxTlJtbWgyTG93QnlpWlVDS1ZQaDRlQTk1X01zWFJuUjF5N2xYLXNxWGZERXh2RlgxNW5NaGhqQWI3XzZFQ3U1MkU2Y29ydEV3YXBPYVhuaDk4NlBKVmxXUkZoTUlJS1drQkZXUWgyZzBFOGVkT3M4ck9xbTN2aHczb0pidWdxVTB6WlIx?oc=5",
@@ -4850,7 +4387,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 30,
@@ -5224,11 +4761,18 @@
   "weight_kg": 6.5,
   "id": "ad5da1e16454",
   "first_seen": "2026-12-06",
-  "other_sources": [],
+  "other_sources": [
+   "China Labour Bulletin"
+  ],
   "sources": [
    {
     "publisher": "www.info.gov.hk",
     "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600602.htm",
+    "date": "2026-12-06"
+   },
+   {
+    "publisher": "China Labour Bulletin",
+    "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-customs-bust-four-drug-smuggling-cases-at-airport-60d4a7",
     "date": "2026-12-06"
    }
   ],
@@ -5541,6 +5085,43 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "www.info.gov.hk",
+     "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600602.htm",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "China Labour Bulletin",
+     "url": "https://clb.org.hk/en/hong-kong/Hong-Kong-customs-bust-four-drug-smuggling-cases-at-airport-60d4a7",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 1,
+   "independent": 1,
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: about 6.5kg, about 6kg, about 7.8kg (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-06",
+  "related": [
+   "BWO-2026-1694",
+   "BWO-2026-1004",
+   "BWO-2026-0283"
+  ],
+  "merged_ids": [
+   "BWO-2026-6458"
+  ],
   "insider_roles": [
    "Customs officer"
   ],
@@ -5602,32 +5183,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "www.info.gov.hk",
-     "url": "https://www.info.gov.hk/gia/general/202612/06/P2026120600602.htm",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: about 6.5kg, about 6kg, about 7.8kg (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-06",
-  "related": [
-   "BWO-2026-1694",
-   "BWO-2026-6458",
-   "BWO-2026-1004"
   ]
  },
  {
@@ -5909,13 +5464,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -5937,7 +5485,14 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-06",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Human trafficking, skipping the queue, and AI warning: What you need to know if you're travelling this festive season",
@@ -7911,7 +7466,8 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-06",
-  "related": []
+  "related": [],
+  "lead": "The four-year visa, which opened for applications on November 24, 2025, allows eligible foreign investors to live and work in New Zealand while actively managing a business."
  },
  {
   "title": "SA moving towards fully biometric border security: Schreiber",
@@ -7950,7 +7506,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -8112,7 +7668,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -8530,6 +8086,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Hub News",
+     "url": "https://hubnetwork.in/how-drug-traffickers-are-exploiting-meghalayas-roads-taxis-ambulances-and-courier-networks/",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-06",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Heroin",
@@ -8564,29 +8142,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Hub News",
-     "url": "https://hubnetwork.in/how-drug-traffickers-are-exploiting-meghalayas-roads-taxis-ambulances-and-courier-networks/",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-06",
-  "related": []
+  ]
  },
  {
   "title": "Report Visa Fraud Form DS-5544: State Plans for 55,000 Tips a Year",
@@ -12079,7 +11635,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -12181,7 +11737,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -12310,7 +11866,7 @@
   "id": "62bac52fe285",
   "first_seen": "2026-12-06",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -12768,7 +12324,7 @@
   "id": "58168fc6a20f",
   "first_seen": "2026-12-06",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -14797,6 +14353,26 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Assam Tribune",
+     "url": "https://assamtribune.com/north-east/golden-triangle-fuels-drug-trafficking-through-northeast-dri-flags-border-routes-1623649",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-06",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -14884,27 +14460,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "The Assam Tribune",
-     "url": "https://assamtribune.com/north-east/golden-triangle-fuels-drug-trafficking-through-northeast-dri-flags-border-routes-1623649",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-06",
-  "related": []
+  ]
  },
  {
   "title": "FIA recovers two Bangladeshi nationals, arrests human trafficking network ringleader in Karachi",
@@ -15628,6 +15184,32 @@
    "basis": "Place of interception stated in report",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/mumbai/mumbai-customs-seize-contraband-worth-82-crore-arrest-28-at-airport",
+     "date": "2026-12-06",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for tobacco: 64,474 cigarette sticks, approximately 69,322 cartons (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-06",
+  "related": [
+   "BWO-2026-6113",
+   "BWO-2026-1987",
+   "BWO-2026-5211"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis",
@@ -15714,32 +15296,6 @@
     "background": true,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/mumbai/mumbai-customs-seize-contraband-worth-82-crore-arrest-28-at-airport",
-     "date": "2026-12-06",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for tobacco: 64,474 cigarette sticks, approximately 69,322 cartons (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-06",
-  "related": [
-   "BWO-2026-6113",
-   "BWO-2026-1987",
-   "BWO-2026-5211"
   ]
  },
  {
@@ -16884,7 +16440,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 10,
@@ -17010,26 +16566,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "over 13kg",
-    "qty": 13.0,
-    "unit": "kg",
-    "std_qty": 13.0,
-    "std_unit": "kg",
-    "qualifier": "More than",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -17051,7 +16587,27 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2026-12-06",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cannabis",
+    "suspected": false,
+    "original": "over 13kg",
+    "qty": 13.0,
+    "unit": "kg",
+    "std_qty": 13.0,
+    "std_unit": "kg",
+    "qualifier": "More than",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "British man faces four cases, deportation after Koh Samui arrest",
@@ -21558,7 +21114,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -22448,7 +22004,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -23783,7 +23339,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -27138,7 +26694,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 10,
@@ -28532,6 +28088,32 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: Kenya; origin not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Nigeria Info FM",
+     "url": "https://www.nigeriainfo.fm/news/homepageabuja/south-african-golfer-kenyan-chef-jailed-for-importing-50kg-of-cannabis-into-nigeria/",
+     "date": "2026-12-05",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-06",
+  "related": [
+   "BWO-2026-1660",
+   "BWO-2026-5634",
+   "BWO-2026-5403"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis"
@@ -28566,32 +28148,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Nigeria Info FM",
-     "url": "https://www.nigeriainfo.fm/news/homepageabuja/south-african-golfer-kenyan-chef-jailed-for-importing-50kg-of-cannabis-into-nigeria/",
-     "date": "2026-12-05",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-06",
-  "related": [
-   "BWO-2026-1660",
-   "BWO-2026-5634",
-   "BWO-2026-5403"
   ]
  },
  {
@@ -29790,7 +29346,7 @@
   "id": "8dad05c86181",
   "first_seen": "2026-12-06",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -35773,7 +35329,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -39348,7 +38904,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -41315,7 +40871,7 @@
   "id": "2b600a4e2bb6",
   "first_seen": "2026-12-06",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -49233,7 +48789,6 @@
   "uncertainty": [],
   "last_updated": "2026-12-04",
   "related": [
-   "BWO-2026-5809",
    "BWO-2026-6058",
    "BWO-2026-0585"
   ],
@@ -51556,12 +51111,57 @@
   "weight_kg": 0,
   "id": "eb10e8501fe1",
   "first_seen": "2026-12-04",
-  "other_sources": [],
+  "other_sources": [
+   "Anadolu Ajansı",
+   "Internazionale",
+   "Operativ Məlumat Mərkəzi",
+   "Reuters",
+   "ThePrint",
+   "شبكة يافا الإخبارية",
+   "صوت الإمارات"
+  ],
   "sources": [
    {
     "publisher": "Wisevoter",
     "url": "https://wisevoter.com/world/2026/12/04/police-arrest-12-english-channel-smuggling-network",
     "date": "2026-12-04"
+   },
+   {
+    "publisher": "صوت الإمارات",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaFJ6enRoUkJqR3NYckFKYlR4dGNJS3RzeGZSWXdrd1hNMUI1c3JiQ3hpQWxPek9TTkN2S2x3UHRXSWxFQ1RNNllZYzBhUVFQTTgxNDUzOE9iNTF0LUlORm5xZFF0V0tEa3Jkd0dxQ20zaTdYMDc5T2EzRmxzNEZtRjJhVGM3WFVBYVhPcHhROUVqYmd4WnpBT2N3Njg5UTM1SGstZDZtcGE5ckNLZlIxLUdyekhCNWo3SllhLXdWdW9mRXZBdFhFTVFmMGNPZy1XOWxZWVdxZGpoX29TbHJmbGRvbEJlZTdyMWZmLUh0SW5mNlBOREdXZVprMVNOVVVUNFhGLVlqc2N1TkNjQ0N3R0ZsTE4?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "publisher": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2FXMjUxNmdMLXNoVTNnVHdNbWd0bG4yeWxidnZUSXRTR2RNVjI2eXJERlktaXpKdUlqSW9MYzZjLWR1SVZIZWhnbnJWbWF1Snh3UnlFSTlHckZaWl9mNlBfZFI4M1ZnYnBWWXd0dU9MczZUS0FBNnVFUVBabGlOSlZvZVBTVG53aUgwVTFzRWF0eVdidW1DU3VVbmpZSnA2Y3pXZ09acVIxdFNVRzRB?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "publisher": "Internazionale",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlRDVFlqUVBUUEFQbmgxTVVVWUI1aU4wMWRRdDJxeGxNMmZnWmlZcmFONjVGemtWb1dJVFY1THRQTjZqTDYwOE9zaDZDMEVkdldBaFFIcVVuakhtUEVITmlSbzhGdDJTOUlidVc5MG4xZFgybXh4YllZRHNibmFEQXJ6ZDg0dS0tZmF2THV3ejQtUElyT0k2d1gwUWdtOVpvSExMY1QzeUtkZUVSZFM1bExTd2JqU2RKRjFOV3hsaE5zVlg5YTF0d1M1VlI3Ti1p?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
+   },
+   {
+    "publisher": "Operativ Məlumat Mərkəzi",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzZTMXd0T243U0I5ZXdxNjhrWkFUSUVyWHI1dXY0TEFkdzVtM0V0ME15eHl3UGFFcElfbDY3cU5Sb0wtcVh4aFk0bE5PSHhTQ1BicnpMeExqZzdKSmo1aERNa1cwTnJpYS1JUDhVZHM3THk3ZHRxeWd5VmNjdmJ3N0puWDhHaTBiN29ZRDNXbkFaQUdpYkQ0Qm1jOTNCZzNQM2tZU05UczRuM0FEZnRV?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "publisher": "Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGpIczRjblZ0ZE44VGRyYXZMYzRaR3NmOWFpc0otamxodWlKTzB2QjdweTJIR1Ryb2hCcVdaQTUzVmJoMGt4MWxtX0NnUldDMnNmOVFMVTlGNjhJc20yczJtVERqZ00ydWFMaUM4RndLcUVmSURDZGFpSjdwUUwtbUtTYzNOLWFlemlEb0U1VzNfVVdkMnJBdlhKUGZCUGF6NjVvVnZsMEJpR3piZ2tFZFBUWVI?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "publisher": "شبكة يافا الإخبارية",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IdWxqMjZFTllDSDJqTDZhcEpOeXhrQ1hvSDMyZWhROHhBN2FnQ0VidkVlX0o1Z21GUkNMYWNJQkZ3MURwZXZfS2JMbVNaY1VT?oc=5",
+    "date": "2026-12-04"
+   },
+   {
+    "publisher": "ThePrint",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzh6dmhTUVZMOFpGSUVsVmxIV0FwcEIzQ1c1c0lXNWgxcmZIS1Boc0VlWmlvRjZ5Vk1nZVZuZG9rVnFtLXFRUVRVNm8zR0VIQ2otYXplR0Zvbm1rNTRmU3diY2owLXowOFRwVWZ0RmhvY1lyR0F5b0xtQXhOWk9GVWtLc2k1THRnVlZ3TFR0S3o3YmE5Q0tKNEFEZ3BDMTBacXJhaUVxcDdEQdIBrwFBVV95cUxNWkFZVkxoU0hWZzVtSkl0bFhQSXVOZFFmNHZnaG1sTzVUNzJKdDM0clUyMVBUZUF2b3BZV2FqdmtMUjh2WTBoWkgzUFFKb1Z1dzJQY2dwQ0JPcTVyNmNyVmdGV1pER0ZIU21pNHFuWnpITERCaWc2X0t1RHRaNXNlSzQ0Tl9XTGVXcWEtU240OFVCS0VjdmgzWll6eEoxcVJZV1RxU2d1aGVncVhFdVJV?oc=5",
+    "date": "2026-12-04",
+    "lang": "en"
    }
   ],
   "source_url": "https://wisevoter.com/world/2026/12/04/police-arrest-12-english-channel-smuggling-network",
@@ -51877,20 +51477,90 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "صوت الإمارات",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaFJ6enRoUkJqR3NYckFKYlR4dGNJS3RzeGZSWXdrd1hNMUI1c3JiQ3hpQWxPek9TTkN2S2x3UHRXSWxFQ1RNNllZYzBhUVFQTTgxNDUzOE9iNTF0LUlORm5xZFF0V0tEa3Jkd0dxQ20zaTdYMDc5T2EzRmxzNEZtRjJhVGM3WFVBYVhPcHhROUVqYmd4WnpBT2N3Njg5UTM1SGstZDZtcGE5ckNLZlIxLUdyekhCNWo3SllhLXdWdW9mRXZBdFhFTVFmMGNPZy1XOWxZWVdxZGpoX29TbHJmbGRvbEJlZTdyMWZmLUh0SW5mNlBOREdXZVprMVNOVVVUNFhGLVlqc2N1TkNjQ0N3R0ZsTE4?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2FXMjUxNmdMLXNoVTNnVHdNbWd0bG4yeWxidnZUSXRTR2RNVjI2eXJERlktaXpKdUlqSW9MYzZjLWR1SVZIZWhnbnJWbWF1Snh3UnlFSTlHckZaWl9mNlBfZFI4M1ZnYnBWWXd0dU9MczZUS0FBNnVFUVBabGlOSlZvZVBTVG53aUgwVTFzRWF0eVdidW1DU3VVbmpZSnA2Y3pXZ09acVIxdFNVRzRB?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Internazionale",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlRDVFlqUVBUUEFQbmgxTVVVWUI1aU4wMWRRdDJxeGxNMmZnWmlZcmFONjVGemtWb1dJVFY1THRQTjZqTDYwOE9zaDZDMEVkdldBaFFIcVVuakhtUEVITmlSbzhGdDJTOUlidVc5MG4xZFgybXh4YllZRHNibmFEQXJ6ZDg0dS0tZmF2THV3ejQtUElyT0k2d1gwUWdtOVpvSExMY1QzeUtkZUVSZFM1bExTd2JqU2RKRjFOV3hsaE5zVlg5YTF0d1M1VlI3Ti1p?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
+    },
+    {
+     "publisher": "Operativ Məlumat Mərkəzi",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzZTMXd0T243U0I5ZXdxNjhrWkFUSUVyWHI1dXY0TEFkdzVtM0V0ME15eHl3UGFFcElfbDY3cU5Sb0wtcVh4aFk0bE5PSHhTQ1BicnpMeExqZzdKSmo1aERNa1cwTnJpYS1JUDhVZHM3THk3ZHRxeWd5VmNjdmJ3N0puWDhHaTBiN29ZRDNXbkFaQUdpYkQ0Qm1jOTNCZzNQM2tZU05UczRuM0FEZnRV?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGpIczRjblZ0ZE44VGRyYXZMYzRaR3NmOWFpc0otamxodWlKTzB2QjdweTJIR1Ryb2hCcVdaQTUzVmJoMGt4MWxtX0NnUldDMnNmOVFMVTlGNjhJc20yczJtVERqZ00ydWFMaUM4RndLcUVmSURDZGFpSjdwUUwtbUtTYzNOLWFlemlEb0U1VzNfVVdkMnJBdlhKUGZCUGF6NjVvVnZsMEJpR3piZ2tFZFBUWVI?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "شبكة يافا الإخبارية",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IdWxqMjZFTllDSDJqTDZhcEpOeXhrQ1hvSDMyZWhROHhBN2FnQ0VidkVlX0o1Z21GUkNMYWNJQkZ3MURwZXZfS2JMbVNaY1VT?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "ThePrint",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzh6dmhTUVZMOFpGSUVsVmxIV0FwcEIzQ1c1c0lXNWgxcmZIS1Boc0VlWmlvRjZ5Vk1nZVZuZG9rVnFtLXFRUVRVNm8zR0VIQ2otYXplR0Zvbm1rNTRmU3diY2owLXowOFRwVWZ0RmhvY1lyR0F5b0xtQXhOWk9GVWtLc2k1THRnVlZ3TFR0S3o3YmE5Q0tKNEFEZ3BDMTBacXJhaUVxcDdEQdIBrwFBVV95cUxNWkFZVkxoU0hWZzVtSkl0bFhQSXVOZFFmNHZnaG1sTzVUNzJKdDM0clUyMVBUZUF2b3BZV2FqdmtMUjh2WTBoWkgzUFFKb1Z1dzJQY2dwQ0JPcTVyNmNyVmdGV1pER0ZIU21pNHFuWnpITERCaWc2X0t1RHRaNXNlSzQ0Tl9XTGVXcWEtU240OFVCS0VjdmgzWll6eEoxcVJZV1RxU2d1aGVncVhFdVJV?oc=5",
+     "date": "2026-12-04",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 7,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "1 independent source; 7 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-04",
   "related": [
    "BWO-2026-6409",
    "BWO-2026-5946",
-   "BWO-2026-5809"
+   "BWO-2026-5662"
+  ],
+  "merged_ids": [
+   "BWO-2026-5809",
+   "BWO-2026-5823",
+   "BWO-2026-5871",
+   "BWO-2026-5926",
+   "BWO-2026-5972",
+   "BWO-2026-6016",
+   "BWO-2026-6019",
+   "BWO-2026-6149",
+   "BWO-2026-6186",
+   "BWO-2026-6218",
+   "BWO-2026-6220",
+   "BWO-2026-6314"
   ]
  },
  {
@@ -58553,17 +58223,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Cannabis",
-   "Firearms",
-   "Ammunition",
-   "Cash"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -58585,7 +58244,18 @@
   "last_updated": "2026-12-06",
   "related": [
    "BWO-2026-5768"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine",
+   "Cannabis",
+   "Firearms",
+   "Ammunition",
+   "Cash"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Four jailed after cocaine dropped into Dover Straits from shipping container",
@@ -65546,6 +65216,7 @@
   "agency_country": "United States",
   "kind": "Incident",
   "categories": [
+   "Irregular migration",
    "Migrant smuggling"
   ],
   "matched_words": [
@@ -65558,7 +65229,7 @@
   ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "United States",
   "documents_count": 0,
   "people_count": 0,
   "weight_kg": 0,
@@ -65727,7 +65398,9 @@
   "region": false,
   "event_id": "BWO-2026-5845",
   "primary_category": "Migrant smuggling",
-  "tags": [],
+  "tags": [
+   "Irregular migration"
+  ],
   "groups": [
    "Migration & Facilitation"
   ],
@@ -65815,12 +65488,12 @@
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
+   "destination": "United States",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: United States; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -65847,7 +65520,9 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [],
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
   "last_updated": "2026-12-06",
   "related": [],
   "merged_ids": [
@@ -71975,17 +71650,20 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
-   "Irregular migration"
+   "Irregular migration",
+   "Migrant smuggling"
   ],
   "matched_words": [
    "migrants + sentenced"
   ],
   "action": true,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "United States"
+  ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "United States",
   "documents_count": 0,
   "people_count": 3,
   "weight_kg": 0,
@@ -72169,8 +71847,10 @@
   "merged_ids": [
    "BWO-2026-6372"
   ],
-  "primary_category": "Irregular migration",
-  "tags": [],
+  "primary_category": "Migrant smuggling",
+  "tags": [
+   "Irregular migration"
+  ],
   "groups": [
    "Migration & Facilitation"
   ],
@@ -72192,7 +71872,41 @@
   "summary_text": "A New York man known as \"Ginger\" has been sentenced to life in federal prison for leading a human smuggling enterprise that left three migrants dead in a 2024 crash in the Texas border city of Del Rio, prosecutors said. Carlos Alberto Gonzalez, 34, pleaded guilty in June to conspiracy to illegally transport migrants resulting in death, according to the U.S. Attorney's Office for the Western District of Texas. Three other migrants were seriously injured in the May 28, 2024, rollover crash, authorities said.",
   "caribbean_connection": [],
   "jamaica_connection": [],
-  "specialist": [],
+  "specialist": [
+   [
+    "Migrant smuggling",
+    [
+     [
+      "Reported origin",
+      ""
+     ],
+     [
+      "Reported transit",
+      ""
+     ],
+     [
+      "Reported destination",
+      "United States"
+     ],
+     [
+      "Transport mode",
+      "Air passenger"
+     ],
+     [
+      "People intercepted",
+      "3"
+     ],
+     [
+      "Alleged facilitators (role)",
+      "Smugglers / guides; Driver / transporter"
+     ],
+     [
+      "Reported fees and currency",
+      ""
+     ]
+    ]
+   ]
+  ],
   "nationality": [],
   "corrections": [
    {
@@ -72208,12 +71922,12 @@
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
+   "destination": "United States",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: United States; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -72241,10 +71955,11 @@
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
-   "Not stated in the report: where it happened"
+   "Journey only partly stated"
   ],
   "last_updated": "2026-12-06",
-  "related": []
+  "related": [],
+  "lead": "A New York man known as \"Ginger\" has been sentenced to life in federal prison for leading a human smuggling enterprise that left three migrants dead in a 2024 crash in the Texas border city of Del Rio, prosecutors said."
  },
  {
   "title": "Upcoming Lithuanian EU Council Presidency to Focus on Visa Restrictions for Russian Citizens",
@@ -76776,7 +76491,8 @@
    "BWO-2026-5994",
    "BWO-2026-6202",
    "BWO-2026-6309",
-   "BWO-2026-6450"
+   "BWO-2026-6450",
+   "BWO-2026-6483"
   ],
   "official": true,
   "primary_category": "Firearms and ammunition",
@@ -78965,576 +78681,6 @@
   "seizures": []
  },
  {
-  "title": "Europol announces the arrest of 12 people in an operation against migrant smuggling.",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaFJ6enRoUkJqR3NYckFKYlR4dGNJS3RzeGZSWXdrd1hNMUI1c3JiQ3hpQWxPek9TTkN2S2x3UHRXSWxFQ1RNNllZYzBhUVFQTTgxNDUzOE9iNTF0LUlORm5xZFF0V0tEa3Jkd0dxQ20zaTdYMDc5T2EzRmxzNEZtRjJhVGM3WFVBYVhPcHhROUVqYmd4WnpBT2N3Njg5UTM1SGstZDZtcGE5ckNLZlIxLUdyekhCNWo3SllhLXdWdW9mRXZBdFhFTVFmMGNPZy1XOWxZWVdxZGpoX29TbHJmbGRvbEJlZTdyMWZmLUh0SW5mNlBOREdXZVprMVNOVVVUNFhGLVlqc2N1TkNjQ0N3R0ZsTE4?oc=5",
-  "date": "2026-12-04",
-  "source": "صوت الإمارات",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Incident",
-  "categories": [
-   "Cash couriers",
-   "Drug trafficking",
-   "Firearms and ammunition",
-   "INTERPOL and watch lists",
-   "Irregular migration",
-   "Migrant smuggling"
-  ],
-  "matched_words": [
-   "europol",
-   "migrant smuggling",
-   "migrants + arrest"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [
-   "France",
-   "United Kingdom",
-   "Germany",
-   "Netherlands"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 12,
-  "weight_kg": 0,
-  "id": "6bc6e87d8a72",
-  "first_seen": "2026-12-05",
-  "other_sources": [
-   "Anadolu Ajansı",
-   "Internazionale",
-   "Operativ Məlumat Mərkəzi",
-   "Reuters",
-   "ThePrint",
-   "شبكة يافا الإخبارية"
-  ],
-  "sources": [
-   {
-    "publisher": "صوت الإمارات",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaFJ6enRoUkJqR3NYckFKYlR4dGNJS3RzeGZSWXdrd1hNMUI1c3JiQ3hpQWxPek9TTkN2S2x3UHRXSWxFQ1RNNllZYzBhUVFQTTgxNDUzOE9iNTF0LUlORm5xZFF0V0tEa3Jkd0dxQ20zaTdYMDc5T2EzRmxzNEZtRjJhVGM3WFVBYVhPcHhROUVqYmd4WnpBT2N3Njg5UTM1SGstZDZtcGE5ckNLZlIxLUdyekhCNWo3SllhLXdWdW9mRXZBdFhFTVFmMGNPZy1XOWxZWVdxZGpoX29TbHJmbGRvbEJlZTdyMWZmLUh0SW5mNlBOREdXZVprMVNOVVVUNFhGLVlqc2N1TkNjQ0N3R0ZsTE4?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "publisher": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2FXMjUxNmdMLXNoVTNnVHdNbWd0bG4yeWxidnZUSXRTR2RNVjI2eXJERlktaXpKdUlqSW9MYzZjLWR1SVZIZWhnbnJWbWF1Snh3UnlFSTlHckZaWl9mNlBfZFI4M1ZnYnBWWXd0dU9MczZUS0FBNnVFUVBabGlOSlZvZVBTVG53aUgwVTFzRWF0eVdidW1DU3VVbmpZSnA2Y3pXZ09acVIxdFNVRzRB?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "publisher": "Internazionale",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlRDVFlqUVBUUEFQbmgxTVVVWUI1aU4wMWRRdDJxeGxNMmZnWmlZcmFONjVGemtWb1dJVFY1THRQTjZqTDYwOE9zaDZDMEVkdldBaFFIcVVuakhtUEVITmlSbzhGdDJTOUlidVc5MG4xZFgybXh4YllZRHNibmFEQXJ6ZDg0dS0tZmF2THV3ejQtUElyT0k2d1gwUWdtOVpvSExMY1QzeUtkZUVSZFM1bExTd2JqU2RKRjFOV3hsaE5zVlg5YTF0d1M1VlI3Ti1p?oc=5",
-    "date": "2026-12-04",
-    "lang": "en"
-   },
-   {
-    "publisher": "Operativ Məlumat Mərkəzi",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzZTMXd0T243U0I5ZXdxNjhrWkFUSUVyWHI1dXY0TEFkdzVtM0V0ME15eHl3UGFFcElfbDY3cU5Sb0wtcVh4aFk0bE5PSHhTQ1BicnpMeExqZzdKSmo1aERNa1cwTnJpYS1JUDhVZHM3THk3ZHRxeWd5VmNjdmJ3N0puWDhHaTBiN29ZRDNXbkFaQUdpYkQ0Qm1jOTNCZzNQM2tZU05UczRuM0FEZnRV?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "publisher": "Anadolu Ajansı",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGpIczRjblZ0ZE44VGRyYXZMYzRaR3NmOWFpc0otamxodWlKTzB2QjdweTJIR1Ryb2hCcVdaQTUzVmJoMGt4MWxtX0NnUldDMnNmOVFMVTlGNjhJc20yczJtVERqZ00ydWFMaUM4RndLcUVmSURDZGFpSjdwUUwtbUtTYzNOLWFlemlEb0U1VzNfVVdkMnJBdlhKUGZCUGF6NjVvVnZsMEJpR3piZ2tFZFBUWVI?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "publisher": "شبكة يافا الإخبارية",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IdWxqMjZFTllDSDJqTDZhcEpOeXhrQ1hvSDMyZWhROHhBN2FnQ0VidkVlX0o1Z21GUkNMYWNJQkZ3MURwZXZfS2JMbVNaY1VT?oc=5",
-    "date": "2026-12-04"
-   },
-   {
-    "publisher": "ThePrint",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzh6dmhTUVZMOFpGSUVsVmxIV0FwcEIzQ1c1c0lXNWgxcmZIS1Boc0VlWmlvRjZ5Vk1nZVZuZG9rVnFtLXFRUVRVNm8zR0VIQ2otYXplR0Zvbm1rNTRmU3diY2owLXowOFRwVWZ0RmhvY1lyR0F5b0xtQXhOWk9GVWtLc2k1THRnVlZ3TFR0S3o3YmE5Q0tKNEFEZ3BDMTBacXJhaUVxcDdEQdIBrwFBVV95cUxNWkFZVkxoU0hWZzVtSkl0bFhQSXVOZFFmNHZnaG1sTzVUNzJKdDM0clUyMVBUZUF2b3BZV2FqdmtMUjh2WTBoWkgzUFFKb1Z1dzJQY2dwQ0JPcTVyNmNyVmdGV1pER0ZIU21pNHFuWnpITERCaWc2X0t1RHRaNXNlSzQ0Tl9XTGVXcWEtU240OFVCS0VjdmgzWll6eEoxcVJZV1RxU2d1aGVncVhFdVJV?oc=5",
-    "date": "2026-12-04",
-    "lang": "en"
-   }
-  ],
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-05",
-   "event_date": "2026-12-01",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Incident",
-   "lead": "12 arrested in Europol operation against English Channel migrant smugglers Investigation began after 3 migrants were targeted in attempted murder at camp in northern France in 2024, Europol says Burak Bir 04 December 2026•Update: 04 December 2026 Archive…",
-   "categories": [
-    "Cash couriers",
-    "Drug trafficking",
-    "Firearms and ammunition",
-    "INTERPOL and watch lists",
-    "Irregular migration",
-    "Migrant smuggling"
-   ],
-   "countries": [
-    "France",
-    "United Kingdom",
-    "Germany",
-    "Netherlands"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 12,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [
-    "network",
-    "networks",
-    "organised crime"
-   ],
-   "agencies": [
-    "Europol"
-   ],
-   "outcome": "Charged",
-   "transport": "Small vessel",
-   "location": {
-    "cities": [
-     "London (United Kingdom)"
-    ],
-    "ports": [],
-    "crossings": [
-     "English Channel"
-    ]
-   },
-   "summary_text": "12 arrested in Europol operation against English Channel migrant smugglers Investigation began after 3 migrants were targeted in attempted murder at camp in northern France in 2024, Europol says Burak Bir 04 December 2026•Update: 04 December 2026 Archive LONDON Authorities arrested 12 people across France, Germany, the Netherlands and the UK in a coordinated operation targeting a migrant smuggling network suspected of trafficking people across the English Channel, according to a Europol statement Friday.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Migrant smuggling",
-     [
-      [
-       "Reported origin",
-       ""
-      ],
-      [
-       "Reported transit",
-       ""
-      ],
-      [
-       "Reported destination",
-       ""
-      ],
-      [
-       "Transport mode",
-       "Small vessel"
-      ],
-      [
-       "People intercepted",
-       "12"
-      ],
-      [
-       "Alleged facilitators (role)",
-       "Smuggling network / ring; Smugglers / guides"
-      ],
-      [
-       "Reported fees and currency",
-       "€700; $758; €5,000"
-      ]
-     ]
-    ],
-    [
-     "Wanted-person interception",
-     [
-      [
-       "Notice or warrant",
-       ""
-      ],
-      [
-       "Agency reporting it",
-       "Europol"
-      ],
-      [
-       "Stated basis",
-       ""
-      ],
-      [
-       "Reported outcome",
-       "Arrested"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "English Channel (France)",
-   "interception_country": "France",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cocaine; Cannabis; Cash; Tobacco"
-    ],
-    [
-     "Confirmation status",
-     "Suspected"
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     "Clothing or footwear"
-    ],
-    [
-     "Shipment / transport type",
-     "Vessel; Vehicle"
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     "Europol"
-    ],
-    [
-     "Other seized items",
-     "Cash: £37,000"
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Charged; Arrest"
-    ]
-   ],
-   "seizures": []
-  },
-  "score": 25,
-  "level": "Medium",
-  "reasons": [
-   "Organised network or ring (+15: network, networks, organised crime)",
-   "Many people involved: 12 (+10)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-5809",
-  "merged_ids": [
-   "BWO-2026-5823",
-   "BWO-2026-5871",
-   "BWO-2026-5926",
-   "BWO-2026-5972",
-   "BWO-2026-6016",
-   "BWO-2026-6019",
-   "BWO-2026-6149",
-   "BWO-2026-6186",
-   "BWO-2026-6218",
-   "BWO-2026-6220",
-   "BWO-2026-6314"
-  ],
-  "primary_category": "Migrant smuggling",
-  "tags": [
-   "Cash couriers",
-   "Drug trafficking",
-   "Firearms and ammunition",
-   "INTERPOL and watch lists",
-   "Irregular migration"
-  ],
-  "groups": [
-   "Migration & Facilitation",
-   "Border Integrity",
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-04",
-  "event_date": "2026-12-01",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "London (United Kingdom)"
-   ],
-   "ports": [],
-   "crossings": [
-    "English Channel"
-   ]
-  },
-  "transport_mode": "Small vessel",
-  "outcome": "Charged",
-  "outcome_note": "",
-  "agencies": [
-   "Europol"
-  ],
-  "summary_text": "12 arrested in Europol operation against English Channel migrant smugglers Investigation began after 3 migrants were targeted in attempted murder at camp in northern France in 2024, Europol says Burak Bir 04 December 2026•Update: 04 December 2026 Archive LONDON Authorities arrested 12 people across France, Germany, the Netherlands and the UK in a coordinated operation targeting a migrant smuggling network suspected of trafficking people across the English Channel, according to a Europol statement Friday.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine; Cannabis; Cash; Tobacco"
-     ],
-     [
-      "Confirmation status",
-      "Suspected"
-     ],
-     [
-      "Quantity and unit (original)",
-      ""
-     ],
-     [
-      "Standardised quantity",
-      ""
-     ],
-     [
-      "Quantity qualifier",
-      ""
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      "Clothing or footwear"
-     ],
-     [
-      "Shipment / transport type",
-      "Vessel; Vehicle"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      "Europol"
-     ],
-     [
-      "Other seized items",
-      "Cash: £37,000"
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Charged; Arrest"
-     ]
-    ]
-   ],
-   [
-    "Migrant smuggling",
-    [
-     [
-      "Reported origin",
-      ""
-     ],
-     [
-      "Reported transit",
-      ""
-     ],
-     [
-      "Reported destination",
-      ""
-     ],
-     [
-      "Transport mode",
-      "Small vessel"
-     ],
-     [
-      "People intercepted",
-      "12"
-     ],
-     [
-      "Alleged facilitators (role)",
-      "Smuggling network / ring; Smugglers / guides"
-     ],
-     [
-      "Reported fees and currency",
-      "€700; $758; €5,000"
-     ]
-    ]
-   ],
-   [
-    "Wanted-person interception",
-    [
-     [
-      "Notice or warrant",
-      ""
-     ],
-     [
-      "Agency reporting it",
-      "Europol"
-     ],
-     [
-      "Stated basis",
-      ""
-     ],
-     [
-      "Reported outcome",
-      "Arrested"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-05"
-   }
-  ],
-  "review_uncertainty": "",
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "English Channel",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "Place of interception stated in report",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "صوت الإمارات",
-     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaFJ6enRoUkJqR3NYckFKYlR4dGNJS3RzeGZSWXdrd1hNMUI1c3JiQ3hpQWxPek9TTkN2S2x3UHRXSWxFQ1RNNllZYzBhUVFQTTgxNDUzOE9iNTF0LUlORm5xZFF0V0tEa3Jkd0dxQ20zaTdYMDc5T2EzRmxzNEZtRjJhVGM3WFVBYVhPcHhROUVqYmd4WnpBT2N3Njg5UTM1SGstZDZtcGE5ckNLZlIxLUdyekhCNWo3SllhLXdWdW9mRXZBdFhFTVFmMGNPZy1XOWxZWVdxZGpoX29TbHJmbGRvbEJlZTdyMWZmLUh0SW5mNlBOREdXZVprMVNOVVVUNFhGLVlqc2N1TkNjQ0N3R0ZsTE4?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2FXMjUxNmdMLXNoVTNnVHdNbWd0bG4yeWxidnZUSXRTR2RNVjI2eXJERlktaXpKdUlqSW9MYzZjLWR1SVZIZWhnbnJWbWF1Snh3UnlFSTlHckZaWl9mNlBfZFI4M1ZnYnBWWXd0dU9MczZUS0FBNnVFUVBabGlOSlZvZVBTVG53aUgwVTFzRWF0eVdidW1DU3VVbmpZSnA2Y3pXZ09acVIxdFNVRzRB?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Internazionale",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMlRDVFlqUVBUUEFQbmgxTVVVWUI1aU4wMWRRdDJxeGxNMmZnWmlZcmFONjVGemtWb1dJVFY1THRQTjZqTDYwOE9zaDZDMEVkdldBaFFIcVVuakhtUEVITmlSbzhGdDJTOUlidVc5MG4xZFgybXh4YllZRHNibmFEQXJ6ZDg0dS0tZmF2THV3ejQtUElyT0k2d1gwUWdtOVpvSExMY1QzeUtkZUVSZFM1bExTd2JqU2RKRjFOV3hsaE5zVlg5YTF0d1M1VlI3Ti1p?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "en"
-    },
-    {
-     "publisher": "Operativ Məlumat Mərkəzi",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRzZTMXd0T243U0I5ZXdxNjhrWkFUSUVyWHI1dXY0TEFkdzVtM0V0ME15eHl3UGFFcElfbDY3cU5Sb0wtcVh4aFk0bE5PSHhTQ1BicnpMeExqZzdKSmo1aERNa1cwTnJpYS1JUDhVZHM3THk3ZHRxeWd5VmNjdmJ3N0puWDhHaTBiN29ZRDNXbkFaQUdpYkQ0Qm1jOTNCZzNQM2tZU05UczRuM0FEZnRV?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGpIczRjblZ0ZE44VGRyYXZMYzRaR3NmOWFpc0otamxodWlKTzB2QjdweTJIR1Ryb2hCcVdaQTUzVmJoMGt4MWxtX0NnUldDMnNmOVFMVTlGNjhJc20yczJtVERqZ00ydWFMaUM4RndLcUVmSURDZGFpSjdwUUwtbUtTYzNOLWFlemlEb0U1VzNfVVdkMnJBdlhKUGZCUGF6NjVvVnZsMEJpR3piZ2tFZFBUWVI?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "شبكة يافا الإخبارية",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IdWxqMjZFTllDSDJqTDZhcEpOeXhrQ1hvSDMyZWhROHhBN2FnQ0VidkVlX0o1Z21GUkNMYWNJQkZ3MURwZXZfS2JMbVNaY1VT?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "ThePrint",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzh6dmhTUVZMOFpGSUVsVmxIV0FwcEIzQ1c1c0lXNWgxcmZIS1Boc0VlWmlvRjZ5Vk1nZVZuZG9rVnFtLXFRUVRVNm8zR0VIQ2otYXplR0Zvbm1rNTRmU3diY2owLXowOFRwVWZ0RmhvY1lyR0F5b0xtQXhOWk9GVWtLc2k1THRnVlZ3TFR0S3o3YmE5Q0tKNEFEZ3BDMTBacXJhaUVxcDdEQdIBrwFBVV95cUxNWkFZVkxoU0hWZzVtSkl0bFhQSXVOZFFmNHZnaG1sTzVUNzJKdDM0clUyMVBUZUF2b3BZV2FqdmtMUjh2WTBoWkgzUFFKb1Z1dzJQY2dwQ0JPcTVyNmNyVmdGV1pER0ZIU21pNHFuWnpITERCaWc2X0t1RHRaNXNlSzQ0Tl9XTGVXcWEtU240OFVCS0VjdmgzWll6eEoxcVJZV1RxU2d1aGVncVhFdVJV?oc=5",
-     "date": "2026-12-04",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "en"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 6,
-   "independent": 1,
-   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-05",
-  "related": [
-   "BWO-2026-5656",
-   "BWO-2026-5640"
-  ],
-  "lead": "12 arrested in Europol operation against English Channel migrant smugglers Investigation began after 3 migrants were targeted in attempted murder at camp in northern France in 2024, Europol says Burak Bir 04 December 2026•Update: 04 December 2026 Archive…",
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Cannabis",
-   "Cash",
-   "Tobacco"
-  ],
-  "concealment_types": [
-   "Clothing or footwear"
-  ],
-  "cover_goods": [],
-  "seizures": []
- },
- {
   "title": "Frontex Industry Days at the EU Security Research Event 2027: call for industry participation",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOaU9HVlYxbF8xa090YzZTWVV3QjBpT1FFbWN5MWVlbmFhRFlCSWxlakpPTmtRM3VQMUg2cTNRWkliWFlGZnJIbE5NN2M3NGMxa0VkdnRwZW9pXzVKMy1pRnVrWVV4WVJUeXMycmE2T0RSUVhMb3g4OUp0bk9FYTdsbVlGT0ctdWN1NjQ4aXNCaGNDZDg5SklmRU9FVWMtQ1djcUZ2SmJzcW5Udlh6X0pjaXIwc0VGaWlqN0M2VTBHN0xoTGVpYV93U05DNXZoMFdpNUtOQkpMQUVaa2ozY1pGLVR1eHZnRHFkQ0E?oc=5",
@@ -80178,7 +79324,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 5,
@@ -80305,11 +79451,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -80339,7 +79480,12 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2026-12-06",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "NCA makes three arrests in major international people smuggling operation",
@@ -191178,9 +190324,9 @@
   ],
   "last_updated": "2026-12-03",
   "related": [
+   "BWO-2026-4790",
    "BWO-2026-4364",
-   "BWO-2026-4212",
-   "BWO-2026-4037"
+   "BWO-2026-4212"
   ]
  },
  {
@@ -201285,7 +200431,7 @@
   "related": [
    "BWO-2026-0882",
    "BWO-2026-4834",
-   "BWO-2026-4212"
+   "BWO-2026-4790"
   ]
  },
  {
@@ -202390,6 +201536,8 @@
   "via": "Google News CA",
   "kind": "Incident",
   "categories": [
+   "INTERPOL and watch lists",
+   "Irregular migration",
    "Migrant smuggling"
   ],
   "matched_words": [
@@ -202397,12 +201545,24 @@
   ],
   "action": false,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "United States",
+   "Mexico",
+   "Afghanistan",
+   "India",
+   "Pakistan",
+   "Yemen",
+   "Egypt",
+   "Colombia",
+   "Ecuador",
+   "Guatemala",
+   "Honduras"
+  ],
   "airports": [],
-  "origin": "",
-  "destination": "",
+  "origin": "Mexico",
+  "destination": "United States",
   "documents_count": 0,
-  "people_count": 0,
+  "people_count": 3000,
   "weight_kg": 0,
   "id": "36d91808c17a",
   "first_seen": "2026-12-03",
@@ -202620,18 +201780,24 @@
    ],
    "seizures": []
   },
-  "score": 15,
-  "level": "Low",
+  "score": 40,
+  "level": "High",
   "reasons": [
-   "Organised network or ring (+15: ring)"
+   "Organised network or ring (+15: cartels, network, networks)",
+   "Wanted person or INTERPOL notice (+15: extradition)",
+   "Many people involved: 3000 (+10)"
   ],
   "home": false,
   "region": false,
   "event_id": "BWO-2026-4790",
   "primary_category": "Migrant smuggling",
-  "tags": [],
+  "tags": [
+   "INTERPOL and watch lists",
+   "Irregular migration"
+  ],
   "groups": [
-   "Migration & Facilitation"
+   "Migration & Facilitation",
+   "Border Integrity"
   ],
   "published": "2026-12-02",
   "event_date": "2026-12-02",
@@ -202687,6 +201853,27 @@
       "$6,500; $12,000,; $16 million"
      ]
     ]
+   ],
+   [
+    "Wanted-person interception",
+    [
+     [
+      "Notice or warrant",
+      ""
+     ],
+     [
+      "Agency reporting it",
+      "CBP"
+     ],
+     [
+      "Stated basis",
+      ""
+     ],
+     [
+      "Reported outcome",
+      "Arrested; Released"
+     ]
+    ]
    ]
   ],
   "nationality": [
@@ -202704,16 +201891,16 @@
    }
   ],
   "review_uncertainty": "",
-  "review_status": "Automatically collected",
+  "review_status": "Awaiting review",
   "journey": {
-   "origin": "",
+   "origin": "Mexico",
    "transit": [],
-   "destination": "",
+   "destination": "United States",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Complete",
+   "basis": "Explicitly stated in article",
+   "text": "Mexico → United States"
   },
   "source_panel": {
    "sources": [
@@ -202741,13 +201928,18 @@
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
-   "Not stated in the report: where it happened, outcome"
+   "Not stated in the report: outcome"
   ],
-  "last_updated": "2026-12-06",
-  "related": [],
+  "last_updated": "2026-12-07",
+  "related": [
+   "BWO-2026-4834",
+   "BWO-2026-4364",
+   "BWO-2026-4212"
+  ],
   "merged_ids": [
    "BWO-2026-6301"
-  ]
+  ],
+  "lead": "The Briefing - Efraín Zúñiga-García, 38, received a 41-month prison term—followed by three years of supervised release—for running a Monterrey stash house for a ring that smuggled migrants into Texas."
  },
  {
   "title": "Kuwait imposes entry ban on travelers from Ebola-affected countries",
@@ -239795,8 +238987,8 @@
   "last_updated": "2026-12-02",
   "related": [
    "BWO-2026-4834",
-   "BWO-2026-4364",
-   "BWO-2026-4037"
+   "BWO-2026-4790",
+   "BWO-2026-4364"
   ]
  },
  {
@@ -277971,7 +277163,7 @@
   "related": [
    "BWO-2026-2240",
    "BWO-2026-4834",
-   "BWO-2026-4364"
+   "BWO-2026-4790"
   ],
   "merged_ids": [
    "BWO-2026-4937"
@@ -307001,7 +306193,9 @@
    "BWO-2026-6184",
    "BWO-2026-6198",
    "BWO-2026-6303",
-   "BWO-2026-6307"
+   "BWO-2026-6307",
+   "BWO-2026-6481",
+   "BWO-2026-6482"
   ],
   "other_sources": [],
   "primary_category": "Deportation and returns",
@@ -338454,7 +337648,7 @@
   "related": [
    "BWO-2026-4112",
    "BWO-2026-0283",
-   "BWO-2026-6458"
+   "BWO-2026-1694"
   ],
   "insider_roles": [
    "Customs officer"
@@ -453520,7 +452714,7 @@
    "summary_text": "The International Criminal Police Organisation (INTERPOL) says 65 people have been arrested in a major border security operation across 18 countries in Europe, North Africa and the Middle East, with several suspects linked to terrorism investigations. The operation, code-named Neptune VIII, involved law enforcement agencies conducting more than 41 million searches across INTERPOL’s global databases, generating 395 matches, including 89 linked to individuals wanted over terrorism-related offences.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [
     [
@@ -453658,7 +452852,7 @@
      "main": true
     }
    ],
-   "refails": 2
+   "refails": 3
   },
   "lead": "The International Criminal Police Organisation (INTERPOL) says 65 people have been arrested in a major border security operation across 18 countries in Europe, North Africa and the Middle East, with several suspects linked to terrorism investigations."
  },
@@ -454485,7 +453679,7 @@
    "summary_text": "La Guardia Civil ha detenido a dos personas presuntamente implicadas en el favorecimiento de la migración irregular en Ceuta. En una operación realizada hoy, se han registrado varias viviendas en los barrios de El Sarchal y El Príncipe y se ha localizado a diez personas en situación irregular.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [],
    "transit": [],
@@ -454580,7 +453774,7 @@
      "main": false
     }
    ],
-   "refails": 2
+   "refails": 3
   },
   "lead": "La Guardia Civil ha detenido a dos personas presuntamente implicadas en el favorecimiento de la migración irregular en Ceuta."
  },
@@ -493470,7 +492664,7 @@
    "summary_text": "Customs officers at the Ninoy Aquino International Airport opened three parcels this week and found 42.884 kilograms of suspected shabu inside, an estimated P291.61 million worth. All three shipments came from Kenya and Malaysia, and each was declared as an ordinary commercial good. The photograph accompanying this report shows Customs personnel cutting open one of the parcels from that haul, as released by the Bureau of Customs.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [],
    "transit": [],
@@ -493625,7 +492819,7 @@
      "main": false
     }
    ],
-   "refails": 2
+   "refails": 3
   },
   "lead": "Customs officers at the Ninoy Aquino International Airport opened three parcels this week and found 42.884 kilograms of suspected shabu inside, an estimated P291.61 million worth.",
   "insider_roles": [],
@@ -501633,7 +500827,7 @@
   "related": [
    "BWO-2026-4037",
    "BWO-2026-4834",
-   "BWO-2026-4364"
+   "BWO-2026-4790"
   ],
   "other_sources": [
    "Arizona Daily Independent"
@@ -504149,8 +503343,8 @@
   "last_updated": "2026-12-01",
   "related": [
    "BWO-2026-4834",
-   "BWO-2026-4364",
-   "BWO-2026-4212"
+   "BWO-2026-4790",
+   "BWO-2026-4364"
   ],
   "specialist": [
    [
@@ -538418,7 +537612,7 @@
    "summary_text": "A Scot who was detained in Tenerife on a a drugs trafficking charge has dodged jail after pleading guilty. Aiden Campbell, from Peterhead, was apprehended at Split Saint Jerome Airport while on holiday with pals on July 30. He was cuffed on a warrant that had been issued for his arrest when he failed to attend court in Tenerife over offences dating back to 2024. He was extradited to Spain and appeared at a Tenerife court on October 14.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [
     [
@@ -538559,7 +537753,7 @@
      "main": false
     }
    ],
-   "refails": 2
+   "refails": 3
   },
   "lead": "A Scot who was detained in Tenerife on a a drugs trafficking charge has dodged jail after pleading guilty. Aiden Campbell, from Peterhead, was apprehended at Split Saint Jerome Airport while on holiday with pals on July 30.",
   "insider_roles": [],
@@ -545250,7 +544444,7 @@
    "summary_text": "The convicts, identified as Alec Peter Chadwick, 39, and Riley Peter Emerson-Chadwick, 20, were arrested in July after arriving at the airport on a flight from Bangkok, Thailand. A father and his 20-year-old son have been jailed for smuggling nearly £500,000 worth of cannabis from Thailand into the United Kingdom after Border Force officers discovered 50.25kg of the drug in their suitcases at Heathrow Airport.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "20 year",
    "specialist": [
     [
@@ -545391,7 +544585,7 @@
      "main": false
     }
    ],
-   "refails": 2
+   "refails": 3
   },
   "lead": "The convicts, identified as Alec Peter Chadwick, 39, and Riley Peter Emerson-Chadwick, 20, were arrested in July after arriving at the airport on a flight from Bangkok, Thailand.",
   "insider_roles": [],
@@ -586325,7 +585519,7 @@
    "summary_text": "(EUROPA PRESS) - Las autoridades de Senegal han anunciado este viernes la detención de cuatro personas por su presunta implicación en el tráfico de migrantes hacia España, en medio del aumento de las travesías a través de la ruta del Atlántico, que tiene las Islas Canarias como principal destino.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [
     [
@@ -586441,7 +585635,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 2
+   "refails": 3
   },
   "lead": "(EUROPA PRESS) - Las autoridades de Senegal han anunciado este viernes la detención de cuatro personas por su presunta implicación en el tráfico de migrantes hacia España, en medio del aumento de las travesías a través de la ruta del Atlántico, que tiene las…"
  },
@@ -618234,9 +617428,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-05",
   "related": [
-   "BWO-2026-6458",
    "BWO-2026-6451",
-   "BWO-2026-0283"
+   "BWO-2026-0283",
+   "BWO-2026-3547"
   ],
   "specialist": [
    [
@@ -708212,7 +707406,7 @@
      "main": false
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -711080,7 +710274,7 @@
      "main": false
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -714527,7 +713721,7 @@
      "main": false
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -718784,7 +717978,7 @@
      "main": true
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -719886,7 +719080,7 @@
      "main": false
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -733623,7 +732817,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -739739,7 +738933,7 @@
      "main": true
     }
    ],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -743987,7 +743181,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -751480,7 +750674,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [],
   "nationality": [
@@ -753828,7 +753022,7 @@
   "related": [
    "BWO-2026-6451",
    "BWO-2026-1694",
-   "BWO-2026-6458"
+   "BWO-2026-0283"
   ],
   "article": {
    "tried": true,
@@ -757920,7 +757114,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 4
+   "refails": 5
   },
   "specialist": [
    [
@@ -762022,7 +761216,7 @@
    "agencies": [],
    "outcome": "",
    "sentence": "",
-   "refails": 7,
+   "refails": 8,
    "v": 4
   },
   "event_id": "BWO-2026-0961",
@@ -774834,7 +774028,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 5
+   "refails": 6
   },
   "specialist": [
    [
@@ -778708,7 +777902,7 @@
      "main": false
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "specialist": [
    [
@@ -780063,7 +779257,7 @@
   "related": [
    "BWO-2026-4364",
    "BWO-2026-4834",
-   "BWO-2026-4212"
+   "BWO-2026-4790"
   ],
   "article": {
    "tried": true,
@@ -784471,7 +783665,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 5
+   "refails": 6
   },
   "specialist": [
    [
@@ -786177,8 +785371,8 @@
   "last_updated": "2026-12-03",
   "related": [
    "BWO-2026-4834",
-   "BWO-2026-4364",
-   "BWO-2026-4212"
+   "BWO-2026-4790",
+   "BWO-2026-4364"
   ],
   "article": {
    "tried": true,
@@ -803326,7 +802520,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 6
+   "refails": 7
   },
   "specialist": [
    [
@@ -805032,7 +804226,7 @@
    "summary_text": "Citizens of Saudi Arabia, Qatar, Kuwait, Oman and Bahrain still need a Schengen visa for short stays, while the UAE is the only Gulf Cooperation Council (GCC) country whose citizens can travel to the Schengen Area without one. The European Commission proposed lifting the visa requirement for Qatar and Kuwait in April 2022, but that proposal stalled in the European Parliament, and in the meantime the EU has eased the rules by issuing five-year multiple-entry visas to Gulf nationals.",
    "exploitation": [],
    "victim_assistance": false,
-   "v": 5,
+   "v": 4,
    "sentence": "",
    "specialist": [
     [
@@ -805150,7 +804344,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 2
+   "refails": 3
   },
   "lead": "Citizens of Saudi Arabia, Qatar, Kuwait, Oman and Bahrain still need a Schengen visa for short stays, while the UAE is the only Gulf Cooperation Council (GCC) country whose citizens can travel to the Schengen Area without one."
  },
@@ -817376,7 +816570,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 6
+   "refails": 7
   },
   "specialist": [
    [
@@ -822236,7 +821430,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 7
+   "refails": 8
   },
   "event_id": "BWO-2026-0709",
   "primary_category": "Unspecified documents",
@@ -831864,7 +831058,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 2
+   "refails": 3
   },
   "specialist": [
    [
@@ -842750,7 +841944,7 @@
    "agencies": [],
    "outcome": "Arrested",
    "sentence": "",
-   "refails": 7,
+   "refails": 8,
    "v": 4
   },
   "event_id": "BWO-2026-0593",
@@ -909832,9 +909026,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-11-26",
   "related": [
-   "BWO-2026-6458",
    "BWO-2026-3547",
-   "BWO-2026-1694"
+   "BWO-2026-1694",
+   "BWO-2026-6451"
   ],
   "specialist": [
    [
