@@ -344,6 +344,10 @@ To record a review:
 Fields you can correct: title, primary_category, categories, event_date, event_date_quality, countries, origin,
 transit (a list), destination, interception, nationality (a list), transport_mode, outcome, agencies, summary_text, level.
 
+If a story's seizure figures are an **earlier** seizure mentioned as history (for example a charge announcement
+that recalls the original bust), add `seizure_is_background: true`. The story still counts as a report, but its
+quantities are left out of the seizure totals, the "Largest seizure total" card and the bulletin.
+
 ```yaml
 reviews:
   BWO-2026-0042:

@@ -136,6 +136,18 @@ def test_review_status_and_corrections():
     assert ev["review_status"] == "Corrected" and ev["destination"] == "Canada"
 
 
+def test_review_can_mark_seizure_as_background():
+    ev = {"event_id": "BWO-2026-0009", "kind": "Incident", "title": "Cartel leaders charged",
+          "seizures": [{"substance": "Methamphetamine", "std_qty": 950.0, "std_unit": "kg", "background": False}]}
+    record.apply_review(ev, {})
+    record.pick_main_quantities(ev)
+    assert ev["seizures"][0]["main"] is True
+    record.apply_review(ev, {"BWO-2026-0009": {"status": "reviewed", "seizure_is_background": True}})
+    record.pick_main_quantities(ev)
+    assert ev["seizures"][0]["main"] is False and ev["seizures"][0]["background"] is True
+    assert ev["review_status"] == "Reviewed"     # the story itself stays
+
+
 def test_trafficking_and_smuggling_kept_separate():
     sm = X.extract({"title": "Police dismantle migrant smuggling ring at border"})
     assert "Migrant smuggling" in sm["categories"] and "Human trafficking" not in sm["categories"]

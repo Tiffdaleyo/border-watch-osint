@@ -387,12 +387,16 @@ def apply_review(ev, reviews, approved=None):
     status = str(r.get("status", "")).lower()
     ev["corrections"] = []
     ev["review_uncertainty"] = ""
+    ev["seizure_background"] = False
     if status in ("reviewed", "corrected", "excluded"):
         ev["review_status"] = status.capitalize()
         ev["review_note"] = r.get("note", "")
         ev["review_by"] = r.get("by", "")
         ev["review_date"] = str(r.get("date", "") or "")
         ev["review_uncertainty"] = r.get("uncertainty", "")
+        # the reviewer says the quantities are history (an earlier seizure mentioned as background):
+        # the story stays, its figures are kept in the record but left out of every seizure total
+        ev["seizure_background"] = bool(r.get("seizure_is_background"))
         for k, v in (r.get("corrections") or {}).items():
             if k in EDITABLE:
                 before = ev.get(k)
@@ -588,12 +592,14 @@ def pick_main_quantities(ev):
     done = set()
     for q in qs:
         k = (q.get("substance"), q.get("std_unit"))
+        if ev.get("seizure_background"):
+            q["background"] = True
         bg = q.get("background", False)
         if k in head:
             ok = abs(q.get("std_qty", 0) - head[k]) < 0.01
         else:
             ok = not bg
-        q["main"] = bool(ok and ev.get("kind") == "Incident" and not old and q.get("substance") != "Not reported" and k not in done)
+        q["main"] = bool(ok and not ev.get("seizure_background") and ev.get("kind") == "Incident" and not old and q.get("substance") != "Not reported" and k not in done)
         if q["main"]:
             done.add(k)
 

@@ -18,6 +18,9 @@
 #               event_date_quality, countries, origin, transit, destination, interception, nationality,
 #               transport_mode, outcome, agencies,
 #               summary_text, level
+# seizure_is_background:  optional, true or false. Use true when the quantities in the story are an EARLIER
+#               seizure mentioned as history (for example a charge announcement that recalls the original bust).
+#               The story still counts, but its quantities are left out of the seizure totals and charts.
 #
 # Example (remove the # at the start of each line to use it, and keep the spaces at the start of lines):
 #
@@ -47,3 +50,4 @@ reviews:
       origin: Mexico
       destination: United States
     uncertainty: 950 kg was meth and fentanyl, seized earlier (background), not new in this release
+    seizure_is_background: true
