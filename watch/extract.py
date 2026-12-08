@@ -445,10 +445,17 @@ def find_route(text):
                   + r")(?!\w)", t)
     if m:
         origin = _canonical(m.group(1)) or ""
-    m = re.search(r"(?<!\w)(?:bound for|en route to|headed to|heading to|destined for|to|hacia|con destino a|rumbo a|"
-                  r"vers|a destination de|com destino a)\s+(?:the\s+)?(" + alt + r")(?!\w)", t)
-    if m:
-        dest = _canonical(m.group(1)) or ""
+    for m in re.finditer(r"(?<!\w)(bound for|en route to|headed to|heading to|destined for|to|hacia|con destino a|rumbo a|"
+                         r"vers|a destination de|com destino a)\s+(?:the\s+)?(" + alt + r")(?!\w)", t):
+        # "from Tennessee to Mexico, an investigation followed" is a figure of speech about scope, not a journey:
+        # a bare "to" right after "from <somewhere that is not a country>" is skipped
+        if m.group(1) == "to":
+            before = t[max(0, m.start() - 40):m.start()]
+            f = re.search(r"(?<!\w)from\s+([\w .'-]{1,30}?)\s*$", before)
+            if f and not re.fullmatch(r"(?:the\s+)?(?:" + alt + r")", f.group(1).strip()):
+                continue
+        dest = _canonical(m.group(2)) or ""
+        break
     if not dest:
         m = re.search(r"(?<!\w)(" + alt + r")-bound(?!\w)", t)
         if m:

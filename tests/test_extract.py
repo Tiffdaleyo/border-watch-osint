@@ -425,3 +425,10 @@ def test_document_subcategories():
     assert "Passport fraud" in c and "Unspecified documents" not in c
     c = extract({"title": "BI arrests man using a fake birth certificate"})["categories"]
     assert "Other civil documents" in c and "Document fraud" not in c
+
+
+def test_route_ignores_from_place_to_country_scope_phrase():
+    # BWO-2026-6606: "From Tennessee to Mexico, a whole-of-government investigation followed" is not a journey
+    assert X.find_route("From Tennessee to Mexico, a whole-of-government investigation followed") == ("", "")
+    assert X.find_route("migrants travelling from Haiti to the Bahamas") == ("Haiti", "Bahamas")
+    assert X.find_route("two men en route to Canada with fake visas") == ("", "Canada")
