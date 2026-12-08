@@ -37,4 +37,10 @@
 #     status: excluded
 #     note: Sports story, not border related
 
-reviews: {}
+reviews:
+  BWO-2026-6606:
+    status: reviewed
+    by: RR
+    date: 2026-12-08
+    note: Checked against DOJ release; charges correct
+    uncertainty: 950 kg was meth and fentanyl, seized earlier (background), not new in this release
