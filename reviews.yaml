@@ -51,3 +51,14 @@ reviews:
       destination: United States
     uncertainty: 950 kg was meth and fentanyl, seized earlier (background), not new in this release
     seizure_is_background: true
+  BWO-2026-6741:
+    status: corrected
+    by: RR
+    date: 2026-12-08
+    note: Checked against DutchNews. Migrant smuggling ring across the Channel (12 arrested in NL, FR, DE, UK), not human trafficking
+    corrections:
+      primary_category: Migrant smuggling
+      categories: [Migrant smuggling, Drug trafficking, INTERPOL and watch lists]
+      nationality: [Netherlands, France]
+      level: Medium
+    uncertainty: The 38 people, Afghan and Sudanese nationals and Hoofdplaat boat are an earlier October case mentioned as background; origin of crossings not stated
