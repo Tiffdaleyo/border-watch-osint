@@ -39,8 +39,11 @@
 
 reviews:
   BWO-2026-6606:
-    status: reviewed
+    status: corrected
     by: RR
     date: 2026-12-08
-    note: Checked against DOJ release; charges correct
+    note: Checked against DOJ release; charges correct. Route fixed, drugs went from Mexico into the US
+    corrections:
+      origin: Mexico
+      destination: United States
     uncertainty: 950 kg was meth and fentanyl, seized earlier (background), not new in this release
