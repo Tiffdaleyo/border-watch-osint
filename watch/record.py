@@ -379,7 +379,7 @@ def load_reviews(path):
 
 EDITABLE = {"title", "primary_category", "categories", "event_date", "event_date_quality", "countries", "origin",
             "destination", "transit", "interception", "nationality", "transport_mode", "outcome", "agencies",
-            "summary_text", "level", "note"}
+            "summary_text", "level", "kind", "note"}
 
 
 def apply_review(ev, reviews, approved=None):
@@ -410,6 +410,10 @@ def apply_review(ev, reviews, approved=None):
                 ev["primary_category"] = primary_category(ev["categories"])
             ev["tags"] = [x for x in ev.get("categories", []) if x != ev.get("primary_category")]
             ev["groups"] = extract.groups_of(ev.get("categories", []))
+            if c.get("kind") == "Update":
+                # the reviewer says it is news (an agreement, campaign, analysis or statement), not a crime to score
+                ev["score"], ev["level"], ev["reasons"] = 0, "Update", []
+                ev["outcome"], ev["outcome_note"] = "Not applicable (update)", ""
     elif approved and ev.get("event_id") in approved and not ev.get("outcome_note"):
         # the reviewer read the daily draft and published it
         ev["review_status"] = "Reviewed"
@@ -512,11 +516,12 @@ def build(ev, site, reviews, approved=None):
             j["interception"], j["interception_country"] = art["interception"], art.get("interception_country", "")
         if j["transit"] and j["completeness"] == "Not reported":
             j["completeness"], j["basis"] = "Partial", "Explicitly stated in article"
-    if ev.get("transit"):
-        j["transit"] = ev["transit"] if isinstance(ev["transit"], list) else [ev["transit"]]
-    if ev.get("interception"):
-        j["interception"] = ev["interception"]
-        j["interception_country"] = extract._canonical(ev["interception"]) or j.get("interception_country", "")
+    # transit and interception are only on the record here when a review set them; an empty value clears the found one
+    if "transit" in ev:
+        j["transit"] = (ev["transit"] if isinstance(ev["transit"], list) else [ev["transit"]]) if ev["transit"] else []
+    if "interception" in ev:
+        j["interception"] = ev["interception"] or ""
+        j["interception_country"] = (extract._canonical(ev["interception"]) or j.get("interception_country", "")) if ev["interception"] else ""
     j["text"] = journey.describe(j)
     ev["journey"] = j
     _seizure(ev, art, text)
