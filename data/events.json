@@ -297,6 +297,1095 @@
   "related": []
  },
  {
+  "title": "Ukrainian Man Sentenced to Eight Years for Drug Smuggling in Bali",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBndzdBekt1TWhQLVZWU0FvSml5SlVJdE5kRkp5SnU0VGhzenZmd1dDekFZdi1IVVMzdXpTTlJKeWl4VFFLb0JkNVgwOEJpSFB1MURQQnhRYVZVQ08tU0xVSml4dXl5LUtHQjREbDlfcHVVaTRqRXh6WDlB?oc=5",
+  "date": "2026-12-09",
+  "source": "The Bali Times",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Drug trafficking"
+  ],
+  "matched_words": [
+   "drug smuggling"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [
+   "Poland",
+   "Qatar",
+   "Indonesia"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "b13484ff5523",
+  "first_seen": "2026-12-09",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "The Bali Times",
+    "url": "https://thebalitimes.com/the-island/ukrainian-man-drug-smuggling-bali/",
+    "date": "2026-12-09"
+   }
+  ],
+  "source_url": "https://thebalitimes.com/the-island/ukrainian-man-drug-smuggling-bali/",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "2026-12-08",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Incident",
+   "lead": "DENPASAR, Bali — A Ukrainian national has been sentenced to eight years in prison for smuggling mephedrone into Bali, four years less than the sentence sought by prosecutors. Bohdan Lohush, 30, was sentenced at Denpasar District Court on Tuesday, December 8.",
+   "categories": [
+    "Drug trafficking"
+   ],
+   "countries": [
+    "Poland",
+    "Qatar",
+    "Indonesia"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [
+    "airport",
+    "in his luggage"
+   ],
+   "agencies": [],
+   "outcome": "Sentenced",
+   "transport": "Air passenger",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "DENPASAR, Bali — A Ukrainian national has been sentenced to eight years in prison for smuggling mephedrone into Bali, four years less than the sentence sought by prosecutors. Bohdan Lohush, 30, was sentenced at Denpasar District Court on Tuesday, December 8. Judge I Komang Dedik Prayoga also imposed a fine of Rp200 million, with a further 80 days of detention if the fine is not paid, according to detikBali. The judge cited Lohush’s cooperative and polite conduct during the trial as a mitigating factor.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "12 year",
+   "specialist": [],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [
+    "Ukraine"
+   ],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     "Laboratory-confirmed"
+    ],
+    [
+     "Quantity and unit (original)",
+     "937 capsules; 951.64 grams"
+    ],
+    [
+     "Standardised quantity",
+     "Not reported: 0.952 kg"
+    ],
+    [
+     "Quantity qualifier",
+     "Exact"
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     "Luggage contents"
+    ],
+    [
+     "Shipment / transport type",
+     "Passenger baggage"
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Court outcome"
+    ]
+   ],
+   "seizures": [
+    {
+     "substance": "Not reported",
+     "suspected": false,
+     "original": "937 capsules",
+     "qty": 937.0,
+     "unit": "tablets",
+     "std_qty": 937.0,
+     "std_unit": "tablets",
+     "qualifier": "Exact",
+     "background": false,
+     "main": false
+    },
+    {
+     "substance": "Not reported",
+     "suspected": false,
+     "original": "951.64 grams",
+     "qty": 951.64,
+     "unit": "g",
+     "std_qty": 0.952,
+     "std_unit": "kg",
+     "qualifier": "Exact",
+     "background": false,
+     "main": false
+    }
+   ]
+  },
+  "lead": "DENPASAR, Bali — A Ukrainian national has been sentenced to eight years in prison for smuggling mephedrone into Bali, four years less than the sentence sought by prosecutors. Bohdan Lohush, 30, was sentenced at Denpasar District Court on Tuesday, December 8.",
+  "score": 20,
+  "level": "Medium",
+  "reasons": [
+   "Concealment method (body, luggage, cargo) (+15: in his luggage)",
+   "Detected at an airport or border post (+5: airport)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7281",
+  "primary_category": "Drug trafficking",
+  "tags": [],
+  "groups": [
+   "Seizures & Contraband"
+  ],
+  "published": "2026-12-09",
+  "event_date": "2026-12-08",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "Air passenger",
+  "outcome": "Sentenced",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "DENPASAR, Bali — A Ukrainian national has been sentenced to eight years in prison for smuggling mephedrone into Bali, four years less than the sentence sought by prosecutors. Bohdan Lohush, 30, was sentenced at Denpasar District Court on Tuesday, December 8. Judge I Komang Dedik Prayoga also imposed a fine of Rp200 million, with a further 80 days of detention if the fine is not paid, according to detikBali. The judge cited Lohush’s cooperative and polite conduct during the trial as a mitigating factor.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Seizure",
+    [
+     [
+      "Substance / item (as reported)",
+      ""
+     ],
+     [
+      "Confirmation status",
+      "Laboratory-confirmed"
+     ],
+     [
+      "Quantity and unit (original)",
+      "937 capsules; 951.64 grams"
+     ],
+     [
+      "Standardised quantity",
+      "Not reported: 0.952 kg"
+     ],
+     [
+      "Quantity qualifier",
+      "Exact"
+     ],
+     [
+      "Concealment method",
+      ""
+     ],
+     [
+      "Concealment category",
+      "Luggage contents"
+     ],
+     [
+      "Shipment / transport type",
+      "Passenger baggage"
+     ],
+     [
+      "Declared commodity",
+      ""
+     ],
+     [
+      "Cover load / goods used as cover",
+      ""
+     ],
+     [
+      "Origin",
+      ""
+     ],
+     [
+      "Transit",
+      ""
+     ],
+     [
+      "Destination",
+      ""
+     ],
+     [
+      "Seizing agency",
+      ""
+     ],
+     [
+      "Other seized items",
+      ""
+     ],
+     [
+      "Insider signal (staff named as involved)",
+      ""
+     ],
+     [
+      "Reported valuation",
+      ""
+     ],
+     [
+      "Case development",
+      "Court outcome"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [
+   "Ukraine"
+  ],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "937 capsules",
+    "qty": 937.0,
+    "unit": "tablets",
+    "std_qty": 937.0,
+    "std_unit": "tablets",
+    "qualifier": "Exact",
+    "background": false,
+    "main": false
+   },
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "951.64 grams",
+    "qty": 951.64,
+    "unit": "g",
+    "std_qty": 0.952,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": false
+   }
+  ],
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Bali Times",
+     "url": "https://thebalitimes.com/the-island/ukrainian-man-drug-smuggling-bali/",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-09",
+  "related": []
+ },
+ {
+  "title": "Agents of the National Bureau of Investigation arrested a male suspect in Pasay City on Monday, December 7, for allegedly recruiting five Filipinos to fight for the Russian military. Operatives from the bureau's Human Trafficking Division conducted the arrest at the suspect's condominium residence following complaints regarding his recruitment scheme. According to the bureau, the suspect promised the five victims \"civilian employment\" in the Russian Federation. Once recruited, the bureau stated that \"they were instead processed for military service in an armed conflict and subjected to coercive financial arrangements, including demands of P900,000 per victim for their return to the Philippines.\" Through the Human Trafficking Division, the complainants filed charges before the Pasay City Regional Trial Court Branch 111, which subsequently issued a warrant of arrest against the recruiter. Bureau agents then placed the suspect under surveillance before apprehending him inside his Pas",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTUxTRTJ1Q0J0Z3czNGl2V2M2dktQU1dKOV8wdGFZWWtUZmgzdmdkTjIyR2tNcjRYNmV4X24wSnRLYVBiTms4dGVTN1ROd2tiZG5HVkg0aU5fN21tVmtfTkJ4Nl9JV1BQQnlSRGdwQk9kRmFYdjdTV3NNaVV2RklEbHIwdTF2MlAzTTBjVUZPdlZoeTVJX19ycHl1RGR3THFiQmFaWkZlQm9zdUVHNFVyTEFab3hMUVFXQm11Tk1IZExLVUxuZ3FUakd6NWo5T3RGR1BFZVBsalNKVlFtbmg0?oc=5",
+  "date": "2026-12-09",
+  "source": "Facebook",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Human trafficking"
+  ],
+  "matched_words": [
+   "human trafficking"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [
+   "Philippines"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "Philippines",
+  "documents_count": 0,
+  "people_count": 5,
+  "weight_kg": 0,
+  "id": "a2e636fc94bf",
+  "first_seen": "2026-12-09",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTUxTRTJ1Q0J0Z3czNGl2V2M2dktQU1dKOV8wdGFZWWtUZmgzdmdkTjIyR2tNcjRYNmV4X24wSnRLYVBiTms4dGVTN1ROd2tiZG5HVkg0aU5fN21tVmtfTkJ4Nl9JV1BQQnlSRGdwQk9kRmFYdjdTV3NNaVV2RklEbHIwdTF2MlAzTTBjVUZPdlZoeTVJX19ycHl1RGR3THFiQmFaWkZlQm9zdUVHNFVyTEFab3hMUVFXQm11Tk1IZExLVUxuZ3FUakd6NWo5T3RGR1BFZVBsalNKVlFtbmg0?oc=5",
+    "date": "2026-12-09"
+   }
+  ],
+  "article": {
+   "fails": 1,
+   "tried": false
+  },
+  "score": 15,
+  "level": "Low",
+  "reasons": [
+   "Exploitation or trafficking indicators (+15: human trafficking, victims)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7280",
+  "primary_category": "Human trafficking",
+  "tags": [],
+  "groups": [
+   "Human Trafficking"
+  ],
+  "published": "2026-12-09",
+  "event_date": "2026-12-07",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "Arrested",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "exploitation": [],
+  "victim_assistance": "",
+  "specialist": [
+   [
+    "Human trafficking",
+    [
+     [
+      "Reported exploitation type",
+      ""
+     ],
+     [
+      "Potential / suspected victims (as stated)",
+      ""
+     ],
+     [
+      "Identified / rescued victims (as stated)",
+      "five victims"
+     ],
+     [
+      "Assistance or referral reported",
+      ""
+     ],
+     [
+      "Proceedings",
+      "Arrested"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "Philippines",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Stated in headline or summary",
+   "text": "Destination: Philippines; origin not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTUxTRTJ1Q0J0Z3czNGl2V2M2dktQU1dKOV8wdGFZWWtUZmgzdmdkTjIyR2tNcjRYNmV4X24wSnRLYVBiTms4dGVTN1ROd2tiZG5HVkg0aU5fN21tVmtfTkJ4Nl9JV1BQQnlSRGdwQk9kRmFYdjdTV3NNaVV2RklEbHIwdTF2MlAzTTBjVUZPdlZoeTVJX19ycHl1RGR3THFiQmFaWkZlQm9zdUVHNFVyTEFab3hMUVFXQm11Tk1IZExLVUxuZ3FUakd6NWo5T3RGR1BFZVBsalNKVlFtbmg0?oc=5",
+     "date": "2026-12-09",
+     "type": "Other (social media or blog)",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "Other (social media or blog)",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-09",
+  "related": []
+ },
+ {
+  "title": "Human trafficking victims treated as survivors of severe trauma, not immigration offenders - Minister",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWVZlU0EzOTZ3NThWMnlsa29NZERPWlhtbXBVWGZEUDN4Q1oxNVluTC1Gd1kwNW1rUS1COWR2a1FFblZJbVBraGZOLUhnV2FOYWkwcjJPbHIxeFlGS1E3QnNuTlVvTFJNdXZ5dWpHUnBjY285OEp6NGx1alRlSG5ndVMxTDNBd2VHSFQzUk5STnBkaUJ3XzJKYldvd2d3Tk5iQzVJVENKUEthUFdVU2g5RFViZGtDZXZYYUpYamxpTVp3d0JIdjFiMGdtRWxaejVLY3hVLTVRMkVHNkl3?oc=5",
+  "date": "2026-12-09",
+  "source": "The Vibes",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Human trafficking"
+  ],
+  "matched_words": [
+   "human trafficking"
+  ],
+  "action": false,
+  "document_types": [],
+  "countries": [
+   "Malaysia"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "9b1f0ab1ec84",
+  "first_seen": "2026-12-09",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "The Vibes",
+    "url": "https://www.thevibes.com/articles/news/130518/human-trafficking-victims-treated-as-survivors-of-severe-trauma-not-immigration-offenders-minister",
+    "date": "2026-12-09"
+   }
+  ],
+  "source_url": "https://www.thevibes.com/articles/news/130518/human-trafficking-victims-treated-as-survivors-of-severe-trauma-not-immigration-offenders-minister",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Update",
+   "lead": "VICTIMS of human trafficking are no longer treated as immigration offenders, following a new government approach designed to strengthen protection for this group.",
+   "categories": [
+    "Human trafficking"
+   ],
+   "countries": [
+    "Malaysia"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [
+    "exploitation",
+    "human trafficking",
+    "syndicates",
+    "victims"
+   ],
+   "agencies": [
+    "Customs",
+    "Immigration"
+   ],
+   "outcome": "",
+   "transport": "Land",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "VICTIMS of human trafficking are no longer treated as immigration offenders, following a new government approach designed to strengthen protection for this group. This approach is implemented through the National Referral Mechanism (NRM)—the nation’s first integrated management and protection system for victims—which brings together over 15 government agencies and non-governmental organisations (NGOs).",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Human trafficking",
+     [
+      [
+       "Reported exploitation type",
+       ""
+      ],
+      [
+       "Potential / suspected victims (as stated)",
+       ""
+      ],
+      [
+       "Identified / rescued victims (as stated)",
+       "138 victims"
+      ],
+      [
+       "Assistance or referral reported",
+       "Reported"
+      ],
+      [
+       "Proceedings",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     "Customs; Immigration"
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "VICTIMS of human trafficking are no longer treated as immigration offenders, following a new government approach designed to strengthen protection for this group.",
+  "score": 30,
+  "level": "Medium",
+  "reasons": [
+   "Organised network or ring (+15: syndicates)",
+   "Exploitation or trafficking indicators (+15: exploitation, human trafficking, victims)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7279",
+  "primary_category": "Human trafficking",
+  "tags": [],
+  "groups": [
+   "Human Trafficking"
+  ],
+  "published": "2026-12-09",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "Land",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [
+   "Customs",
+   "Immigration"
+  ],
+  "summary_text": "VICTIMS of human trafficking are no longer treated as immigration offenders, following a new government approach designed to strengthen protection for this group. This approach is implemented through the National Referral Mechanism (NRM)—the nation’s first integrated management and protection system for victims—which brings together over 15 government agencies and non-governmental organisations (NGOs).",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "exploitation": [],
+  "victim_assistance": "",
+  "specialist": [
+   [
+    "Human trafficking",
+    [
+     [
+      "Reported exploitation type",
+      ""
+     ],
+     [
+      "Potential / suspected victims (as stated)",
+      ""
+     ],
+     [
+      "Identified / rescued victims (as stated)",
+      "138 victims"
+     ],
+     [
+      "Assistance or referral reported",
+      "Reported"
+     ],
+     [
+      "Proceedings",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Vibes",
+     "url": "https://www.thevibes.com/articles/news/130518/human-trafficking-victims-treated-as-survivors-of-severe-trauma-not-immigration-offenders-minister",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened, outcome"
+  ],
+  "last_updated": "2026-12-09",
+  "related": []
+ },
+ {
+  "title": "Detienen a custodio de Trabal empresa del alcalde de Córdoba, Manuel Alonso Cereso por probable delito de trata de personas y delincuencia",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdWl0OFRrX2xRbXZRRVFiSVNaWnl0Mlp3bE8teUpTSGxhYVp5MlUzeW01Wi01WXY4alROUTBJQjBneTJXN3BkcG5EbUMzY2pzN2pTLVVMVmhtNTV6RVY1V1htTzBUdG1KNFV4azJCclpQaUIxUnhIQkhvNS1OSkdpQ3J5bFk3T1JNZUhaWVZzdVZlTVk2UkpTczNva05VSUhlV1dTa0M0bTFrZVJxcDJXaFBoZGs1WEg2cHJOMEVaOXlHVGpJVDQ0QXJWTHF2dW1jbzZXdU4wYndISTc3OVR4TzVGbUZldmpDR19waV9aZ19ObGNoeWNqdG42eWpHdnRIZE5hcm0yZ3k?oc=5",
+  "date": "2026-12-09",
+  "source": "Plumas Libres",
+  "lang": "es",
+  "via": "Google News MX",
+  "kind": "Incident",
+  "categories": [
+   "Human trafficking",
+   "Irregular migration"
+  ],
+  "matched_words": [
+   "trata de personas"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 350,
+  "weight_kg": 0,
+  "id": "98bccca057a8",
+  "first_seen": "2026-12-09",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "Plumas Libres",
+    "url": "https://plumaslibres.com.mx/2026/12/08/detienen-a-custodio-de-trabal-empresa-del-alcalde-de-cordoba-manuel-alonso-cereso-por-probable-delito-de-trata-de-personas-y-delincuencia/",
+    "date": "2026-12-09"
+   }
+  ],
+  "source_url": "https://plumaslibres.com.mx/2026/12/08/detienen-a-custodio-de-trabal-empresa-del-alcalde-de-cordoba-manuel-alonso-cereso-por-probable-delito-de-trata-de-personas-y-delincuencia/",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "2026-12-01",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Incident",
+   "lead": "De la redacciÃ³n PARTE II DE UNA SERIE DE REPORTAJES.Â CÃ³rdoba, Ver.- A un dÃa de presentar su primer informe de gobierno, Manuel Alonso Cerezo enfrenta un nuevo cuestionamiento pÃºblico relacionado con Trabal, empresa transportista con la que se le vincula…",
+   "categories": [
+    "Human trafficking",
+    "Irregular migration"
+   ],
+   "countries": [],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 350,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [],
+   "agencies": [],
+   "outcome": "Arrested",
+   "transport": "",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "De la redacciÃ³n PARTE II DE UNA SERIE DE REPORTAJES.Â CÃ³rdoba, Ver.- A un dÃa de presentar su primer informe de gobierno, Manuel Alonso Cerezo enfrenta un nuevo cuestionamiento pÃºblico relacionado con Trabal, empresa transportista con la que se le vincula como socio.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Human trafficking",
+     [
+      [
+       "Reported exploitation type",
+       ""
+      ],
+      [
+       "Potential / suspected victims (as stated)",
+       ""
+      ],
+      [
+       "Identified / rescued victims (as stated)",
+       ""
+      ],
+      [
+       "Assistance or referral reported",
+       ""
+      ],
+      [
+       "Proceedings",
+       "Arrested"
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     "Suspected"
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Arrest; Investigation"
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "De la redacciÃ³n PARTE II DE UNA SERIE DE REPORTAJES.Â CÃ³rdoba, Ver.- A un dÃa de presentar su primer informe de gobierno, Manuel Alonso Cerezo enfrenta un nuevo cuestionamiento pÃºblico relacionado con Trabal, empresa transportista con la que se le vincula…",
+  "score": 25,
+  "level": "Medium",
+  "reasons": [
+   "Exploitation or trafficking indicators (+15: trata)",
+   "Many people involved: 350 (+10)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7278",
+  "primary_category": "Human trafficking",
+  "tags": [
+   "Irregular migration"
+  ],
+  "groups": [
+   "Migration & Facilitation",
+   "Human Trafficking"
+  ],
+  "published": "2026-12-09",
+  "event_date": "2026-12-01",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "Arrested",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "De la redacciÃ³n PARTE II DE UNA SERIE DE REPORTAJES.Â CÃ³rdoba, Ver.- A un dÃa de presentar su primer informe de gobierno, Manuel Alonso Cerezo enfrenta un nuevo cuestionamiento pÃºblico relacionado con Trabal, empresa transportista con la que se le vincula como socio.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "exploitation": [],
+  "victim_assistance": "",
+  "specialist": [
+   [
+    "Human trafficking",
+    [
+     [
+      "Reported exploitation type",
+      ""
+     ],
+     [
+      "Potential / suspected victims (as stated)",
+      ""
+     ],
+     [
+      "Identified / rescued victims (as stated)",
+      ""
+     ],
+     [
+      "Assistance or referral reported",
+      ""
+     ],
+     [
+      "Proceedings",
+      "Arrested"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Plumas Libres",
+     "url": "https://plumaslibres.com.mx/2026/12/08/detienen-a-custodio-de-trabal-empresa-del-alcalde-de-cordoba-manuel-alonso-cereso-por-probable-delito-de-trata-de-personas-y-delincuencia/",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-09",
+  "related": []
+ },
+ {
   "title": "South Korea will allow visa-free entry for Filipino tourists traveling in groups starting September next year. https://tinyurl.com/mpd43asy | via ONE News",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXltYUVlNXdzTHM0cnpucDlmME1fN0ZCQzNrS0ZOT0tLSVZUUXIyUmI1SDNzcUU0YWszM0hyM1VzVXlIZVJ3ZnB6Z3pDZl9qVnlhclIyZmdHdy0yM0VGVGhyRG15RXlXTDhlZy1RMGY3ZXN3OG1HR0Z4ZVdhNmNSRmkzSWdlRUlGbDFybmR3cXQtUE5zLTdrQXNJUGt0VGR1X0VuSV82X2wydk5aSi1pYUYycFAwNXRTYzBETFVlbzNqMUZwbVF0ajVrQ1hvT2N3N2pNUktaV2xXOVdLdHc?oc=5",
@@ -335,7 +1424,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -929,6 +2018,363 @@
   ]
  },
  {
+  "title": "Rollover crash during Texas smuggling attempt leaves migrant paralyzed, driver charged",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3puYTZhY3V5dVFNN1VoWXRsck1ndG9ZVUk3dE5HYmFBd0tUeUp4bWVhdkxXUjh3emZWVWIzblVvaUJaLXlXczY2WDJJTUpSYkxYX2NCVFprMWFBVHRDSzJBODF4cmxET3BISHdGbWV4MHExaHNGR1lpVGQxalhjZXBVM0Jqd19JUVRyNnlOLVQ4bG5DbnA5Z25ka3lnbHZRRFpvcTVEVDJxMUNGcjZKWU5pT1pQWEM20gG-AUFVX3lxTE1oUUlIV0tFSy1JcW5LQ3A1MWEySEVoV2ZfSmd2QS1IWTJCbGdMazlVRU1kdVVzQkEwRGtqSFFsVXowZmNHM1pFMmdtZXE2NUhIbHRoNldzM05falF4Y2RoUjhxU1JDV3JvR2xzall4WDBkZXotczYxTzNQMEpyNFJodUVReWhFQW5VUFF1dmVBZ0FIQ1huYkU3amFxdkt5SHpNR2JaeDJvbm43T3hiSGJaRmZIUnhEclhmTEhzVmc?oc=5",
+  "date": "2026-12-09",
+  "source": "FOX 7 Austin",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Border security",
+   "Irregular migration",
+   "Migrant smuggling"
+  ],
+  "matched_words": [
+   "migrants + charged"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [
+   "United States"
+  ],
+  "airports": [],
+  "origin": "United States",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 5,
+  "weight_kg": 0,
+  "id": "29403407b946",
+  "first_seen": "2026-12-09",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "FOX 7 Austin",
+    "url": "https://www.fox7austin.com/news/rollover-crash-during-texas-smuggling-attempt-leaves-migrant-paralyzed-driver-charged",
+    "date": "2026-12-09"
+   }
+  ],
+  "source_url": "https://www.fox7austin.com/news/rollover-crash-during-texas-smuggling-attempt-leaves-migrant-paralyzed-driver-charged",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "2026-10-01",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Incident",
+   "lead": "EL PASO, Texas - An El Paso man is facing multiple charges after authorities said his failed attempt to smuggle a group of undocumented migrants into the U.S. left one of the migrants paralyzed.",
+   "categories": [
+    "Border security",
+    "Irregular migration",
+    "Migrant smuggling"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 5,
+   "weight_kg": 0,
+   "origin": "United States",
+   "destination": "",
+   "terms": [],
+   "agencies": [],
+   "outcome": "Charged",
+   "transport": "Air passenger",
+   "location": {
+    "cities": [
+     "Texas (United States)"
+    ],
+    "ports": [],
+    "crossings": [
+     "US–Mexico border"
+    ]
+   },
+   "summary_text": "EL PASO, Texas - An El Paso man is facing multiple charges after authorities said his failed attempt to smuggle a group of undocumented migrants into the U.S. left one of the migrants paralyzed. Diego Mercado, 26, was indicted by a federal grand jury Monday on two counts related to alien smuggling resulting in serious bodily injury, according to the U.S. Department of Justice (DOJ). What we know: Investigators said Mercado picked up five migrants on Oct.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "20 years",
+   "specialist": [
+    [
+     "Migrant smuggling",
+     [
+      [
+       "Reported origin",
+       "United States"
+      ],
+      [
+       "Reported transit",
+       ""
+      ],
+      [
+       "Reported destination",
+       ""
+      ],
+      [
+       "Transport mode",
+       "Air passenger"
+      ],
+      [
+       "People intercepted",
+       "5"
+      ],
+      [
+       "Alleged facilitators (role)",
+       ""
+      ],
+      [
+       "Reported fees and currency",
+       ""
+      ]
+     ]
+    ],
+    [
+     "Border integrity",
+     [
+      [
+       "Organisation or role implicated",
+       ""
+      ],
+      [
+       "Alleged conduct",
+       ""
+      ],
+      [
+       "Location",
+       "US–Mexico border"
+      ],
+      [
+       "Investigation / disciplinary / criminal outcome",
+       "Convicted / sentenced; Charged"
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     "Vehicle"
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     "United States"
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Court outcome; Charged"
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "EL PASO, Texas - An El Paso man is facing multiple charges after authorities said his failed attempt to smuggle a group of undocumented migrants into the U.S. left one of the migrants paralyzed.",
+  "score": 0,
+  "level": "Low",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7274",
+  "primary_category": "Migrant smuggling",
+  "tags": [
+   "Border security",
+   "Irregular migration"
+  ],
+  "groups": [
+   "Migration & Facilitation",
+   "Border Integrity"
+  ],
+  "published": "2026-12-09",
+  "event_date": "2026-10-01",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [
+    "Texas (United States)"
+   ],
+   "ports": [],
+   "crossings": [
+    "US–Mexico border"
+   ]
+  },
+  "transport_mode": "Air passenger",
+  "outcome": "Charged",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "EL PASO, Texas - An El Paso man is facing multiple charges after authorities said his failed attempt to smuggle a group of undocumented migrants into the U.S. left one of the migrants paralyzed. Diego Mercado, 26, was indicted by a federal grand jury Monday on two counts related to alien smuggling resulting in serious bodily injury, according to the U.S. Department of Justice (DOJ). What we know: Investigators said Mercado picked up five migrants on Oct.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Migrant smuggling",
+    [
+     [
+      "Reported origin",
+      "United States"
+     ],
+     [
+      "Reported transit",
+      ""
+     ],
+     [
+      "Reported destination",
+      ""
+     ],
+     [
+      "Transport mode",
+      "Air passenger"
+     ],
+     [
+      "People intercepted",
+      "5"
+     ],
+     [
+      "Alleged facilitators (role)",
+      "Driver / transporter"
+     ],
+     [
+      "Reported fees and currency",
+      ""
+     ]
+    ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "US–Mexico border"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      "Convicted / sentenced; Charged"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "United States",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Origin: United States; destination not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "FOX 7 Austin",
+     "url": "https://www.fox7austin.com/news/rollover-crash-during-texas-smuggling-attempt-leaves-migrant-paralyzed-driver-charged",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-7083",
+   "BWO-2026-3776",
+   "BWO-2026-1318"
+  ]
+ },
+ {
   "title": "Denaturalization Explained: Can the U.S. Take Back Your Citizenship?",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2FNc2IwalFVVmJJLVlwNi1KaUczcGI5dUtKbnVUaTFZaVk2OGNUYTVVcC1CczFWX2FZNm96VmVtSTQ5Y1pEWktGRFZqaHhJVzBjWnMxWklQOVAzZzd4NHFXd2hLbUttNXllS3U4eUNScVhkT0V6UFk2Sk1aUlhzTGlxeVVlNU9qNlZOX0R5NWxhcjZicmlDT29OZ1JKVk1nM2NLMnJ5TnBONTM2ZXdCQVR3TXNoQ2M?oc=5",
@@ -965,7 +2411,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -1102,8 +2548,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -1607,7 +3053,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -2030,8 +3476,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -3738,7 +5184,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -3863,26 +5309,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "1.596kg",
-    "qty": 1.596,
-    "unit": "kg",
-    "std_qty": 1.596,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -3904,7 +5330,27 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cannabis",
+    "suspected": false,
+    "original": "1.596kg",
+    "qty": 1.596,
+    "unit": "kg",
+    "std_qty": 1.596,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Ugandan national held with cocaine worth Tk 20 crore at airport",
@@ -3941,7 +5387,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 5,
@@ -4066,13 +5512,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -4097,7 +5536,14 @@
   "related": [
    "BWO-2026-7080",
    "BWO-2026-7049"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Detienen en un aeropuerto de Chile a cuatro bolivianos con casi 400 ovoides de droga en el estómago",
@@ -4413,26 +5859,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [
-   "Swallowed / internal body"
-  ],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "4 kilos",
-    "qty": 4.0,
-    "unit": "kg",
-    "std_qty": 4.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": true,
-    "main": false
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -4461,7 +5887,27 @@
   "uncertainty": [
    "Not stated in the report: when it happened"
   ],
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [
+   "Swallowed / internal body"
+  ],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "4 kilos",
+    "qty": 4.0,
+    "unit": "kg",
+    "std_qty": 4.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": true,
+    "main": false
+   }
+  ]
  },
  {
   "title": "Libye : des migrants tunisiens expulsés via le poste-frontière de Ras Jedir",
@@ -4696,7 +6142,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "US Supreme Court to hear deportation case as Antigua seeks written consent for transfers",
@@ -5192,6 +6639,7 @@
   ],
   "last_updated": "2026-12-09",
   "related": [
+   "BWO-2026-6863",
    "BWO-2026-1613",
    "BWO-2026-2679"
   ]
@@ -5790,18 +7238,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [
-   "Luggage contents",
-   "Inside food or goods"
-  ],
-  "cover_goods": [
-   "Coffee, cocoa, sugar or grain"
-  ],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -5825,7 +7261,19 @@
   "last_updated": "2026-12-09",
   "related": [
    "BWO-2026-1158"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [
+   "Luggage contents",
+   "Inside food or goods"
+  ],
+  "cover_goods": [
+   "Coffee, cocoa, sugar or grain"
+  ],
+  "seizures": []
  },
  {
   "title": "New Zealand eases investor visa rules: PR possible with Rs 5 cr investment",
@@ -5866,8 +7314,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -6263,7 +7711,8 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "New Zealand Golden Visa adds Build to Rent Housing Funds",
@@ -6839,7 +8288,7 @@
   ],
   "last_updated": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -7223,7 +8672,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "FIA arrests suspect over alleged Rs765,000 Saudi work visa fraud",
@@ -8079,6 +9529,30 @@
    "basis": "Explicitly stated in article",
    "text": "India → New Zealand"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece/amp/",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for mdma / ecstasy: 13.163 kg, 2.099 kg, nearly 500 kg (may be separate seizures or totals)",
+   "Different quantities stated for precursor chemicals: 1 kg, 4.095 kg, approximately 498.7 kg (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [],
+  "other_sources": [],
   "insider_roles": [],
   "substances": [
    "MDMA / ecstasy",
@@ -8165,30 +9639,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "The Hindu",
-     "url": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece/amp/",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "en"
-    }
-   ],
-   "type": "News report",
-   "language": "en",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for mdma / ecstasy: 13.163 kg, 2.099 kg, nearly 500 kg (may be separate seizures or totals)",
-   "Different quantities stated for precursor chemicals: 1 kg, 4.095 kg, approximately 498.7 kg (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "NBI rescues 3 boys from alleged online sex trafficking scheme",
@@ -9070,8 +10521,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -10387,6 +11838,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Wisevoter",
+     "url": "https://wisevoter.com/world/us/ak/anchorage/2026/12/08/anchorage-airport-cocaine-coffee-can-seizure",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -10423,29 +11896,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Wisevoter",
-     "url": "https://wisevoter.com/world/us/ak/anchorage/2026/12/08/anchorage-airport-cocaine-coffee-can-seizure",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "Filipino tour groups of 3 or more could enter Korea visa-free starting September 2027",
@@ -11041,7 +12492,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -11699,7 +13150,8 @@
    }
   ],
   "merged_ids": [
-   "BWO-2026-7140"
+   "BWO-2026-7140",
+   "BWO-2026-7272"
   ],
   "other_sources": [
    "finchannel"
@@ -12458,11 +13910,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -12484,7 +13931,13 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "FIA Arrests Four in Lahore Operations Over Alleged Counterfeit Goods and Visa Fraud",
@@ -12833,16 +14286,21 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
-   "Irregular migration"
+   "Border security",
+   "Irregular migration",
+   "Migrant smuggling"
   ],
   "matched_words": [
    "undocumented migrants"
   ],
   "action": true,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "United States",
+   "Mexico"
+  ],
   "airports": [],
-  "origin": "",
+  "origin": "United States",
   "destination": "",
   "documents_count": 0,
   "people_count": 31,
@@ -13049,12 +14507,17 @@
   "region": false,
   "event_id": "BWO-2026-7083",
   "merged_ids": [
-   "BWO-2026-7084"
+   "BWO-2026-7084",
+   "BWO-2026-7252"
   ],
-  "primary_category": "Irregular migration",
-  "tags": [],
+  "primary_category": "Migrant smuggling",
+  "tags": [
+   "Border security",
+   "Irregular migration"
+  ],
   "groups": [
-   "Migration & Facilitation"
+   "Migration & Facilitation",
+   "Border Integrity"
   ],
   "published": "2026-12-08",
   "event_date": "2026-12-07",
@@ -13071,7 +14534,62 @@
   "summary_text": "— Two men are facing federal charges in connection with a human smuggling operation uncovered after U.S. Border Patrol agents discovered 31 undocumented migrants concealed inside a commercial truck in southern New Mexico. 7 news release from the U.S. Department of Justice (DOJ), the discovery was made Nov. 29 during an inspection at a Border Patrol checkpoint on Interstate 25 north of Las Cruces.",
   "caribbean_connection": [],
   "jamaica_connection": [],
-  "specialist": [],
+  "specialist": [
+   [
+    "Migrant smuggling",
+    [
+     [
+      "Reported origin",
+      "United States"
+     ],
+     [
+      "Reported transit",
+      ""
+     ],
+     [
+      "Reported destination",
+      ""
+     ],
+     [
+      "Transport mode",
+      "Land"
+     ],
+     [
+      "People intercepted",
+      "31"
+     ],
+     [
+      "Alleged facilitators (role)",
+      "Driver / transporter; Accommodation / safe house"
+     ],
+     [
+      "Reported fees and currency",
+      ""
+     ]
+    ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "United States; Mexico"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      "Convicted / sentenced; Charged"
+     ]
+    ]
+   ]
+  ],
   "nationality": [
    "Mexico"
   ],
@@ -13088,14 +14606,14 @@
   "seizure_background": false,
   "review_status": "Automatically collected",
   "journey": {
-   "origin": "",
+   "origin": "United States",
    "transit": [],
    "destination": "",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Origin: United States; destination not reported"
   },
   "source_panel": {
    "sources": [
@@ -13123,10 +14641,15 @@
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations). The report itself says it is based on an official statement or release"
   },
   "uncertainty": [
-   "Not stated in the report: where it happened"
+   "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [
+   "BWO-2026-3776",
+   "BWO-2026-0873",
+   "BWO-2026-7274"
+  ],
+  "lead": "— Two men are facing federal charges in connection with a human smuggling operation uncovered after U.S. Border Patrol agents discovered 31 undocumented migrants concealed inside a commercial truck in southern New Mexico. 7 news release from the U.S."
  },
  {
   "title": "The Tax Department plans to issue a travel ban warning on VNeID in December.",
@@ -13424,13 +14947,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [
-   "Courier parcel or mail"
-  ],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -13452,7 +14968,14 @@
    "Not stated in the report: where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [
+   "Courier parcel or mail"
+  ],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "AU urges members to tackle root causes of irregular migration",
@@ -13834,6 +15357,7 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
+   "Aviation security",
    "Drug trafficking"
   ],
   "matched_words": [
@@ -13841,13 +15365,17 @@
   ],
   "action": true,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "Bangladesh",
+   "Uganda",
+   "Ethiopia"
+  ],
   "airports": [],
-  "origin": "",
+  "origin": "Uganda",
   "destination": "",
   "documents_count": 0,
   "people_count": 0,
-  "weight_kg": 0.0,
+  "weight_kg": 1.8,
   "id": "abd5430903e7",
   "first_seen": "2026-12-09",
   "other_sources": [
@@ -14055,11 +15583,17 @@
   "merged_ids": [
    "BWO-2026-7087",
    "BWO-2026-7107",
-   "BWO-2026-7141"
+   "BWO-2026-7141",
+   "BWO-2026-7254",
+   "BWO-2026-7259",
+   "BWO-2026-7273"
   ],
   "primary_category": "Drug trafficking",
-  "tags": [],
+  "tags": [
+   "Aviation security"
+  ],
   "groups": [
+   "Border Integrity",
    "Seizures & Contraband"
   ],
   "published": "2026-12-08",
@@ -14125,7 +15659,7 @@
      ],
      [
       "Origin",
-      ""
+      "Uganda"
      ],
      [
       "Transit",
@@ -14156,6 +15690,27 @@
       "Arrest"
      ]
     ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "Bangladesh; Uganda"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      "Arrested"
+     ]
+    ]
    ]
   ],
   "nationality": [],
@@ -14172,7 +15727,7 @@
   "seizure_background": false,
   "review_status": "Automatically collected",
   "journey": {
-   "origin": "",
+   "origin": "Uganda",
    "transit": [
     "Ethiopia"
    ],
@@ -14181,30 +15736,8 @@
    "interception_country": "",
    "completeness": "Partial",
    "basis": "Explicitly stated in article",
-   "text": "Transit: Ethiopia; origin not reported; destination not reported"
+   "text": "Origin: Uganda; transit: Ethiopia; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "1.8kg",
-    "qty": 1.8,
-    "unit": "kg",
-    "std_qty": 1.8,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -14255,13 +15788,36 @@
    "relationship": "1 independent source; 4 republications of the same report (not counted as separate confirmations). The report itself says it is based on an official statement or release"
   },
   "uncertainty": [
-   "Not stated in the report: where it happened",
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
   "related": [
+   "BWO-2026-7049",
    "BWO-2026-7130",
-   "BWO-2026-7049"
+   "BWO-2026-0583"
+  ],
+  "lead": "Members of Bangladesh Ansar and Village Defence Party (VDP) have recovered 1.8kg of cocaine worth an estimated Tk21 crore at Hazrat Shahjalal International Airport in Dhaka and detained a Ugandan national for allegedly carrying the drugs.",
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "1.8kg",
+    "qty": 1.8,
+    "unit": "kg",
+    "std_qty": 1.8,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -14607,7 +16163,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -14995,7 +16551,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Court of Appeal upholds acquittal of two senior Immigration officers in migrant smuggling case",
@@ -15034,7 +16591,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -15851,8 +17408,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -16576,7 +18133,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "President Bongbong Marcos inspects the expanded immigration e-gate facilities at Ninoy Aquino International Airport (NAIA) Terminal 3 in Pasay City on Tuesday. The expanded e-gate system aims to streamline immigration processing, shorten passenger queues and waiting times, and improve airport efficiency, particularly amid the expected surge in travelers during the holiday season. Joining the President during the inspection were Transportation Secretary Vince Dizon, Public Works and Highways Secretary Giovanni Lopez, Migrant Workers Secretary Hans Leo Cacdac, San Miguel Corporation Chairman and CEO Ramon Ang, and other government officials. (PPA Pool Photos by Noel Pabalate)",
@@ -16613,8 +18171,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -16950,7 +18508,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
@@ -16983,11 +18542,18 @@
   "weight_kg": 0,
   "id": "a09d037bc00b",
   "first_seen": "2026-12-09",
-  "other_sources": [],
+  "other_sources": [
+   "New York Post"
+  ],
   "sources": [
    {
     "publisher": "Yahoo",
     "url": "https://www.yahoo.com/news/us/articles/judge-sentences-cocaine-carrying-american-124011360.html",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWUQtR1VrVHFHdHNoOEsxZ0taTXl2d09kSVVhMzRQNlAwcUc0X2NWVXhhQkg4TUE1emg1NFdLUm1ya0ZKc2hsbmJMbFJXQW1PYnBDTUhqVDhmRktadEtGM0pDRFVQNl9COEQ0THNab1hRcy1xZXhBbHgzRmxHRV96aHNWRXhSMnZnMmp0VlZZTVBjZ2ZlM3BGR01CNER4VzNCZWJsRWttVUtMTGN0QWZpbW9qSzA4TU1rXzBuclJuUGRzTXpnZ1VoWFBpSGhhMnJw?oc=5",
     "date": "2026-12-08"
    }
   ],
@@ -17250,14 +18816,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: United Kingdom; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -17267,13 +18825,21 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "New York Post",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWUQtR1VrVHFHdHNoOEsxZ0taTXl2d09kSVVhMzRQNlAwcUc0X2NWVXhhQkg4TUE1emg1NFdLUm1ya0ZKc2hsbmJMbFJXQW1PYnBDTUhqVDhmRktadEtGM0pDRFVQNl9COEQ0THNab1hRcy1xZXhBbHgzRmxHRV96aHNWRXhSMnZnMmp0VlZZTVBjZ2ZlM3BGR01CNER4VzNCZWJsRWttVUtMTGN0QWZpbW9qSzA4TU1rXzBuclJuUGRzTXpnZ1VoWFBpSGhhMnJw?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Journey only partly stated"
@@ -17283,7 +18849,18 @@
    "BWO-2026-6613",
    "BWO-2026-6672",
    "BWO-2026-2451"
-  ]
+  ],
+  "merged_ids": [
+   "BWO-2026-7220"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine",
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Wanted Malawian’s arrest on Interpol alert lands in Randburg courtroom",
@@ -17629,17 +19206,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Wildlife"
-  ],
-  "concealment_types": [
-   "Cargo cover load"
-  ],
-  "cover_goods": [
-   "Building materials and stone"
-  ],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -17661,7 +19227,18 @@
    "Not stated in the report: outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Wildlife"
+  ],
+  "concealment_types": [
+   "Cargo cover load"
+  ],
+  "cover_goods": [
+   "Building materials and stone"
+  ],
+  "seizures": []
  },
  {
   "title": "LATER: President Ferdinand R. Marcos Jr. will inspect the expanded immigration e-gates access at the Ninoy Aquino International Airport (NAIA) on Tuesday (Dec. 8, 2026). The e-gates are automated self-service gates that use ePassport and biometric scans (facial recognition and fingerprints) to clear border control faster. | Darryl John Esguerra (📸: MPC POOL)",
@@ -17701,8 +19278,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -18696,7 +20273,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "The EU is tightening visa rules for Russians: France is set to halve the number of visas issued",
@@ -19217,7 +20795,8 @@
   "region": false,
   "event_id": "BWO-2026-7057",
   "merged_ids": [
-   "BWO-2026-7077"
+   "BWO-2026-7077",
+   "BWO-2026-7249"
   ],
   "primary_category": "Irregular migration",
   "tags": [
@@ -19354,6 +20933,7 @@
   "id": "916cf53728a7",
   "first_seen": "2026-12-09",
   "other_sources": [
+   "AsiaOne.com",
    "Yahoo"
   ],
   "sources": [
@@ -19366,6 +20946,12 @@
     "publisher": "Yahoo",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUNmFncUNqZ3B3VW1vcmxTaFptbEtyekg0S0ZjamowN3JWV1BDQ3VFSzdfYVQwZGRSc0MtYklsSTFMVzhOZVdxaVJsV0xyYUE3a2FMX3VJSlFDbTRRRzBPN18ydG45OWpPay1za1NwN1B4NlVwOFBvbl9R?oc=5",
     "date": "2026-12-08",
+    "lang": "en"
+   },
+   {
+    "publisher": "AsiaOne.com",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3dXQVhJVVdhOEtaYVAtNlpFdjMxNi1lcE9TM2ZQOGtuM1pPbThEdDg4VkpNdF9pcC1WNWVBUFd1d1RoNzhkQkliSEdWa0F4RGQ0ZTJCajZZTVFIWlNLOTdfODBPRFJCc0lqUlN4VHRJVnItWW1RTU8zakd3ckNJMnlRdE5UU1Q2NVNRbDAzVzdZSmFqbFpwOW5SUWxKZFNlT3Noa1F6dmZKdUpCRmh5Mk5GeDFkUFk?oc=5",
+    "date": "2026-12-09",
     "lang": "en"
    }
   ],
@@ -19612,13 +21198,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "en"
+    },
+    {
+     "publisher": "AsiaOne.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3dXQVhJVVdhOEtaYVAtNlpFdjMxNi1lcE9TM2ZQOGtuM1pPbThEdDg4VkpNdF9pcC1WNWVBUFd1d1RoNzhkQkliSEdWa0F4RGQ0ZTJCajZZTVFIWlNLOTdfODBPRFJCc0lqUlN4VHRJVnItWW1RTU8zakd3ckNJMnlRdE5UU1Q2NVNRbDAzVzdZSmFqbFpwOW5SUWxKZFNlT3Noa1F6dmZKdUpCRmh5Mk5GeDFkUFk?oc=5",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 1,
+   "supporting": 2,
    "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Journey only partly stated"
@@ -19652,7 +21246,7 @@
   "id": "8ae2e00fcefa",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -19754,7 +21348,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "L’UA exhorte ses membres à s’attaquer aux causes profondes de la migration irrégulière",
@@ -20117,7 +21712,8 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "ASSEMBLÉE GÉNÉRALE D'INTERPOL : Différentes résolutions pour relever les défis sécuritaires mondiaux",
@@ -20392,7 +21988,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Fugitive on Interpol Red Notice arrested in Joburg",
@@ -21425,26 +23022,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Uganda; transit: Ethiopia; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "1.8kg",
-    "qty": 1.8,
-    "unit": "kg",
-    "std_qty": 1.8,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -21467,9 +23044,29 @@
   ],
   "last_updated": "2026-12-09",
   "related": [
-   "BWO-2026-7130",
    "BWO-2026-7080",
+   "BWO-2026-7130",
    "BWO-2026-0618"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "1.8kg",
+    "qty": 1.8,
+    "unit": "kg",
+    "std_qty": 1.8,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -21847,6 +23444,32 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: United States; destination not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "US Customs and Border Protection",
+     "url": "https://www.cbp.gov/newsroom/local-media-release/don-t-smoke-em-if-you-got-em",
+     "date": "2026-12-08",
+     "type": "Official release",
+     "role": "Original release",
+     "lang": "Portuguese"
+    }
+   ],
+   "type": "Official release",
+   "language": "Portuguese",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for tobacco: 1,190,000 cigarettes, 400 dunhill cartons, 450 parliament cartons, 5,950 cartons, 500 mevius cartons, 600 marlboro cartons (may be separate seizures or totals)",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-2403"
+  ],
+  "other_sources": [],
   "insider_roles": [],
   "substances": [
    "Tobacco",
@@ -21927,31 +23550,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "US Customs and Border Protection",
-     "url": "https://www.cbp.gov/newsroom/local-media-release/don-t-smoke-em-if-you-got-em",
-     "date": "2026-12-08",
-     "type": "Official release",
-     "role": "Original release",
-     "lang": "Portuguese"
-    }
-   ],
-   "type": "Official release",
-   "language": "Portuguese",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for tobacco: 1,190,000 cigarettes, 400 dunhill cartons, 450 parliament cartons, 5,950 cartons, 500 mevius cartons, 600 marlboro cartons (may be separate seizures or totals)",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-09",
-  "related": [
-   "BWO-2026-2403"
   ]
  },
  {
@@ -21991,8 +23589,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -23180,26 +24778,6 @@
    "basis": "Explicitly stated in article",
    "text": "Transit: Canada; Destination: Australia; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Methamphetamine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Methamphetamine",
-    "suspected": false,
-    "original": "more than 27 kilograms",
-    "qty": 27.0,
-    "unit": "kg",
-    "std_qty": 27.0,
-    "std_unit": "kg",
-    "qualifier": "More than",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -23221,7 +24799,27 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Methamphetamine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Methamphetamine",
+    "suspected": false,
+    "original": "more than 27 kilograms",
+    "qty": 27.0,
+    "unit": "kg",
+    "std_qty": 27.0,
+    "std_unit": "kg",
+    "qualifier": "More than",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Honduran Prosecutors Raid Four Homes in Suspected Cyanide Smuggling Network",
@@ -23570,7 +25168,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -23997,6 +25595,7 @@
   "via": "Google News DE",
   "kind": "Incident",
   "categories": [
+   "Border security",
    "Migrant smuggling"
   ],
   "matched_words": [
@@ -24004,7 +25603,9 @@
   ],
   "action": false,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "United Kingdom"
+  ],
   "airports": [],
   "origin": "",
   "destination": "",
@@ -24014,8 +25615,185 @@
   "id": "671d57030860",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
-   "tried": false
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Incident",
+   "lead": "âKÃ¼stentaxisâ und Mega-Boote: Mit diesem Trick narren Schleuser die Patrouillen am Ãrmelkanal Uns auf Google folgen Schleuser starten Boote entlang von 350 Meilen KÃ¼ste und Ã¼berlisten so die Patrouillen.",
+   "categories": [
+    "Border security",
+    "Migrant smuggling"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [],
+   "agencies": [
+    "Border Force",
+    "Gendarmerie"
+   ],
+   "outcome": "",
+   "transport": "",
+   "location": {
+    "cities": [
+     "London (United Kingdom)"
+    ],
+    "ports": [
+     "Le Havre (FRLEH)"
+    ],
+    "crossings": [
+     "English Channel"
+    ]
+   },
+   "summary_text": "âKÃ¼stentaxisâ und Mega-Boote: Mit diesem Trick narren Schleuser die Patrouillen am Ãrmelkanal Uns auf Google folgen Schleuser starten Boote entlang von 350 Meilen KÃ¼ste und Ã¼berlisten so die Patrouillen. Ein Boot war 30 Stunden auf See â was Frankreich nun tut. Schleuser lassen Boote mit Migranten entlang eines 350 Meilen langen KÃ¼stenabschnitts ablegen. Mit dieser breit gestreuten Taktik wollen sie Grenzpatrouillen Ã¼berlisten, wie eine Auswertung von Daten zu ÃrmelkanalÃ¼berquerungen zeigt.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Migrant smuggling",
+     [
+      [
+       "Reported origin",
+       ""
+      ],
+      [
+       "Reported transit",
+       ""
+      ],
+      [
+       "Reported destination",
+       ""
+      ],
+      [
+       "Transport mode",
+       ""
+      ],
+      [
+       "People intercepted",
+       ""
+      ],
+      [
+       "Alleged facilitators (role)",
+       ""
+      ],
+      [
+       "Reported fees and currency",
+       ""
+      ]
+     ]
+    ],
+    [
+     "Border integrity",
+     [
+      [
+       "Organisation or role implicated",
+       ""
+      ],
+      [
+       "Alleged conduct",
+       ""
+      ],
+      [
+       "Location",
+       "Le Havre (FRLEH); English Channel"
+      ],
+      [
+       "Investigation / disciplinary / criminal outcome",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     "Border Force; Gendarmerie"
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
   },
   "score": 0,
   "level": "Low",
@@ -24024,23 +25802,35 @@
   "region": false,
   "event_id": "BWO-2026-7034",
   "primary_category": "Migrant smuggling",
-  "tags": [],
+  "tags": [
+   "Border security"
+  ],
   "groups": [
-   "Migration & Facilitation"
+   "Migration & Facilitation",
+   "Border Integrity"
   ],
   "published": "2026-12-08",
   "event_date": "",
   "event_date_quality": "unknown",
   "location": {
-   "cities": [],
-   "ports": [],
-   "crossings": []
+   "cities": [
+    "London (United Kingdom)"
+   ],
+   "ports": [
+    "Le Havre (FRLEH)"
+   ],
+   "crossings": [
+    "English Channel"
+   ]
   },
   "transport_mode": "",
   "outcome": "",
   "outcome_note": "",
-  "agencies": [],
-  "summary_text": "",
+  "agencies": [
+   "Border Force",
+   "Gendarmerie"
+  ],
+  "summary_text": "âKÃ¼stentaxisâ und Mega-Boote: Mit diesem Trick narren Schleuser die Patrouillen am Ãrmelkanal Uns auf Google folgen Schleuser starten Boote entlang von 350 Meilen KÃ¼ste und Ã¼berlisten so die Patrouillen. Ein Boot war 30 Stunden auf See â was Frankreich nun tut. Schleuser lassen Boote mit Migranten entlang eines 350 Meilen langen KÃ¼stenabschnitts ablegen. Mit dieser breit gestreuten Taktik wollen sie Grenzpatrouillen Ã¼berlisten, wie eine Auswertung von Daten zu ÃrmelkanalÃ¼berquerungen zeigt.",
   "caribbean_connection": [],
   "jamaica_connection": [],
   "specialist": [
@@ -24076,18 +25866,47 @@
       ""
      ]
     ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "Le Havre (FRLEH); English Channel"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      ""
+     ]
+    ]
    ]
   ],
   "sources": [
    {
     "publisher": "Hersfelder Zeitung",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSHpmd3FFZHlhemFIOHdMVlEyVFltRlptQ29kcDM2SDl3MnA3Mld3MGxpVHFYMkNHcUl4N3NockRnQVViRDJNVGNUZHRDX0ozb00yUWhBYjhYTXlQTk1FT09lOXQ2YldhcTU0RF93RFVreFZLMnNoejB1eGhBZ2RoTXJYTVAxcmh3SDNRTk9Pa2kzanBWa09lcUhIOUlscGpTWU1RbUxRM3lwSEtRWDhhRFozQVZIV3lUNXlNZ0twNG42V2E2UkhVa3ZzWFYxOUdseFNiWUEzc29TeGtQWkpLQ0tXY3ZMOUt4?oc=5",
+    "url": "https://www.hersfelder-zeitung.de/politik/enthuellt-schleuser-setzen-auf-breit-gestreute-abfahrtsorte-um-grenzpatrouillen-zu-ueberlisten-zr-94628180.html",
     "date": "2026-12-08",
     "lang": "de"
    }
   ],
   "nationality": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
   "review_uncertainty": "",
   "seizure_background": false,
   "review_status": "Automatically collected",
@@ -24105,7 +25924,7 @@
    "sources": [
     {
      "publisher": "Hersfelder Zeitung",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSHpmd3FFZHlhemFIOHdMVlEyVFltRlptQ29kcDM2SDl3MnA3Mld3MGxpVHFYMkNHcUl4N3NockRnQVViRDJNVGNUZHRDX0ozb00yUWhBYjhYTXlQTk1FT09lOXQ2YldhcTU0RF93RFVreFZLMnNoejB1eGhBZ2RoTXJYTVAxcmh3SDNRTk9Pa2kzanBWa09lcUhIOUlscGpTWU1RbUxRM3lwSEtRWDhhRFozQVZIV3lUNXlNZ0twNG42V2E2UkhVa3ZzWFYxOUdseFNiWUEzc29TeGtQWkpLQ0tXY3ZMOUt4?oc=5",
+     "url": "https://www.hersfelder-zeitung.de/politik/enthuellt-schleuser-setzen-auf-breit-gestreute-abfahrtsorte-um-grenzpatrouillen-zu-ueberlisten-zr-94628180.html",
      "date": "2026-12-08",
      "type": "News report",
      "role": "Original (earliest found)",
@@ -24119,10 +25938,13 @@
    "relationship": "Single source"
   },
   "uncertainty": [
-   "Not stated in the report: when it happened, where it happened, outcome"
+   "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": [],
+  "source_url": "https://www.hersfelder-zeitung.de/politik/enthuellt-schleuser-setzen-auf-breit-gestreute-abfahrtsorte-um-grenzpatrouillen-zu-ueberlisten-zr-94628180.html",
+  "lead": "âKÃ¼stentaxisâ und Mega-Boote: Mit diesem Trick narren Schleuser die Patrouillen am Ãrmelkanal Uns auf Google folgen Schleuser starten Boote entlang von 350 Meilen KÃ¼ste und Ã¼berlisten so die Patrouillen."
  },
  {
   "title": "More than 200 kilograms of cocaine seized at Sarajevo Airport; drugs had arrived from Colombia",
@@ -24155,6 +25977,7 @@
   "id": "658115ec3c87",
   "first_seen": "2026-12-09",
   "other_sources": [
+   "Balkanweb.com",
    "vijesti.me"
   ],
   "sources": [
@@ -24166,6 +25989,11 @@
    {
     "publisher": "vijesti.me",
     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONURWMll2a1VoOWtpZ3BmN0VneWdsaXNEdlM4RjcxeFlhQnpxZVQwT0tLYURGS25hM2ctR1pjUHN2dVNsUURpSjFHTDQ4ZkxfTHFjZ1FicTl0b1gyMUxXSER2Z1prU2ZPU3Exa0MwZXFHWlNXLWpORWVMSFVXQmptbjYwS2dpMjNEc0NFdy05ZUkweGNoQjB0T09ZVTNsUzRINnB0TnFnWlJlMmR4WS15MGJab0tGRW1NVnZVMEpmMDRZcTlyUlJiNFJOWGxwRUw1M1NQMHVQLWhUeHM4bGJNbC1EQVU0aE1qdzVMU1B5R2syNmtkRXZidFozcDZEMEHSAfABQVVfeXFMTkI5dzU4UU0wQm5ybXAtOHJOM2loYnNRVHUxM0hFeFJaUUZDVVBNYjd5X2trcy1ON19MaVZVV2hSZlRaZlZWb3ZmRF9XX2NENTc5U1lWRnVvV1huakxwQXktWDBBSWNkMEowdlJXeDZMbE02VWZQT1JNN1dqZFcyUkpOSlVGdmlrYWFxRlZGSl9sbVFqR2FEa2lJOUwwZDFhaFN4c3Q0bU1sQlNTNndqZlVxTU1mYnExSDNzc3RqcTkwNjJKOV81aGdNa0tITkkzbXNyQkV5Nnh5SXlVVXlkRXQwa3A4ZWpiTG9FZnN2aEpo?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "Balkanweb.com",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTJiVHpLZlg0SjRUZ2xhc2RHck9oYnZRQk5iNGpZVzdQZVpuY2RtSUNZTGFLMC0yZGl4VzR0cHJRaFZHVE94Q2hJNXhmSnhsa1BUeFoyb2FzaDNUZUpWZmRQT2ZtUnJ2V0QyeEk5Z3VrSWZJMERSWXRpbWNodk5zZ2g0UlRGa0x0U1JRY3RHNlFxZ18taUUtZnR1T3VfU2RxRWNyTE13YVlBMk5pemFMdV9pVjliamRPM3FEamN1TzEwazFDeG9JeFVqY3Y?oc=5",
     "date": "2026-12-08"
    }
   ],
@@ -24319,7 +26147,9 @@
   "region": false,
   "event_id": "BWO-2026-7033",
   "merged_ids": [
-   "BWO-2026-7036"
+   "BWO-2026-7036",
+   "BWO-2026-7233",
+   "BWO-2026-7240"
   ],
   "primary_category": "Drug trafficking",
   "tags": [],
@@ -24445,6 +26275,42 @@
    "basis": "Explicitly stated in article",
    "text": "Colombia → Germany"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Periskopi",
+     "url": "https://periskopi.com/en/2026/12/200-kilograms-cocaine-seized-sarajevo-airport-drugs-arrived-colombia",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "vijesti.me",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONURWMll2a1VoOWtpZ3BmN0VneWdsaXNEdlM4RjcxeFlhQnpxZVQwT0tLYURGS25hM2ctR1pjUHN2dVNsUURpSjFHTDQ4ZkxfTHFjZ1FicTl0b1gyMUxXSER2Z1prU2ZPU3Exa0MwZXFHWlNXLWpORWVMSFVXQmptbjYwS2dpMjNEc0NFdy05ZUkweGNoQjB0T09ZVTNsUzRINnB0TnFnWlJlMmR4WS15MGJab0tGRW1NVnZVMEpmMDRZcTlyUlJiNFJOWGxwRUw1M1NQMHVQLWhUeHM4bGJNbC1EQVU0aE1qdzVMU1B5R2syNmtkRXZidFozcDZEMEHSAfABQVVfeXFMTkI5dzU4UU0wQm5ybXAtOHJOM2loYnNRVHUxM0hFeFJaUUZDVVBNYjd5X2trcy1ON19MaVZVV2hSZlRaZlZWb3ZmRF9XX2NENTc5U1lWRnVvV1huakxwQXktWDBBSWNkMEowdlJXeDZMbE02VWZQT1JNN1dqZFcyUkpOSlVGdmlrYWFxRlZGSl9sbVFqR2FEa2lJOUwwZDFhaFN4c3Q0bU1sQlNTNndqZlVxTU1mYnExSDNzc3RqcTkwNjJKOV81aGdNa0tITkkzbXNyQkV5Nnh5SXlVVXlkRXQwa3A4ZWpiTG9FZnN2aEpo?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Balkanweb.com",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMTJiVHpLZlg0SjRUZ2xhc2RHck9oYnZRQk5iNGpZVzdQZVpuY2RtSUNZTGFLMC0yZGl4VzR0cHJRaFZHVE94Q2hJNXhmSnhsa1BUeFoyb2FzaDNUZUpWZmRQT2ZtUnJ2V0QyeEk5Z3VrSWZJMERSWXRpbWNodk5zZ2g0UlRGa0x0U1JRY3RHNlFxZ18taUUtZnR1T3VfU2RxRWNyTE13YVlBMk5pemFMdV9pVjliamRPM3FEamN1TzEwazFDeG9JeFVqY3Y?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 2,
+   "independent": 1,
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-09",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -24468,35 +26334,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Periskopi",
-     "url": "https://periskopi.com/en/2026/12/200-kilograms-cocaine-seized-sarajevo-airport-drugs-arrived-colombia",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "vijesti.me",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONURWMll2a1VoOWtpZ3BmN0VneWdsaXNEdlM4RjcxeFlhQnpxZVQwT0tLYURGS25hM2ctR1pjUHN2dVNsUURpSjFHTDQ4ZkxfTHFjZ1FicTl0b1gyMUxXSER2Z1prU2ZPU3Exa0MwZXFHWlNXLWpORWVMSFVXQmptbjYwS2dpMjNEc0NFdy05ZUkweGNoQjB0T09ZVTNsUzRINnB0TnFnWlJlMmR4WS15MGJab0tGRW1NVnZVMEpmMDRZcTlyUlJiNFJOWGxwRUw1M1NQMHVQLWhUeHM4bGJNbC1EQVU0aE1qdzVMU1B5R2syNmtkRXZidFozcDZEMEHSAfABQVVfeXFMTkI5dzU4UU0wQm5ybXAtOHJOM2loYnNRVHUxM0hFeFJaUUZDVVBNYjd5X2trcy1ON19MaVZVV2hSZlRaZlZWb3ZmRF9XX2NENTc5U1lWRnVvV1huakxwQXktWDBBSWNkMEowdlJXeDZMbE02VWZQT1JNN1dqZFcyUkpOSlVGdmlrYWFxRlZGSl9sbVFqR2FEa2lJOUwwZDFhaFN4c3Q0bU1sQlNTNndqZlVxTU1mYnExSDNzc3RqcTkwNjJKOV81aGdNa0tITkkzbXNyQkV5Nnh5SXlVVXlkRXQwa3A4ZWpiTG9FZnN2aEpo?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 1,
-   "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "EE.UU. advierte desde la frontera entre Honduras y Nicaragua que no permitirá migración irregular",
@@ -24537,7 +26375,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -25073,7 +26911,8 @@
   "region": false,
   "event_id": "BWO-2026-7028",
   "merged_ids": [
-   "BWO-2026-7090"
+   "BWO-2026-7090",
+   "BWO-2026-7255"
   ],
   "primary_category": "Document fraud",
   "tags": [],
@@ -25237,8 +27076,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -25369,7 +27208,7 @@
   "id": "556edfd1420d",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 25,
@@ -25396,7 +27235,8 @@
    }
   ],
   "merged_ids": [
-   "BWO-2026-7053"
+   "BWO-2026-7053",
+   "BWO-2026-7243"
   ],
   "other_sources": [],
   "primary_category": "Drug trafficking",
@@ -25513,15 +27353,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Methamphetamine",
-   "Fentanyl",
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -25551,7 +27382,16 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Methamphetamine",
+   "Fentanyl",
+   "Firearms"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Human smuggling operation out of southern New Mexico part of 18-wheeler loaded with undocumented immigrants at Las Cruces checkpoint",
@@ -26262,6 +28102,378 @@
   "related": []
  },
  {
+  "title": "FACT-CHECK: Korea visa-free entry in 2027 not for all Filipino travelers",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkszUTlLZXVDUXpPMEw4ZVRRdFJfRE4yVF9ISGp0X0g4NHVraFF0YTlJS3BFTFgwc0dfcDFBV3M1VVg1aW0zZUl6eTBDWEZYanBWdkMwdUlGZm5NWjRkcXh1YTA2UGU4VTgtZk1EVl9Udmttc05ueDRyMXo3RDN3ZGl1dlZhZUlqdDNROHlZMko1a1lmR0NV?oc=5",
+  "date": "2026-12-08",
+  "source": "PressOnePH",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Update",
+  "categories": [
+   "Visa and entry policy"
+  ],
+  "matched_words": [
+   "visa-free"
+  ],
+  "action": false,
+  "document_types": [
+   "Visa"
+  ],
+  "countries": [
+   "South Korea"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "South Korea",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "53144efce4b5",
+  "first_seen": "2026-12-09",
+  "other_sources": [
+   "Inquirer.net",
+   "Preview.ph",
+   "The Manila Times",
+   "Wisevoter"
+  ],
+  "sources": [
+   {
+    "publisher": "PressOnePH",
+    "url": "https://pressone.ph/fact-check-korea-visa-free-entry-in-2027-not-for-all-filipino-travelers/",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "Inquirer.net",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVTlFTkpiTlg2SUNkNkhYZkRZdjRDbml6UkNnWVd0aXJNM0xIYjNDelBrQjNfTm9oR0dRQ3ZIZ0xoem82cHpoT0xIRVZoZWJhV0FtNVVFTVgyWDZCeTVrS3lLSF9JcmlldHdzVDlNUXBPZGtQVWdRTkdqdm16S18zS094bjIyQV9QTWRjbGU2TmVIQk92QXk1Zm5CUjNRekdzVjJPdzREUl9mSDRiOFZMWElZY9IBuAFBVV95cUxNcU1NX1dEQTZRTlFhRkp2YkJTUngyeEtwbTU3NmxLejNLVm04dmxYZWY4b3hkUmpWZXQ3OWM3UkRDOW1JaWN4MUZ1bHlOV09Oc1lSLXBYdllxdU0zR0NYcWpsQVJMcHBkdHoyU1hWR3U3cElVcS1Mc0VHUXBtVDgtNWNMbnZQQnVlMWUyT3R6eDJTb0l6eExINVVOUXZwcExHcV81M0dTM0dibExocnhKVzk2Q2Rqd0Fu?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "The Manila Times",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV3B3LWNNNlF5dGNXdEdMNU9OTWwtTl9nTzdXZ2wyU2lCMXpKZUx2V2tIbjZ1WTBtcFlndVNXWXd0Y0VGMGlzYzNxdFJWbnFLNWV5WXJjam9UTTY3UUZuQ2tucV9GSGxJUkVzMzNraU91eWozbVZoS0hjRGFNbkVyZG5NQ013Q1NIR0xnUzdhajBuemE3RS1VTmtyak1JSFZyOFFNaGF3dzNHamMzenNaN2syRjN4MS1uRUJocW02TENfdTY0d3Y4NXV2M3VaZjFMVzZXUDJLNTVRUzMxUWtN0gHkAUFVX3lxTFBmUVpKSWl0N21mcTFrc01CZFotV0ptYjZMRzh1akpjdmhPcl9vZ3NhSEZ1VmJzNUg3VlNucnItZ0ZHU1NTeDBIM1lyWWU1ckpqVHQtSkY3U3lER0R1MWlOcTFIVW1ya3NBelpjSGhMVFM0dFJJX1FFWVQ3bTJaeDZGcVU3YlNxZjBZRTZLR0tnNFNyWVc2QndUY2dJQ3l5cFpKSFlKY1pxaWo4dEEtakdDV2dNaEVqclRQZTZNUVgtV0dBRXdONUg4dTRwZ1ZkZW5BZDZla0xGOFlRbld6eFdtRjNsXw?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "Wisevoter",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenI1UWVBZS14LXROQ09nc3p1N2w5LVRVZWV5OTNaalZPc3BrY2hFOHJwT0R5LXdWSDFSVWRERWd2MUpyTG8xVnV4d055QTFvMEozOHl4dXFjQlJ4OUVodVB0NFEwN1ZyQkl3dWpNYTYtXzRpYTc3OGYxVkc2OEhHYzRVVGZ6bnpBUHI0bA?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "Preview.ph",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEVmMWo4UmM4QWZ2WmNRV2lBQjlhcGl5M3B4TEc1R2k4cmFBeGtKZHpraUV4ZmVNbDczZjFlaUYyazJ5dXVReXV6VEQtWmJDV0RielJ6UE9LaHhMZWRtRkF1MEctVDQ5M1hTUlpmcURITzNDTjZ5NlcxLW9icHVHc1ZJTkZzUjZiS2JwUUN5YVZZdw?oc=5",
+    "date": "2026-12-08"
+   }
+  ],
+  "source_url": "https://pressone.ph/fact-check-korea-visa-free-entry-in-2027-not-for-all-filipino-travelers/",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-09",
+   "event_date": "2026-12-07",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Update",
+   "lead": "CLAIM: South Korea will become visa-free for Filipinos starting September 2027. RATING: MISSING CONTEXT A viral Facebook post from a travel agency claimed that South Korea would become “visa free for Filipinos” starting in September 2027.",
+   "categories": [
+    "Visa and entry policy"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "airports": [],
+   "document_types": [
+    "Visa"
+   ],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "South Korea",
+   "terms": [
+    "network"
+   ],
+   "agencies": [],
+   "outcome": "",
+   "transport": "",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "CLAIM: South Korea will become visa-free for Filipinos starting September 2027. RATING: MISSING CONTEXT A viral Facebook post from a travel agency claimed that South Korea would become “visa free for Filipinos” starting in September 2027. - The claim leaves out a crucial detail: the new visa-free policy announced by the South Korean government applies only to Filipino group tourists, not to all Filipino travelers. Flagged content: The agency posted a graphic that read: “Good News!",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Policy update",
+     [
+      [
+       "Issuing authority",
+       "President"
+      ],
+      [
+       "Affected travellers / documents",
+       ""
+      ],
+      [
+       "Announcement date (publication)",
+       "2026-12-08"
+      ],
+      [
+       "Effective date",
+       "September 20 (as stated)"
+      ],
+      [
+       "Exceptions",
+       ""
+      ],
+      [
+       "Status",
+       "Proposed / planned"
+      ],
+      [
+       "Official guidance link",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [
+    "Philippines"
+   ],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     "South Korea"
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "CLAIM: South Korea will become visa-free for Filipinos starting September 2027. RATING: MISSING CONTEXT A viral Facebook post from a travel agency claimed that South Korea would become “visa free for Filipinos” starting in September 2027.",
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7225",
+  "merged_ids": [
+   "BWO-2026-7230",
+   "BWO-2026-7239",
+   "BWO-2026-7246",
+   "BWO-2026-7267"
+  ],
+  "primary_category": "Visa and entry policy",
+  "tags": [],
+  "groups": [
+   "Policy & Systems"
+  ],
+  "published": "2026-12-08",
+  "event_date": "2026-12-07",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "CLAIM: South Korea will become visa-free for Filipinos starting September 2027. RATING: MISSING CONTEXT A viral Facebook post from a travel agency claimed that South Korea would become “visa free for Filipinos” starting in September 2027. - The claim leaves out a crucial detail: the new visa-free policy announced by the South Korean government applies only to Filipino group tourists, not to all Filipino travelers. Flagged content: The agency posted a graphic that read: “Good News!",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Policy update",
+    [
+     [
+      "Issuing authority",
+      "President"
+     ],
+     [
+      "Affected travellers / documents",
+      ""
+     ],
+     [
+      "Announcement date (publication)",
+      "2026-12-08"
+     ],
+     [
+      "Effective date",
+      "September 20 (as stated)"
+     ],
+     [
+      "Exceptions",
+      ""
+     ],
+     [
+      "Status",
+      "Proposed / planned"
+     ],
+     [
+      "Official guidance link",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "nationality": [
+   "Philippines"
+  ],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-09"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "South Korea",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: South Korea; origin not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "PressOnePH",
+     "url": "https://pressone.ph/fact-check-korea-visa-free-entry-in-2027-not-for-all-filipino-travelers/",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Inquirer.net",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVTlFTkpiTlg2SUNkNkhYZkRZdjRDbml6UkNnWVd0aXJNM0xIYjNDelBrQjNfTm9oR0dRQ3ZIZ0xoem82cHpoT0xIRVZoZWJhV0FtNVVFTVgyWDZCeTVrS3lLSF9JcmlldHdzVDlNUXBPZGtQVWdRTkdqdm16S18zS094bjIyQV9QTWRjbGU2TmVIQk92QXk1Zm5CUjNRekdzVjJPdzREUl9mSDRiOFZMWElZY9IBuAFBVV95cUxNcU1NX1dEQTZRTlFhRkp2YkJTUngyeEtwbTU3NmxLejNLVm04dmxYZWY4b3hkUmpWZXQ3OWM3UkRDOW1JaWN4MUZ1bHlOV09Oc1lSLXBYdllxdU0zR0NYcWpsQVJMcHBkdHoyU1hWR3U3cElVcS1Mc0VHUXBtVDgtNWNMbnZQQnVlMWUyT3R6eDJTb0l6eExINVVOUXZwcExHcV81M0dTM0dibExocnhKVzk2Q2Rqd0Fu?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "The Manila Times",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV3B3LWNNNlF5dGNXdEdMNU9OTWwtTl9nTzdXZ2wyU2lCMXpKZUx2V2tIbjZ1WTBtcFlndVNXWXd0Y0VGMGlzYzNxdFJWbnFLNWV5WXJjam9UTTY3UUZuQ2tucV9GSGxJUkVzMzNraU91eWozbVZoS0hjRGFNbkVyZG5NQ013Q1NIR0xnUzdhajBuemE3RS1VTmtyak1JSFZyOFFNaGF3dzNHamMzenNaN2syRjN4MS1uRUJocW02TENfdTY0d3Y4NXV2M3VaZjFMVzZXUDJLNTVRUzMxUWtN0gHkAUFVX3lxTFBmUVpKSWl0N21mcTFrc01CZFotV0ptYjZMRzh1akpjdmhPcl9vZ3NhSEZ1VmJzNUg3VlNucnItZ0ZHU1NTeDBIM1lyWWU1ckpqVHQtSkY3U3lER0R1MWlOcTFIVW1ya3NBelpjSGhMVFM0dFJJX1FFWVQ3bTJaeDZGcVU3YlNxZjBZRTZLR0tnNFNyWVc2QndUY2dJQ3l5cFpKSFlKY1pxaWo4dEEtakdDV2dNaEVqclRQZTZNUVgtV0dBRXdONUg4dTRwZ1ZkZW5BZDZla0xGOFlRbld6eFdtRjNsXw?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQenI1UWVBZS14LXROQ09nc3p1N2w5LVRVZWV5OTNaalZPc3BrY2hFOHJwT0R5LXdWSDFSVWRERWd2MUpyTG8xVnV4d055QTFvMEozOHl4dXFjQlJ4OUVodVB0NFEwN1ZyQkl3dWpNYTYtXzRpYTc3OGYxVkc2OEhHYzRVVGZ6bnpBUHI0bA?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Preview.ph",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEVmMWo4UmM4QWZ2WmNRV2lBQjlhcGl5M3B4TEc1R2k4cmFBeGtKZHpraUV4ZmVNbDczZjFlaUYyazJ5dXVReXV6VEQtWmJDV0RielJ6UE9LaHhMZWRtRkF1MEctVDQ5M1hTUlpmcURITzNDTjZ5NlcxLW9icHVHc1ZJTkZzUjZiS2JwUUN5YVZZdw?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 4,
+   "independent": 1,
+   "relationship": "1 independent source; 4 republications of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-7011",
+   "BWO-2026-6820",
+   "BWO-2026-6646"
+  ]
+ },
+ {
   "title": "Deux Tunisiens expulsés de Libye : La publication de leurs photos interroge !",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEJIZjAxZ3dDU09yRklOcTlXSEE5a3Zpay1sSGJ6ZDFsWGlkWGRnbElScWFtMFJXakhKeGdMQjZvYnZpWXR2Smh2NnFGN0ctLU45N19rdFhoUWZnWk9MR0swbi1YN2h4aFZNSjZWZnJ1clJNNnVIamNKdXZWTnd2ZXlVQUcwbGpWQVZNV19PRk9PU0NjNXVRYXJ3aE1vQ21KLXhubmt1b3pWeWJoaXB3X3hnblNsMjFmQVcyclhUdUxtV21JY0VsUg?oc=5",
@@ -26564,7 +28776,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Kabinet erkent mensenhandel op Bonaire maar heeft onvoldoende zicht op slachtoffers",
@@ -26593,7 +28806,7 @@
   "id": "4e0bc410bca6",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -26695,7 +28908,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "PH leads Asia, places fourth globally in human trafficking records",
@@ -27613,13 +29827,15 @@
   ],
   "action": false,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "United States"
+  ],
   "airports": [],
   "origin": "",
   "destination": "",
   "documents_count": 0,
   "people_count": 0,
-  "weight_kg": 0.0,
+  "weight_kg": 0,
   "id": "4adbd66fc224",
   "first_seen": "2026-12-09",
   "other_sources": [
@@ -27790,9 +30006,10 @@
     }
    ]
   },
-  "score": 5,
-  "level": "Low",
+  "score": 20,
+  "level": "Medium",
   "reasons": [
+   "Concealment method (body, luggage, cargo) (+15: in her luggage)",
    "Detected at an airport or border post (+5: airport)"
   ],
   "home": false,
@@ -27800,7 +30017,9 @@
   "event_id": "BWO-2026-7012",
   "merged_ids": [
    "BWO-2026-7042",
-   "BWO-2026-7050"
+   "BWO-2026-7050",
+   "BWO-2026-7238",
+   "BWO-2026-7241"
   ],
   "primary_category": "Drug trafficking",
   "tags": [],
@@ -27927,6 +30146,43 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "WKRG",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFdDQlpNQUlLY2l5OEd2elFJUjN3UHBnd0U3UDl4TVNzUXltV0VpZHhhd3JUVTZ6X1UzazB5QWw3S1RUODZzYUFqZDFzS3FvYjNpMXZHNXZ1T3RMcE9YRnZ4dVRQMkw5NmlyQmhxREFTeTJ4VlhlaHRJUzE5Z1NpQkl5TnNNNWpoTzhmYzhpRDE2T09Uamk3a3ZGaXRQNHVtRGdBWldmZFlUS1JnbnIzT0VhdUo0MkZUUFdoQkstbGVlTlFjX1lnZUpmNkZVaUtKeW4zd05USGtRREVqMmfSAeMBQVVfeXFMT2haNTdhUGRKM2lOT0tKWVkyelFhSHNoT1hqVlg1VnkyeE5yTnVudGJQcTNPNU9FdGZhQkJTbEFPRDItbTRqb2NVTXVrNUc2V0cxUzBLQjNnbDJWT3BNTnlMYkRxckI5a1pST0daaFQwRXJ1OEo5MnZ5RzZNM1lGR05ORmNPbDE5U0xWNTNWV2ZsMXJCb3gwZDRfRkxkeTJDUUpkRnQwQlM5Tlh5b0l3YkZjWjMtWWxrSXg3YjRBWk41eWNVenpWUkVyYURLWG1RNlF4cWE3S2FWWU9FbnlPb3d4aGs?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "ABC7 WWSB",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHBXOXUxYXJFU1VnX2ppd2xFT2JYc2xsNVg0VzA4RklHLVZ6cHhERHRua2ZIUUdDSHZ2dEVadUJyRTlFZzV5ZHNWUGNzaERJMWpFR1J5VlhCaU13MDFyV2s1OU5zRXkzLUtSWGl0LXdKcmRxVkVjVXdRVDFJZlc0WkxuQ2ZnUDJjT1lXVUNPYjVfa3h0TWNmQ0VzYjNGVlRDR3Z0OFlDYzFTSTVkOTlvUHZBWi1NTmpBRUVjMGd5cXNSaTRQTUVRNkRLeXNTSV9tN1J1NnNR0gHqAUFVX3lxTE1DZzhYdm9mTEJ2MzRTa3h3SmtXXzl0R3VpbVJQV2YzRFl0RUtLWUNJdjFGbTZOUEJ2Z0VtM3h2bWRhdG1uZlh4cXM3Q1c2X2tFMXpGMlFKR25rMVlWd1p6cVdWSGx0X3pJN0RLMTVCZVRiRDFNU2c4VXFqWDVZd2otN0lERVE0ZjB0MEhicEg2ZTBPVzFmMEdOTDczajc3UDliRHA0LXdmYVVhQkpTTUVUU19rQ2hlSlVrUzVpUFI4bkdHS01CZl9aMnlKSEVKR0FmSmVia0U0ZHBRTEF0aDFDNGNrNTdmYlVwUQ?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "WEAR-TV",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDFTS3Qxb2RncXhHT3lBbDZ6aHg1OEhHdHphVTRvMkdRLU5YS0VJV01scEdRZXI3MnVqRlgtMTBoRHZ6UWFxajM0ZzRJRkpOVk5MbHg2c2pRalVVQUUzWkNUQWZlRlcwOXJaaHk4Z2w1bEFub1B1VlZBajlTc0hWLUJicFhMSzVpRDNJdWl2Q1lTdS0yV3JXRVlmbExDZFFab0E0TWo4TmtNSldtZTBaLUtPNzF4YVVhRVRpbw?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 2,
+   "independent": 1,
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-09",
+  "related": [],
+  "lead": "(WWSB) - A California woman has been indicted on a federal drug charge after authorities found fentanyl and cocaine in her luggage at Pensacola International Airport, the U.S.",
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -27961,45 +30217,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "WKRG",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTFdDQlpNQUlLY2l5OEd2elFJUjN3UHBnd0U3UDl4TVNzUXltV0VpZHhhd3JUVTZ6X1UzazB5QWw3S1RUODZzYUFqZDFzS3FvYjNpMXZHNXZ1T3RMcE9YRnZ4dVRQMkw5NmlyQmhxREFTeTJ4VlhlaHRJUzE5Z1NpQkl5TnNNNWpoTzhmYzhpRDE2T09Uamk3a3ZGaXRQNHVtRGdBWldmZFlUS1JnbnIzT0VhdUo0MkZUUFdoQkstbGVlTlFjX1lnZUpmNkZVaUtKeW4zd05USGtRREVqMmfSAeMBQVVfeXFMT2haNTdhUGRKM2lOT0tKWVkyelFhSHNoT1hqVlg1VnkyeE5yTnVudGJQcTNPNU9FdGZhQkJTbEFPRDItbTRqb2NVTXVrNUc2V0cxUzBLQjNnbDJWT3BNTnlMYkRxckI5a1pST0daaFQwRXJ1OEo5MnZ5RzZNM1lGR05ORmNPbDE5U0xWNTNWV2ZsMXJCb3gwZDRfRkxkeTJDUUpkRnQwQlM5Tlh5b0l3YkZjWjMtWWxrSXg3YjRBWk41eWNVenpWUkVyYURLWG1RNlF4cWE3S2FWWU9FbnlPb3d4aGs?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "ABC7 WWSB",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMHBXOXUxYXJFU1VnX2ppd2xFT2JYc2xsNVg0VzA4RklHLVZ6cHhERHRua2ZIUUdDSHZ2dEVadUJyRTlFZzV5ZHNWUGNzaERJMWpFR1J5VlhCaU13MDFyV2s1OU5zRXkzLUtSWGl0LXdKcmRxVkVjVXdRVDFJZlc0WkxuQ2ZnUDJjT1lXVUNPYjVfa3h0TWNmQ0VzYjNGVlRDR3Z0OFlDYzFTSTVkOTlvUHZBWi1NTmpBRUVjMGd5cXNSaTRQTUVRNkRLeXNTSV9tN1J1NnNR0gHqAUFVX3lxTE1DZzhYdm9mTEJ2MzRTa3h3SmtXXzl0R3VpbVJQV2YzRFl0RUtLWUNJdjFGbTZOUEJ2Z0VtM3h2bWRhdG1uZlh4cXM3Q1c2X2tFMXpGMlFKR25rMVlWd1p6cVdWSGx0X3pJN0RLMTVCZVRiRDFNU2c4VXFqWDVZd2otN0lERVE0ZjB0MEhicEg2ZTBPVzFmMEdOTDczajc3UDliRHA0LXdmYVVhQkpTTUVUU19rQ2hlSlVrUzVpUFI4bkdHS01CZl9aMnlKSEVKR0FmSmVia0U0ZHBRTEF0aDFDNGNrNTdmYlVwUQ?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "WEAR-TV",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUDFTS3Qxb2RncXhHT3lBbDZ6aHg1OEhHdHphVTRvMkdRLU5YS0VJV01scEdRZXI3MnVqRlgtMTBoRHZ6UWFxajM0ZzRJRkpOVk5MbHg2c2pRalVVQUUzWkNUQWZlRlcwOXJaaHk4Z2w1bEFub1B1VlZBajlTc0hWLUJicFhMSzVpRDNJdWl2Q1lTdS0yV3JXRVlmbExDZFFab0E0TWo4TmtNSldtZTBaLUtPNzF4YVVhRVRpbw?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 2,
-   "independent": 1,
-   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "SEOULFUL JOURNEYS | South Korea announces visa-free entry for Filipino tour groups in 2027",
@@ -28025,19 +30243,22 @@
   ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "South Korea",
   "documents_count": 0,
   "people_count": 0,
   "weight_kg": 0,
   "id": "4a749c7cadf2",
   "first_seen": "2026-12-09",
   "other_sources": [
+   "GMA Network",
+   "Gulf News",
    "Inquirer.net",
    "Philstar.com",
    "PressOnePH",
    "Preview.ph",
    "The Manila Times",
-   "Wisevoter"
+   "Wisevoter",
+   "deeparrival.com"
   ],
   "sources": [
    {
@@ -28074,6 +30295,21 @@
     "publisher": "Preview.ph",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEVmMWo4UmM4QWZ2WmNRV2lBQjlhcGl5M3B4TEc1R2k4cmFBeGtKZHpraUV4ZmVNbDczZjFlaUYyazJ5dXVReXV6VEQtWmJDV0RielJ6UE9LaHhMZWRtRkF1MEctVDQ5M1hTUlpmcURITzNDTjZ5NlcxLW9icHVHc1ZJTkZzUjZiS2JwUUN5YVZZdw?oc=5",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "deeparrival.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlMwVEFCQk1mVGJJYkxGbVd5a2ZpRW5YY2lhSDNaVFNfN2wwTDJmbUFXeGRHVEt0U0FDMkdNSkRWaHY4cnFVeTA1YUtkYXlBQ1lFbl9BX3MyWHA4WUM2Q2d5UnQzT3BhaF9TVEhiaXBjSkpoM3AzSy1QMWVZN2drSWNRM0F2NzFVd3c?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "GMA Network",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNThBMUVwWjFUVzNoZ2dOR2p4eV95SFFSRFQzX1pSMUNkSldNSk1zUnMzTGw3VFBDamtibUh1MVl4ZURwZmxya3FyLW1jb2YtcG1XWl9ISUM5RzNSbzN0ME81U2NLVVp0Z3VwZVVvUThrRzJucFhKSUYycFpOajMzNUl6dVg3czlLUEFuV0o1eUVzNXFCZjE1cjFNVlZXZWxNSHBUYkpvRU1XR2dqbkFzTFdtQkZSclRzcXJaLVh4ckNBUkdkN09ZZmdYekxUdTRvSVZwa1k2ajJuR0xBREUtSVdFOUtWUdIB6wFBVV95cUxOZi1TSE9iQXNEYUpUVW85ZUVXa25UX3lvN2MwM09kNUNuNExhX2NnSVNvUGpWYXZvRkRDVHZyZEFRaFBzc0xiTUlnTTBDb1VBWFI2TXhhUmhNT29qNFBSeFgtVzB6dmVYWUozbW44TEdabHZ1TXdPeFlRb3Q3YktnaUhRY1A1dTZmUmNwTy1YcnFNemZuUXl2djJaWTk0YURLaXdWUjVvTjZlWUlncDJzdW42T2htMWpCbXgyY05lTW1aT3YybUZ2WG84SlFpbkNncGlETTU4ZkptdkF1Q2ZjRV9Oa3Z1WF90NXRV?oc=5",
+    "date": "2026-12-08"
+   },
+   {
+    "publisher": "Gulf News",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2puYmEyUkRWbnZhUGtDX0NTb0lpMHNfaWQyMnIxOE1ram1LSTM2YzhLblVlX0VpLVZNRnZ2NlVnU0dGU1RoSm5pSFpqNXNWTmxmblY4cFJZNlFWV0Z4NFZKSGhnOFJ0Q0Z6dHRlZy1sOFFNQ2I0WUlOakdWTmp2eHc4NjNXeEVTbjltZnhaS2xQd1FCYTVPUTRpek9xd2luYUhJRnI5dFEzdE5VTHpkUTQ0S0RQU2pjN1hWM0hnRnktVUZtNzlJ0gHaAUFVX3lxTFAyTEM0cG1fWlVaZ1NJVDNaZUpTdFdmcVZ6NnpWSWk1Y2FLSWRjUkE3cGEzQ2I5YzZLTDdPV05GZG1Dc09GWWRBMXpxaEh4MUhxRHItTWtiZDF5eWI2T3FSa2xuQ2d5dGF3ZERDR0ZBTVFJbGlWUGNRQXhTV0xZSjZDdkxOOXpkZk1SQ2ZXWHlEQ1BTTTNvTi1sNXh3ZDR0aWstTElJQUhoZUQ0c3UtUzZRMkIwUXFvWjU4am1xOEh6akJOR3pzVGdJVWNGanhNVTV1SEpEWWNwUWlB?oc=5",
+    "date": "2026-12-09"
    }
   ],
   "article": {
@@ -28244,7 +30480,11 @@
    "BWO-2026-7048",
    "BWO-2026-7064",
    "BWO-2026-7066",
-   "BWO-2026-7127"
+   "BWO-2026-7127",
+   "BWO-2026-7221",
+   "BWO-2026-7222",
+   "BWO-2026-7245",
+   "BWO-2026-7275"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -28319,12 +30559,12 @@
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
+   "destination": "South Korea",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: South Korea; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -28383,21 +30623,48 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "deeparrival.com",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlMwVEFCQk1mVGJJYkxGbVd5a2ZpRW5YY2lhSDNaVFNfN2wwTDJmbUFXeGRHVEt0U0FDMkdNSkRWaHY4cnFVeTA1YUtkYXlBQ1lFbl9BX3MyWHA4WUM2Q2d5UnQzT3BhaF9TVEhiaXBjSkpoM3AzSy1QMWVZN2drSWNRM0F2NzFVd3c?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "GMA Network",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNThBMUVwWjFUVzNoZ2dOR2p4eV95SFFSRFQzX1pSMUNkSldNSk1zUnMzTGw3VFBDamtibUh1MVl4ZURwZmxya3FyLW1jb2YtcG1XWl9ISUM5RzNSbzN0ME81U2NLVVp0Z3VwZVVvUThrRzJucFhKSUYycFpOajMzNUl6dVg3czlLUEFuV0o1eUVzNXFCZjE1cjFNVlZXZWxNSHBUYkpvRU1XR2dqbkFzTFdtQkZSclRzcXJaLVh4ckNBUkdkN09ZZmdYekxUdTRvSVZwa1k2ajJuR0xBREUtSVdFOUtWUdIB6wFBVV95cUxOZi1TSE9iQXNEYUpUVW85ZUVXa25UX3lvN2MwM09kNUNuNExhX2NnSVNvUGpWYXZvRkRDVHZyZEFRaFBzc0xiTUlnTTBDb1VBWFI2TXhhUmhNT29qNFBSeFgtVzB6dmVYWUozbW44TEdabHZ1TXdPeFlRb3Q3YktnaUhRY1A1dTZmUmNwTy1YcnFNemZuUXl2djJaWTk0YURLaXdWUjVvTjZlWUlncDJzdW42T2htMWpCbXgyY05lTW1aT3YybUZ2WG84SlFpbkNncGlETTU4ZkptdkF1Q2ZjRV9Oa3Z1WF90NXRV?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Gulf News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2puYmEyUkRWbnZhUGtDX0NTb0lpMHNfaWQyMnIxOE1ram1LSTM2YzhLblVlX0VpLVZNRnZ2NlVnU0dGU1RoSm5pSFpqNXNWTmxmblY4cFJZNlFWV0Z4NFZKSGhnOFJ0Q0Z6dHRlZy1sOFFNQ2I0WUlOakdWTmp2eHc4NjNXeEVTbjltZnhaS2xQd1FCYTVPUTRpek9xd2luYUhJRnI5dFEzdE5VTHpkUTQ0S0RQU2pjN1hWM0hnRnktVUZtNzlJ0gHaAUFVX3lxTFAyTEM0cG1fWlVaZ1NJVDNaZUpTdFdmcVZ6NnpWSWk1Y2FLSWRjUkE3cGEzQ2I5YzZLTDdPV05GZG1Dc09GWWRBMXpxaEh4MUhxRHItTWtiZDF5eWI2T3FSa2xuQ2d5dGF3ZERDR0ZBTVFJbGlWUGNRQXhTV0xZSjZDdkxOOXpkZk1SQ2ZXWHlEQ1BTTTNvTi1sNXh3ZDR0aWstTElJQUhoZUQ0c3UtUzZRMkIwUXFvWjU4am1xOEh6akJOR3pzVGdJVWNGanhNVTV1SEpEWWNwUWlB?oc=5",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 6,
+   "supporting": 9,
    "independent": 1,
-   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 9 republications of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [],
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
   "last_updated": "2026-12-09",
   "related": [
    "BWO-2026-3989",
    "BWO-2026-7146",
-   "BWO-2026-6820"
-  ]
+   "BWO-2026-7225"
+  ],
+  "lead": "CLAIM: South Korea will become visa-free for Filipinos starting September 2027. RATING: MISSING CONTEXT A viral Facebook post from a travel agency claimed that South Korea would become “visa free for Filipinos” starting in September 2027."
  },
  {
   "title": "Acusan a paseño de tráfico de migrantes tras accidente en El Paso",
@@ -28434,8 +30701,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -28849,6 +31116,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Fox News",
+     "url": "https://www.foxnews.com/travel/tsa-officers-spot-suspicious-coffee-can-foil-28000-drug-smuggling-plot",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -28883,29 +31172,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Fox News",
-     "url": "https://www.foxnews.com/travel/tsa-officers-spot-suspicious-coffee-can-foil-28000-drug-smuggling-plot",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "Budhram joins Caribbean police chiefs in talks on gun and drug trafficking",
@@ -29210,13 +31477,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -29238,7 +31498,14 @@
    "Not stated in the report: outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Firearms"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Contrôles renforcés de poids lourds près de l'aéroport de Roissy : fraudes, infractions et une enquête pour blanchiment",
@@ -29596,13 +31863,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [
-   "Vessel hull or compartment"
-  ],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -29624,7 +31884,15 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [
+   "Vessel hull or compartment"
+  ],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Nederland erkent mensenhandel op BES-eilanden, registratie schiet tekort",
@@ -29909,7 +32177,8 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "California woman indicted after drugs seized at Pensacola airport",
@@ -29957,7 +32226,7 @@
   ],
   "last_updated": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 5,
@@ -30084,11 +32353,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -30117,7 +32381,12 @@
   "uncertainty": [
    "Not stated in the report: when it happened"
   ],
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "WORST OF THE WORST: ICE Arrests Violent Assailants, Drug Traffickers, and Alien Smugglers",
@@ -30567,26 +32836,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Mexico; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "500 grams",
-    "qty": 500.0,
-    "unit": "g",
-    "std_qty": 0.5,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -30611,6 +32860,27 @@
   "last_updated": "2026-12-09",
   "related": [
    "BWO-2026-4222"
+  ],
+  "other_sources": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "500 grams",
+    "qty": 500.0,
+    "unit": "g",
+    "std_qty": 0.5,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -30650,7 +32920,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -30781,7 +33051,7 @@
   "id": "3edc8e6505aa",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -30913,13 +33183,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Methamphetamine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -30941,7 +33204,15 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": [],
+  "insider_roles": [],
+  "substances": [
+   "Methamphetamine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Sars foils R514m cocaine and drug chemical smuggling at OR Tambo",
@@ -30982,7 +33253,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 5,
@@ -31107,13 +33378,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -31139,7 +33403,14 @@
    "BWO-2026-6644",
    "BWO-2026-6628",
    "BWO-2026-6544"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Detectives de la Brigada Antinarcóticos de Puerto Montt incautaron más de 400 kilos de droga en la capital regional de Los Lagos, instancia tras la cual fueron detenidos dos hombres de nacionalidad colombiana. Se trata de un proceso investigativo de más",
@@ -31178,7 +33449,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 25,
@@ -31308,24 +33579,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "mas de 400 kilos",
-    "qty": 400.0,
-    "unit": "kg",
-    "std_qty": 400.0,
-    "std_unit": "kg",
-    "qualifier": "More than",
-    "background": false,
-    "main": false
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -31347,7 +33600,25 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "mas de 400 kilos",
+    "qty": 400.0,
+    "unit": "kg",
+    "std_qty": 400.0,
+    "std_unit": "kg",
+    "qualifier": "More than",
+    "background": false,
+    "main": false
+   }
+  ]
  },
  {
   "title": "The Tax Department reports that 52 Singaporeans are subject to a temporary travel ban.",
@@ -31384,6 +33655,11 @@
     "publisher": "Vietnam.vn",
     "url": "https://www.vietnam.vn/en/cuc-thue-thong-tin-52-nguoi-singapore-thuoc-dien-tam-hoan-xuat-canh",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRm44Ti1oMkMyTmZiZlBnNjNUWnVzU3g5dTdmeWllbmxGa3N6cWZScFF6ZVFiTnNwTjg0Z3pndWcyZWM5dEF0V0trZkxXakVfV0YteUdOV3kyWVlzcTB3a0VXZE1jRUZReFVQNXRDOVprWjM3WlFfRlF5SExualFyb281b3llVDcxamM3QUlfSWwzVC15OUZSTkNuWHU?oc=5",
+    "date": "2026-12-09"
    }
   ],
   "source_url": "https://www.vietnam.vn/en/cuc-thue-thong-tin-52-nguoi-singapore-thuoc-dien-tam-hoan-xuat-canh",
@@ -31640,19 +33916,30 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Vietnam.vn",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRm44Ti1oMkMyTmZiZlBnNjNUWnVzU3g5dTdmeWllbmxGa3N6cWZScFF6ZVFiTnNwTjg0Z3pndWcyZWM5dEF0V0trZkxXakVfV0YteUdOV3kyWVlzcTB3a0VXZE1jRUZReFVQNXRDOVprWjM3WlFfRlF5SExualFyb281b3llVDcxamM3QUlfSWwzVC15OUZSTkNuWHU?oc=5",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "merged_ids": [
+   "BWO-2026-7277"
+  ]
  },
  {
   "title": "Rapport waarschuwt voor toename mensenhandel via TikTok en WhatsApp",
@@ -31681,7 +33968,7 @@
   "id": "3cc11dddb20d",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -31783,7 +34070,8 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Four arrested over copyright violations, visa fraud",
@@ -32435,7 +34723,8 @@
    "BWO-2026-6646"
   ],
   "merged_ids": [
-   "BWO-2026-7030"
+   "BWO-2026-7030",
+   "BWO-2026-7232"
   ],
   "seizure_background": false
  },
@@ -32828,6 +35117,29 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "prameyanews.com",
+     "url": "https://www.prameyanews.com/odisha-ganja-smuggling-network-busted-in-gujarat-two-odia-women-among-five-arrested",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: 29 kg, around 4 kg (may be separate seizures or totals)",
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cannabis",
@@ -32862,30 +35174,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "prameyanews.com",
-     "url": "https://www.prameyanews.com/odisha-ganja-smuggling-network-busted-in-gujarat-two-odia-women-among-five-arrested",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: 29 kg, around 4 kg (may be separate seizures or totals)",
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-09",
-  "related": []
+  ]
  },
  {
   "title": "Narco-Submersibles: Colombia Targets the Criminal Infrastructure Behind Cocaine Trafficking Routes",
@@ -32924,7 +35213,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -33047,13 +35336,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -33075,7 +35357,14 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Woman Wanted in Killing of 21-Year-Old Found Inside Futon Is Extradited From Europe to Philadelphia",
@@ -33596,7 +35885,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Air passenger tried to smuggle £52,000 of cannabis through airport",
@@ -33922,6 +36212,30 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "gazetteherald",
+     "url": "https://www.gazetteherald.co.uk/news/26796471.manchester-airport-smuggler-17-3kg-cannabis/",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-5497",
+   "BWO-2026-1224",
+   "BWO-2026-0865"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis"
@@ -33956,30 +36270,6 @@
     "background": true,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "gazetteherald",
-     "url": "https://www.gazetteherald.co.uk/news/26796471.manchester-airport-smuggler-17-3kg-cannabis/",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-09",
-  "related": [
-   "BWO-2026-5497",
-   "BWO-2026-1224",
-   "BWO-2026-0865"
   ]
  },
  {
@@ -34322,10 +36612,11 @@
   "document_types": [],
   "countries": [
    "Mexico",
-   "Canada"
+   "Canada",
+   "United States"
   ],
   "airports": [],
-  "origin": "",
+  "origin": "Mexico",
   "destination": "",
   "documents_count": 0,
   "people_count": 19,
@@ -34519,14 +36810,14 @@
   "review_uncertainty": "",
   "review_status": "Automatically collected",
   "journey": {
-   "origin": "",
+   "origin": "Mexico",
    "transit": [],
    "destination": "",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Origin: Mexico; destination not reported"
   },
   "source_panel": {
    "sources": [
@@ -34553,13 +36844,21 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [],
-  "last_updated": "2026-12-09",
-  "related": [],
-  "merged_ids": [
-   "BWO-2026-7039"
+  "uncertainty": [
+   "Journey only partly stated"
   ],
-  "seizure_background": false
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-7122",
+   "BWO-2026-1613",
+   "BWO-2026-2679"
+  ],
+  "merged_ids": [
+   "BWO-2026-7039",
+   "BWO-2026-7235"
+  ],
+  "seizure_background": false,
+  "lead": "LOS ÁNGELES.- Al menos 19 extranjeros y un ciudadano estadounidense fueron detenidos por la Patrulla Fronteriza en dos operaciones realizadas en las fronteras con Canadá y México."
  },
  {
   "title": "St Lucia Works With the EU Toward an Orderly Citizenship by Investment Transition",
@@ -34916,7 +37215,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 25,
@@ -35050,7 +37349,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 15,
@@ -35668,7 +37967,9 @@
   "event_id": "BWO-2026-6977",
   "merged_ids": [
    "BWO-2026-7059",
-   "BWO-2026-7086"
+   "BWO-2026-7086",
+   "BWO-2026-7244",
+   "BWO-2026-7253"
   ],
   "primary_category": "Unspecified documents",
   "tags": [],
@@ -36301,7 +38602,8 @@
   "region": false,
   "event_id": "BWO-2026-6975",
   "merged_ids": [
-   "BWO-2026-7128"
+   "BWO-2026-7128",
+   "BWO-2026-7268"
   ],
   "primary_category": "Cargo operations",
   "tags": [
@@ -36624,7 +38926,8 @@
   "event_id": "BWO-2026-6862",
   "merged_ids": [
    "BWO-2026-6864",
-   "BWO-2026-6992"
+   "BWO-2026-6992",
+   "BWO-2026-7218"
   ],
   "primary_category": "Migrant smuggling",
   "tags": [
@@ -36785,7 +39088,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -37664,6 +39967,35 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Thailand; destination not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Газета.uz",
+     "url": "https://www.gazeta.uz/en/2026/12/08/customs/",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for precursor chemicals: 286.5 kg, more than 7.5 tonnes (may be separate seizures or totals)",
+   "Different quantities stated for cannabis: 191 kg, 598 kg (may be separate seizures or totals)",
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-3983",
+   "BWO-2026-3580",
+   "BWO-2026-3060"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis",
@@ -37749,35 +40081,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Газета.uz",
-     "url": "https://www.gazeta.uz/en/2026/12/08/customs/",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for precursor chemicals: 286.5 kg, more than 7.5 tonnes (may be separate seizures or totals)",
-   "Different quantities stated for cannabis: 191 kg, 598 kg (may be separate seizures or totals)",
-   "Not stated in the report: when it happened",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-09",
-  "related": [
-   "BWO-2026-3983",
-   "BWO-2026-3580",
-   "BWO-2026-3060"
   ]
  },
  {
@@ -37790,7 +40093,8 @@
   "via": "Google News US",
   "kind": "Update",
   "categories": [
-   "Border security"
+   "Border security",
+   "Border technology"
   ],
   "matched_words": [
    "border control"
@@ -37798,13 +40102,15 @@
   "action": false,
   "document_types": [],
   "countries": [
-   "Saint Kitts and Nevis"
+   "Saint Kitts and Nevis",
+   "United Arab Emirates",
+   "Singapore"
   ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "Saint Kitts and Nevis",
   "documents_count": 0,
-  "people_count": 0,
+  "people_count": 300,
   "weight_kg": 0,
   "id": "0f845f47b2e9",
   "first_seen": "2026-12-09",
@@ -38021,12 +40327,17 @@
   "event_id": "BWO-2026-6970",
   "merged_ids": [
    "BWO-2026-6984",
-   "BWO-2026-7113"
+   "BWO-2026-7113",
+   "BWO-2026-7215",
+   "BWO-2026-7261"
   ],
   "primary_category": "Border security",
-  "tags": [],
+  "tags": [
+   "Border technology"
+  ],
   "groups": [
-   "Border Integrity"
+   "Border Integrity",
+   "Policy & Systems"
   ],
   "published": "2026-12-08",
   "event_date": "",
@@ -38047,7 +40358,7 @@
   ],
   "summary_text": "Next-generation Second Walk-through Biometric Corridor Delivers Frictionless, Walk-Through Entry for All Arriving International Travelers Ahead of Peak Winter Season. BASSETERRE, SAINT KITTS — The Government of Saint Kitts and Nevis, in partnership with BorderTech leader Travizory, today inaugurated the upgraded FaceLane™ biometric corridor at Robert L. Bradshaw International Airport (SKB).",
   "caribbean_connection": [
-   "Occurred in or named: Saint Kitts and Nevis"
+   "Destination (Saint Kitts and Nevis)"
   ],
   "jamaica_connection": [],
   "specialist": [
@@ -38071,6 +40382,39 @@
       ""
      ]
     ]
+   ],
+   [
+    "Policy update",
+    [
+     [
+      "Issuing authority",
+      "Ministry of National Security"
+     ],
+     [
+      "Affected travellers / documents",
+      ""
+     ],
+     [
+      "Announcement date (publication)",
+      "2026-12-08"
+     ],
+     [
+      "Effective date",
+      ""
+     ],
+     [
+      "Exceptions",
+      ""
+     ],
+     [
+      "Status",
+      "Active / in force"
+     ],
+     [
+      "Official guidance link",
+      ""
+     ]
+    ]
    ]
   ],
   "nationality": [],
@@ -38089,12 +40433,12 @@
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
+   "destination": "Saint Kitts and Nevis",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: Saint Kitts and Nevis; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -38129,9 +40473,12 @@
    "independent": 1,
    "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [],
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "lead": "Next-generation Second Walk-through Biometric Corridor Delivers Frictionless, Walk-Through Entry for All Arriving International Travelers Ahead of Peak Winter Season."
  },
  {
   "title": "Tramitan extradición de presunto reclutador para la guerra entre Rusia y Ucrania",
@@ -38171,7 +40518,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -38293,7 +40640,7 @@
   "id": "0d9691d4032b",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -38368,7 +40715,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Cocaine Worth 21 Crore Taka Recovered at Hazrat Shahjalal International Airport Due to Vigilance of Ansar Personnel",
@@ -38685,26 +41033,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Bangladesh; transit: Ethiopia; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "1.8 kg",
-    "qty": 1.8,
-    "unit": "kg",
-    "std_qty": 1.8,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -38726,7 +41054,27 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "1.8 kg",
+    "qty": 1.8,
+    "unit": "kg",
+    "std_qty": 1.8,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "EXCLUSIVE: 60 Illegal Aliens Arrested In Human Smuggling Operation",
@@ -38758,12 +41106,20 @@
   "weight_kg": 0,
   "id": "0cbd7e591b10",
   "first_seen": "2026-12-09",
-  "other_sources": [],
+  "other_sources": [
+   "AOL.com"
+  ],
   "sources": [
    {
     "publisher": "The Daily Caller",
     "url": "https://dailycaller.com/2026/12/08/exclusive-60-illegal-aliens-arrested-in-human-smuggling-operation-himeland-security-investigations-border-cesar-estrada/",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONnJoVlZWaFQ4OTFnMThwYmtxelVJdUdCVmkwMjFuMkR4UkFsMU5jX3YzS0xKUllOVVZlWWV3X1Y0WEoyREY5VnlUbzY5X0N0WVRVZmRfdE9RdUJxbDR4c1N1YTlzb2NGMWdEV2ZsOTRuY1J1aE81Nk1UVmJJa3lqajVaWUFrNVk?oc=5",
+    "date": "2026-12-08",
+    "lang": "en"
    }
   ],
   "source_url": "https://dailycaller.com/2026/12/08/exclusive-60-illegal-aliens-arrested-in-human-smuggling-operation-himeland-security-investigations-border-cesar-estrada/",
@@ -39082,13 +41438,21 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONnJoVlZWaFQ4OTFnMThwYmtxelVJdUdCVmkwMjFuMkR4UkFsMU5jX3YzS0xKUllOVVZlWWV3X1Y0WEoyREY5VnlUbzY5X0N0WVRVZmRfdE9RdUJxbDR4c1N1YTlzb2NGMWdEV2ZsOTRuY1J1aE81Nk1UVmJJa3lqajVaWUFrNVk?oc=5",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
@@ -39500,6 +41864,7 @@
   "id": "072d8b24ebf1",
   "first_seen": "2026-12-09",
   "other_sources": [
+   "CRÍTICA",
    "Panamá América"
   ],
   "sources": [
@@ -39512,6 +41877,11 @@
     "publisher": "Panamá América",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUcta0k0ZkNwdVh2RmE4N0U2U3RZMFZHX3AxbzhwbU5TbVEwb05SWFA3MC1XNjJraXY0aGM2SkRCV1NXZ0hzSEZ6b0VmYXRjOFdtZldqR3ZVYm9rSG1ZSkp0WFdtbVhEQlNkbTVQeEdudGFDNXphYndmSngtdnVpS20yUGFZZkU3VGJmQ2s5cWwxQ2VGUnIzM01ocGNRTm00eTVYWHc0clg3T0h1bDhzSlBob3YwUWVVci1CUE1zajRKNTFxWURXMXQ4RVRRczQ?oc=5",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "CRÍTICA",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmIwRWdfWERnRXpvMTVRdGdYNndCMTF4RjhVSUFTdWRTdXc1ZnBkVzJvZmMtTHU2V2pHOWl1dS15a1JmN0pTSDB0bWtpcmVycmhkWl90TzZpM01JQ1FNcjdFNzRJbjZwNzViVDBGR0VGOG05M080ckJiOHRLdUdtVDJkVWt5LWRnQ0Y2R1NzaXQ5WEM3RmdtZjlrYzNnd9IBowFBVV95cUxOY2xyTDBIRk56b2JJbEpvMGZ1S1NXenRYaTRzZmdRRmdFWkQ5Tlo5T2diOU5ZRlFhazZlVnM4b2N6UlVRUjhodzdOUWlUME9XeDltVk1kUDB1WDg1bTZSdXp3dXVPdEJOa1ZNcmlsWGhoWEgxWVM4d1VoTnBBOEFUTkVsZE9UVWJsdGtsRm51eDQycmxYclQwaXRBZGFQZjVCb05z?oc=5",
+    "date": "2026-12-09"
    }
   ],
   "source_url": "https://www.midiario.com/policiales/interpol-no-admitio-notificacion-roja-contra-saul-mendez-segun-abogado/",
@@ -39665,7 +42035,9 @@
   "region": false,
   "event_id": "BWO-2026-6961",
   "merged_ids": [
-   "BWO-2026-6979"
+   "BWO-2026-6979",
+   "BWO-2026-7213",
+   "BWO-2026-7276"
   ],
   "primary_category": "INTERPOL and watch lists",
   "tags": [],
@@ -39750,13 +42122,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "Spanish"
+    },
+    {
+     "publisher": "CRÍTICA",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcmIwRWdfWERnRXpvMTVRdGdYNndCMTF4RjhVSUFTdWRTdXc1ZnBkVzJvZmMtTHU2V2pHOWl1dS15a1JmN0pTSDB0bWtpcmVycmhkWl90TzZpM01JQ1FNcjdFNzRJbjZwNzViVDBGR0VGOG05M080ckJiOHRLdUdtVDJkVWt5LWRnQ0Y2R1NzaXQ5WEM3RmdtZjlrYzNnd9IBowFBVV95cUxOY2xyTDBIRk56b2JJbEpvMGZ1S1NXenRYaTRzZmdRRmdFWkQ5Tlo5T2diOU5ZRlFhazZlVnM4b2N6UlVRUjhodzdOUWlUME9XeDltVk1kUDB1WDg1bTZSdXp3dXVPdEJOa1ZNcmlsWGhoWEgxWVM4d1VoTnBBOEFUTkVsZE9UVWJsdGtsRm51eDQycmxYclQwaXRBZGFQZjVCb05z?oc=5",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "Spanish"
     }
    ],
    "type": "News report",
    "language": "Spanish",
-   "supporting": 1,
+   "supporting": 2,
    "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
@@ -40360,6 +42740,31 @@
    "basis": "Explicitly stated in article",
    "text": "United States → United Kingdom"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "World Border Security Congress",
+     "url": "https://world-border-congress.com/us-cbp-nabs-over-2m-in-marijuana-within-uk-bound-air-cargo-in-atlanta-airport/",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: 241 pounds, 242 pounds, over 480 pounds (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-09",
+  "related": [
+   "BWO-2026-4777",
+   "BWO-2026-5367"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis"
@@ -40415,31 +42820,6 @@
     "background": true,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "World Border Security Congress",
-     "url": "https://world-border-congress.com/us-cbp-nabs-over-2m-in-marijuana-within-uk-bound-air-cargo-in-atlanta-airport/",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: 241 pounds, 242 pounds, over 480 pounds (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-09",
-  "related": [
-   "BWO-2026-4777",
-   "BWO-2026-5367"
   ]
  },
  {
@@ -41079,7 +43459,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -41204,11 +43584,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -41229,6 +43604,146 @@
   "uncertainty": [
    "Not stated in the report: when it happened, outcome"
   ],
+  "last_updated": "2026-12-09",
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
+ },
+ {
+  "title": "Government Revamps Investor Citizenship Rules to Funnel Capital into Provinces",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ1huSVhXckpMeU9venhwOWZPZ1loZGgySWdrVWIyWnVNR3g0Vk5UWGZERVBzbDJha042TDlJQlYzaS1GWG5FWXB5blRuckU2a2NEMzdlQWZYZ2NudEJ0ZHBiUHVNZDV4MTJYVnRrdmZKNjVBTEI2VGo2eGhCUXl2V3BHamZMc1JOdnZQZUdueFdDR1JsMGRBR0NTTllhdVR1Z0VHaHA4VDVleUgtTGFXUG1mendvelc1YzVVc1IwVQ?oc=5",
+  "date": "2026-12-07",
+  "source": "وكالة الانباء الاردنية",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Update",
+  "categories": [
+   "Citizenship and naturalisation"
+  ],
+  "matched_words": [
+   "citizenship rules"
+  ],
+  "action": false,
+  "document_types": [],
+  "countries": [],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "fe0c1cf04821",
+  "first_seen": "2026-12-09",
+  "article": {
+   "fails": 1,
+   "tried": false
+  },
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-7205",
+  "primary_category": "Citizenship and naturalisation",
+  "tags": [],
+  "groups": [
+   "Citizenship & Residence"
+  ],
+  "published": "2026-12-07",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Policy update",
+    [
+     [
+      "Issuing authority",
+      ""
+     ],
+     [
+      "Affected travellers / documents",
+      ""
+     ],
+     [
+      "Announcement date (publication)",
+      "2026-12-07"
+     ],
+     [
+      "Effective date",
+      ""
+     ],
+     [
+      "Exceptions",
+      ""
+     ],
+     [
+      "Status",
+      ""
+     ],
+     [
+      "Official guidance link",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "sources": [
+   {
+    "publisher": "وكالة الانباء الاردنية",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ1huSVhXckpMeU9venhwOWZPZ1loZGgySWdrVWIyWnVNR3g0Vk5UWGZERVBzbDJha042TDlJQlYzaS1GWG5FWXB5blRuckU2a2NEMzdlQWZYZ2NudEJ0ZHBiUHVNZDV4MTJYVnRrdmZKNjVBTEI2VGo2eGhCUXl2V3BHamZMc1JOdnZQZUdueFdDR1JsMGRBR0NTTllhdVR1Z0VHaHA4VDVleUgtTGFXUG1mendvelc1YzVVc1IwVQ?oc=5",
+    "date": "2026-12-07",
+    "lang": "en"
+   }
+  ],
+  "nationality": [],
+  "corrections": [],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "وكالة الانباء الاردنية",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ1huSVhXckpMeU9venhwOWZPZ1loZGgySWdrVWIyWnVNR3g0Vk5UWGZERVBzbDJha042TDlJQlYzaS1GWG5FWXB5blRuckU2a2NEMzdlQWZYZ2NudEJ0ZHBiUHVNZDV4MTJYVnRrdmZKNjVBTEI2VGo2eGhCUXl2V3BHamZMc1JOdnZQZUdueFdDR1JsMGRBR0NTTllhdVR1Z0VHaHA4VDVleUgtTGFXUG1mendvelc1YzVVc1IwVQ?oc=5",
+     "date": "2026-12-07",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
   "last_updated": "2026-12-09",
   "related": []
  },
@@ -42376,7 +44891,8 @@
   "merged_ids": [
    "BWO-2026-6756",
    "BWO-2026-6857",
-   "BWO-2026-6953"
+   "BWO-2026-6953",
+   "BWO-2026-7206"
   ],
   "primary_category": "Firearms and ammunition",
   "tags": [
@@ -45934,7 +48450,8 @@
    "BWO-2026-5649",
    "BWO-2026-1851",
    "BWO-2026-1124"
-  ]
+  ],
+  "other_sources": []
  },
  {
   "title": "Dismantling of a Human Trafficking and Sexual Exploitation Ring in Southern Tenerife: Eight Women Rescued and Four Arrested",
@@ -49471,7 +51988,8 @@
   "merged_ids": [
    "BWO-2026-6753",
    "BWO-2026-6854",
-   "BWO-2026-6952"
+   "BWO-2026-6952",
+   "BWO-2026-7204"
   ],
   "other_sources": [
    "RC24H"
@@ -51071,7 +53589,8 @@
    "BWO-2026-1558"
   ],
   "merged_ids": [
-   "BWO-2026-7040"
+   "BWO-2026-7040",
+   "BWO-2026-7236"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -51447,7 +53966,8 @@
    "BWO-2026-3984"
   ],
   "merged_ids": [
-   "BWO-2026-6926"
+   "BWO-2026-6926",
+   "BWO-2026-7181"
   ],
   "seizure_background": false
  },
@@ -53152,7 +55672,8 @@
   "last_updated": "2026-12-08",
   "related": [],
   "merged_ids": [
-   "BWO-2026-7096"
+   "BWO-2026-7096",
+   "BWO-2026-7256"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -53481,6 +56002,12 @@
     "publisher": "The 420.in",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQVNxVzBMYTgxeTUzOWxDS013V0xJcGdIbUhDWm5pUHN4eDMtYng5aWp0VEpEb0p0YmlGa1AtamstVXZqY1NZRG5WUmowdEkzdFFaODV2MG8xOFR5UkRQNC1kSV8wOUVFWEluR1YyMUNuZkRxRjhoRE9iQjhVRDNOdmFMUVhNamExVFROQWRkRDVXcWlreV9KUGRMUlZvNy11?oc=5",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "Outlook India",
+    "url": "https://www.outlookindia.com/international/who-is-shahzad-bhatti-the-pakistani-terrorist-gangster-facing-nias-red-notice-request",
+    "date": "2026-12-08",
+    "lang": "en"
    }
   ],
   "source_url": "https://dailypioneer.com/amp/story/india/india-seeks-interpol-red-notice-against-shahzad-bhatti",
@@ -53665,7 +56192,11 @@
    "BWO-2026-6950",
    "BWO-2026-7068",
    "BWO-2026-7118",
-   "BWO-2026-7120"
+   "BWO-2026-7120",
+   "BWO-2026-7198",
+   "BWO-2026-7247",
+   "BWO-2026-7262",
+   "BWO-2026-7264"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -53872,13 +56403,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "Outlook India",
+     "url": "https://www.outlookindia.com/international/who-is-shahzad-bhatti-the-pakistani-terrorist-gangster-facing-nias-red-notice-request",
+     "date": "2026-12-08",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 6,
+   "supporting": 7,
    "independent": 1,
-   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 7 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Not stated in the report: when it happened"
@@ -54996,6 +57535,12 @@
     "publisher": "WOAI",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd040N2FaY1dPNjROOHFYcWRRdHZBclVjWlhzcE9nYk1JaUpQbHJfbFYycGhxdlFxTG5hOF9MOGlDbU9HVlhGRy1QNjdEb1RlcWVtYVVYZ2tWLU5Mek1UOEJ4MjRDUGJ3OEdXYTBUNXRxWWxXVGIzcldrdEpmSjcwbHU1R1V4ZzI1MUFxZUQtYnllWjRWTGpsTDFSVUxPRXdFU3p5NkNGa3pTSWJWU2NnVENobFVUcnlkTG9kQXZ3?oc=5",
     "date": "2026-12-07"
+   },
+   {
+    "publisher": "NewsNation",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWElhVmdzQzV3cmpVNjBZaElWYzk1OXhZb0ZERENGQktoSGZaTHd3NF9qV1E4TTlkUjJVdUpkbnQzVnBvUlktR3RQZ2c5RFZMOTlOamRXekxPNnNDczhqaDk0UHlSS3o0TzZibXpOdWZBaTFBaDNybkw1MHVNeGV1d3hKTThTbE85YzRBc1JPTHQyRklFVWtrNmlXZ01PdnZKNW1vajhudllTOG5oU1FJU1B5dEE3NkkySHE5eDl1S2tBOXZvcUJJd3gtWdIB0AFBVV95cUxOSHNUWC1SSEFSdkRCd2NIcG9Wd2tMQXZsLUtPLS1oM1I4Sk0wcEpRckxGN3ItQzJzdXVEZ2VCVE9IMWpkMXRIQ2ZfNEN6bk9JTG9qU1JYRjFpNmczX0ZOOVdyMnJjeEFRVGtSMFBsRDY3NHJxZE9rWmJtWXpCc1V0N2FhZGJITWxzTkRDMjBNbkc3UGpaSlFKa0ZVZ1kwUmpJQXBtdHZXckNpTFdyNmdRWUVacTEteDVlQTJNcGdKUzRwLTlCc2lwNHdHbnR2UkIw?oc=5",
+    "date": "2026-12-09",
+    "lang": "en"
    }
   ],
   "article": {
@@ -55174,7 +57719,8 @@
   "region": false,
   "event_id": "BWO-2026-6687",
   "merged_ids": [
-   "BWO-2026-6722"
+   "BWO-2026-6722",
+   "BWO-2026-7282"
   ],
   "primary_category": "Human trafficking",
   "tags": [
@@ -55390,13 +57936,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWElhVmdzQzV3cmpVNjBZaElWYzk1OXhZb0ZERENGQktoSGZaTHd3NF9qV1E4TTlkUjJVdUpkbnQzVnBvUlktR3RQZ2c5RFZMOTlOamRXekxPNnNDczhqaDk0UHlSS3o0TzZibXpOdWZBaTFBaDNybkw1MHVNeGV1d3hKTThTbE85YzRBc1JPTHQyRklFVWtrNmlXZ01PdnZKNW1vajhudllTOG5oU1FJU1B5dEE3NkkySHE5eDl1S2tBOXZvcUJJd3gtWdIB0AFBVV95cUxOSHNUWC1SSEFSdkRCd2NIcG9Wd2tMQXZsLUtPLS1oM1I4Sk0wcEpRckxGN3ItQzJzdXVEZ2VCVE9IMWpkMXRIQ2ZfNEN6bk9JTG9qU1JYRjFpNmczX0ZOOVdyMnJjeEFRVGtSMFBsRDY3NHJxZE9rWmJtWXpCc1V0N2FhZGJITWxzTkRDMjBNbkc3UGpaSlFKa0ZVZ1kwUmpJQXBtdHZXckNpTFdyNmdRWUVacTEteDVlQTJNcGdKUzRwLTlCc2lwNHdHbnR2UkIw?oc=5",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 1,
+   "supporting": 2,
    "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-08",
@@ -56578,7 +59132,8 @@
    "BWO-2026-4666"
   ],
   "merged_ids": [
-   "BWO-2026-6949"
+   "BWO-2026-6949",
+   "BWO-2026-7202"
   ],
   "seizure_background": false
  },
@@ -57526,7 +60081,8 @@
   "merged_ids": [
    "BWO-2026-6707",
    "BWO-2026-6831",
-   "BWO-2026-6930"
+   "BWO-2026-6930",
+   "BWO-2026-7185"
   ],
   "other_sources": [
    "Portal Radar"
@@ -60992,7 +63548,11 @@
    "BWO-2026-6925",
    "BWO-2026-7037",
    "BWO-2026-7079",
-   "BWO-2026-7119"
+   "BWO-2026-7119",
+   "BWO-2026-7180",
+   "BWO-2026-7234",
+   "BWO-2026-7251",
+   "BWO-2026-7263"
   ],
   "primary_category": "Cash couriers",
   "tags": [],
@@ -61408,7 +63968,8 @@
   "event_id": "BWO-2026-6820",
   "merged_ids": [
    "BWO-2026-6848",
-   "BWO-2026-6946"
+   "BWO-2026-6946",
+   "BWO-2026-7199"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [
@@ -61879,7 +64440,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -62563,7 +65124,8 @@
   ],
   "merged_ids": [
    "BWO-2026-7041",
-   "BWO-2026-7103"
+   "BWO-2026-7103",
+   "BWO-2026-7237"
   ],
   "seizure_background": false
  },
@@ -63014,7 +65576,9 @@
    "BWO-2026-6811",
    "BWO-2026-6814",
    "BWO-2026-6896",
-   "BWO-2026-6919"
+   "BWO-2026-6919",
+   "BWO-2026-7152",
+   "BWO-2026-7174"
   ],
   "seizure_background": false
  },
@@ -63614,7 +66178,8 @@
   "merged_ids": [
    "BWO-2026-6732",
    "BWO-2026-6842",
-   "BWO-2026-6940"
+   "BWO-2026-6940",
+   "BWO-2026-7193"
   ],
   "primary_category": "Passport fraud",
   "tags": [
@@ -64656,7 +67221,9 @@
    "BWO-2026-6817",
    "BWO-2026-6868",
    "BWO-2026-6897",
-   "BWO-2026-6922"
+   "BWO-2026-6922",
+   "BWO-2026-7153",
+   "BWO-2026-7176"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -64784,7 +67351,7 @@
   "related": [
    "BWO-2026-6820",
    "BWO-2026-6574",
-   "BWO-2026-7011"
+   "BWO-2026-7225"
   ],
   "lead": "Filipinos flying to South Korea have had to secure a visa before boarding. From September 2027, that step disappears for organised tour groups of three or more.",
   "seizure_background": false
@@ -65373,7 +67940,8 @@
    "Afrik"
   ],
   "merged_ids": [
-   "BWO-2026-7078"
+   "BWO-2026-7078",
+   "BWO-2026-7250"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -66372,7 +68940,8 @@
    "BWO-2026-6689",
    "BWO-2026-6818",
    "BWO-2026-6827",
-   "BWO-2026-7093"
+   "BWO-2026-7093",
+   "BWO-2026-7183"
   ],
   "primary_category": "Irregular migration",
   "tags": [
@@ -67095,7 +69664,8 @@
   "merged_ids": [
    "BWO-2026-6736",
    "BWO-2026-6843",
-   "BWO-2026-6941"
+   "BWO-2026-6941",
+   "BWO-2026-7194"
   ],
   "primary_category": "Irregular migration",
   "tags": [],
@@ -67730,7 +70300,9 @@
    "BWO-2026-6803",
    "BWO-2026-6846",
    "BWO-2026-6906",
-   "BWO-2026-6944"
+   "BWO-2026-6944",
+   "BWO-2026-7162",
+   "BWO-2026-7197"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -68644,7 +71216,8 @@
   ],
   "merged_ids": [
    "BWO-2026-6826",
-   "BWO-2026-6927"
+   "BWO-2026-6927",
+   "BWO-2026-7182"
   ],
   "seizure_background": false
  },
@@ -68678,7 +71251,7 @@
   "id": "7043bfb29105",
   "first_seen": "2026-12-09",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -68788,7 +71361,8 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-09",
-  "related": []
+  "related": [],
+  "other_sources": []
  },
  {
   "title": "Hong Kong Stocks in Motion | Visa-free access extended to 2028 for multiple countries; Tongcheng Travel (00780) rises over 6%; Trip.Com (09961) gains more than 5%",
@@ -69433,7 +72007,8 @@
    "BWO-2026-6644"
   ],
   "merged_ids": [
-   "BWO-2026-7026"
+   "BWO-2026-7026",
+   "BWO-2026-7229"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -69872,7 +72447,9 @@
   ],
   "merged_ids": [
    "BWO-2026-6988",
-   "BWO-2026-7139"
+   "BWO-2026-7139",
+   "BWO-2026-7217",
+   "BWO-2026-7271"
   ],
   "seizure_background": false
  },
@@ -70797,7 +73374,8 @@
   "merged_ids": [
    "BWO-2026-6730",
    "BWO-2026-6840",
-   "BWO-2026-6938"
+   "BWO-2026-6938",
+   "BWO-2026-7191"
   ],
   "other_sources": [
    "SeneNews"
@@ -72728,14 +75306,14 @@
    },
    {
     "field": "origin",
-    "from": "Not reported",
+    "from": "Mexico",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "Mexico",
+    "from": "United States",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -72799,7 +75377,8 @@
   "review_by": "RR",
   "review_date": "2026-12-08",
   "merged_ids": [
-   "BWO-2026-7138"
+   "BWO-2026-7138",
+   "BWO-2026-7270"
   ],
   "seizure_background": true,
   "insider_roles": [],
@@ -74548,7 +77127,8 @@
    "BWO-2026-6605",
    "BWO-2026-6740",
    "BWO-2026-6797",
-   "BWO-2026-6903"
+   "BWO-2026-6903",
+   "BWO-2026-7159"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -75301,7 +77881,8 @@
   "merged_ids": [
    "BWO-2026-6728",
    "BWO-2026-6839",
-   "BWO-2026-6937"
+   "BWO-2026-6937",
+   "BWO-2026-7190"
   ],
   "primary_category": "Human trafficking",
   "tags": [
@@ -75757,7 +78338,10 @@
    "BWO-2026-6834",
    "BWO-2026-6908",
    "BWO-2026-6932",
-   "BWO-2026-7125"
+   "BWO-2026-7125",
+   "BWO-2026-7164",
+   "BWO-2026-7187",
+   "BWO-2026-7266"
   ],
   "other_sources": [
    "AOL.com",
@@ -78204,7 +80788,9 @@
    "BWO-2026-6816",
    "BWO-2026-6835",
    "BWO-2026-6920",
-   "BWO-2026-6933"
+   "BWO-2026-6933",
+   "BWO-2026-7175",
+   "BWO-2026-7188"
   ],
   "primary_category": "Migrant smuggling",
   "tags": [
@@ -79824,8 +82410,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -81935,7 +84521,12 @@
    "BWO-2026-6912",
    "BWO-2026-6915",
    "BWO-2026-6917",
-   "BWO-2026-7021"
+   "BWO-2026-7021",
+   "BWO-2026-7160",
+   "BWO-2026-7168",
+   "BWO-2026-7170",
+   "BWO-2026-7172",
+   "BWO-2026-7226"
   ],
   "primary_category": "Irregular migration",
   "tags": [],
@@ -82907,7 +85498,10 @@
    "BWO-2026-6878",
    "BWO-2026-6892",
    "BWO-2026-6928",
-   "BWO-2026-7069"
+   "BWO-2026-7069",
+   "BWO-2026-7150",
+   "BWO-2026-7178",
+   "BWO-2026-7184"
   ],
   "primary_category": "Irregular migration",
   "tags": [],
@@ -84060,7 +86654,8 @@
   "merged_ids": [
    "BWO-2026-6643",
    "BWO-2026-6810",
-   "BWO-2026-6916"
+   "BWO-2026-6916",
+   "BWO-2026-7171"
   ],
   "other_sources": [
    "Senego.com"
@@ -85420,7 +88015,10 @@
    "BWO-2026-6858",
    "BWO-2026-6948",
    "BWO-2026-6954",
-   "BWO-2026-7051"
+   "BWO-2026-7051",
+   "BWO-2026-7201",
+   "BWO-2026-7207",
+   "BWO-2026-7242"
   ],
   "primary_category": "Other civil documents",
   "tags": [
@@ -86027,7 +88625,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -87619,7 +90217,8 @@
   "merged_ids": [
    "BWO-2026-6752",
    "BWO-2026-6853",
-   "BWO-2026-6951"
+   "BWO-2026-6951",
+   "BWO-2026-7203"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -88378,7 +90977,9 @@
    "BWO-2026-6793",
    "BWO-2026-6806",
    "BWO-2026-6900",
-   "BWO-2026-6909"
+   "BWO-2026-6909",
+   "BWO-2026-7156",
+   "BWO-2026-7165"
   ],
   "primary_category": "INTERPOL and watch lists",
   "tags": [],
@@ -89120,9 +91721,11 @@
   "last_updated": "2026-12-09",
   "related": [],
   "merged_ids": [
-   "BWO-2026-7108"
+   "BWO-2026-7108",
+   "BWO-2026-7260"
   ],
-  "seizure_background": false
+  "seizure_background": false,
+  "lead": "Colombo Chief Magistrate Asanga S. Bodaragama today (08) ordered the temporary lifting, for a period of 18 days, of the overseas travel ban imposed on former MP Sajin Vass Gunawardena over allegations that he had unlawfully acquired assets worth Rs."
  },
  {
   "title": "Police seize cocaine worth more than R94m at OR Tambo International Airport",
@@ -89385,7 +91988,15 @@
    "BWO-2026-6968",
    "BWO-2026-6993",
    "BWO-2026-7017",
-   "BWO-2026-7025"
+   "BWO-2026-7025",
+   "BWO-2026-7177",
+   "BWO-2026-7179",
+   "BWO-2026-7209",
+   "BWO-2026-7210",
+   "BWO-2026-7211",
+   "BWO-2026-7219",
+   "BWO-2026-7224",
+   "BWO-2026-7228"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -90563,7 +93174,9 @@
   ],
   "merged_ids": [
    "BWO-2026-6986",
-   "BWO-2026-7024"
+   "BWO-2026-7024",
+   "BWO-2026-7216",
+   "BWO-2026-7227"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -92713,7 +95326,9 @@
    "BWO-2026-6804",
    "BWO-2026-6851",
    "BWO-2026-6907",
-   "BWO-2026-7136"
+   "BWO-2026-7136",
+   "BWO-2026-7163",
+   "BWO-2026-7269"
   ],
   "primary_category": "Firearms and ammunition",
   "tags": [],
@@ -93815,7 +96430,8 @@
   "merged_ids": [
    "BWO-2026-6653",
    "BWO-2026-6813",
-   "BWO-2026-6918"
+   "BWO-2026-6918",
+   "BWO-2026-7173"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -99517,7 +102133,8 @@
    "BWO-2026-6677",
    "BWO-2026-6783",
    "BWO-2026-6823",
-   "BWO-2026-6891"
+   "BWO-2026-6891",
+   "BWO-2026-7149"
   ],
   "lead": "The Nigeria Immigration Service, Zone A, Lagos, has intercepted five suspected victims of human trafficking and two suspects in separate operations in the state.",
   "seizure_background": false
@@ -110159,7 +112776,8 @@
   "merged_ids": [
    "BWO-2026-6599",
    "BWO-2026-6796",
-   "BWO-2026-6902"
+   "BWO-2026-6902",
+   "BWO-2026-7158"
   ],
   "seizure_background": false
  },
@@ -112877,7 +115495,8 @@
   "merged_ids": [
    "BWO-2026-6597",
    "BWO-2026-6795",
-   "BWO-2026-6901"
+   "BWO-2026-6901",
+   "BWO-2026-7157"
   ],
   "seizure_background": false
  },
@@ -113610,7 +116229,8 @@
    "BWO-2026-6782",
    "BWO-2026-6830",
    "BWO-2026-6849",
-   "BWO-2026-6890"
+   "BWO-2026-6890",
+   "BWO-2026-7148"
   ],
   "primary_category": "Human trafficking",
   "tags": [
@@ -115141,7 +117761,8 @@
   "related": [],
   "other_sources": [],
   "merged_ids": [
-   "BWO-2026-7105"
+   "BWO-2026-7105",
+   "BWO-2026-7258"
   ],
   "seizure_background": false
  },
@@ -115389,7 +118010,8 @@
   "merged_ids": [
    "BWO-2026-6580",
    "BWO-2026-6792",
-   "BWO-2026-6899"
+   "BWO-2026-6899",
+   "BWO-2026-7155"
   ],
   "seizure_background": false
  },
@@ -123843,7 +126465,8 @@
   "merged_ids": [
    "BWO-2026-6737",
    "BWO-2026-6845",
-   "BWO-2026-6943"
+   "BWO-2026-6943",
+   "BWO-2026-7196"
   ],
   "seizure_background": false
  },
@@ -134193,7 +136816,9 @@
    "BWO-2026-6770",
    "BWO-2026-6785",
    "BWO-2026-6893",
-   "BWO-2026-6947"
+   "BWO-2026-6947",
+   "BWO-2026-7151",
+   "BWO-2026-7200"
   ],
   "seizure_background": false
  },
@@ -140883,7 +143508,8 @@
    "BWO-2026-6063",
    "BWO-2026-6250",
    "BWO-2026-6324",
-   "BWO-2026-6914"
+   "BWO-2026-6914",
+   "BWO-2026-7169"
   ],
   "other_sources": [
    "standard.gm"
@@ -141473,7 +144099,8 @@
    "BWO-2026-6724",
    "BWO-2026-6836",
    "BWO-2026-6837",
-   "BWO-2026-6934"
+   "BWO-2026-6934",
+   "BWO-2026-7189"
   ],
   "other_sources": [
    "BuongiornoAlghero.it",
@@ -154275,7 +156902,8 @@
   "merged_ids": [
    "BWO-2026-6595",
    "BWO-2026-6844",
-   "BWO-2026-6942"
+   "BWO-2026-6942",
+   "BWO-2026-7195"
   ],
   "seizure_background": false
  },
@@ -156638,7 +159266,8 @@
    "BWO-2026-6499",
    "BWO-2026-6761",
    "BWO-2026-6859",
-   "BWO-2026-6958"
+   "BWO-2026-6958",
+   "BWO-2026-7208"
   ],
   "seizure_background": false
  },
@@ -157782,7 +160411,8 @@
    "BWO-2026-6457"
   ],
   "merged_ids": [
-   "BWO-2026-7000"
+   "BWO-2026-7000",
+   "BWO-2026-7223"
   ],
   "seizure_background": false
  },
@@ -163971,7 +166601,8 @@
    "BWO-2026-6415",
    "BWO-2026-6731",
    "BWO-2026-6841",
-   "BWO-2026-6939"
+   "BWO-2026-6939",
+   "BWO-2026-7192"
   ],
   "seizure_background": false
  },
@@ -164691,7 +167322,8 @@
    "BWO-2026-5951",
    "BWO-2026-6168",
    "BWO-2026-6620",
-   "BWO-2026-6911"
+   "BWO-2026-6911",
+   "BWO-2026-7167"
   ],
   "seizure_background": false
  },
@@ -170506,7 +173138,8 @@
   "merged_ids": [
    "BWO-2026-6714",
    "BWO-2026-6832",
-   "BWO-2026-6931"
+   "BWO-2026-6931",
+   "BWO-2026-7186"
   ],
   "seizure_background": false
  },
@@ -177948,7 +180581,8 @@
    "BWO-2026-6483",
    "BWO-2026-6513",
    "BWO-2026-6768",
-   "BWO-2026-7073"
+   "BWO-2026-7073",
+   "BWO-2026-7248"
   ],
   "official": true,
   "primary_category": "Firearms and ammunition",
@@ -186803,7 +189437,8 @@
    "BWO-2026-1198"
   ],
   "merged_ids": [
-   "BWO-2026-7029"
+   "BWO-2026-7029",
+   "BWO-2026-7231"
   ],
   "seizure_background": false
  },
@@ -187883,7 +190518,8 @@
    "Gibraltar Broadcasting Corporation"
   ],
   "merged_ids": [
-   "BWO-2026-6980"
+   "BWO-2026-6980",
+   "BWO-2026-7214"
   ],
   "seizure_background": false
  },
@@ -190825,7 +193461,9 @@
    "BWO-2026-6625",
    "BWO-2026-6807",
    "BWO-2026-6910",
-   "BWO-2026-6972"
+   "BWO-2026-6972",
+   "BWO-2026-7166",
+   "BWO-2026-7212"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -191819,7 +194457,8 @@
    "BWO-2026-6158",
    "BWO-2026-6232",
    "BWO-2026-6239",
-   "BWO-2026-7123"
+   "BWO-2026-7123",
+   "BWO-2026-7265"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -199598,7 +202237,8 @@
   "last_updated": "2026-12-05",
   "related": [],
   "merged_ids": [
-   "BWO-2026-7098"
+   "BWO-2026-7098",
+   "BWO-2026-7257"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -245702,7 +248342,8 @@
   "merged_ids": [
    "BWO-2026-6578",
    "BWO-2026-6790",
-   "BWO-2026-6898"
+   "BWO-2026-6898",
+   "BWO-2026-7154"
   ],
   "lead": "The United Kingdom has revised the minimum funds international students must demonstrate to cover their living expenses while applying for a student visa, with the new requirements coming into effect on November 30, 2026.",
   "seizure_background": false
@@ -247330,7 +249971,8 @@
    "BWO-2026-6180",
    "BWO-2026-6619",
    "BWO-2026-6802",
-   "BWO-2026-6905"
+   "BWO-2026-6905",
+   "BWO-2026-7161"
   ],
   "seizure_background": false
  },
@@ -353965,7 +356607,7 @@
   "related": [
    "BWO-2026-7011",
    "BWO-2026-6820",
-   "BWO-2026-6646"
+   "BWO-2026-7225"
   ],
   "merged_ids": [
    "BWO-2026-5534",
@@ -396121,9 +398763,9 @@
   ],
   "last_updated": "2026-11-30",
   "related": [
+   "BWO-2026-7083",
    "BWO-2026-0873",
-   "BWO-2026-1318",
-   "BWO-2026-0910"
+   "BWO-2026-7274"
   ],
   "seizure_background": false,
   "insider_roles": [],
@@ -556012,7 +558654,7 @@
      "main": true
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "lead": "The International Criminal Police Organisation (INTERPOL) says 65 people have been arrested in a major border security operation across 18 countries in Europe, North Africa and the Middle East, with several suspects linked to terrorism investigations.",
   "seizure_background": false
@@ -556938,7 +559580,7 @@
      "main": false
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "lead": "La Guardia Civil ha detenido a dos personas presuntamente implicadas en el favorecimiento de la migración irregular en Ceuta.",
   "seizure_background": false
@@ -569137,6 +571779,7 @@
   "last_updated": "2026-11-30",
   "related": [
    "BWO-2026-7122",
+   "BWO-2026-6863",
    "BWO-2026-1613"
   ],
   "source_url": "https://en.cibercuba.com/noticias/2026-11-26-u1-e208933-s27061-nid346733-dos-cubanos-viajaban-autobus-mexico-terminaron",
@@ -596147,7 +598790,7 @@
      "main": false
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "lead": "Customs officers at the Ninoy Aquino International Airport opened three parcels this week and found 42.884 kilograms of suspected shabu inside, an estimated P291.61 million worth.",
   "seizure_background": false,
@@ -640942,7 +643585,7 @@
      "main": false
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "lead": "A Scot who was detained in Tenerife on a a drugs trafficking charge has dodged jail after pleading guilty. Aiden Campbell, from Peterhead, was apprehended at Split Saint Jerome Airport while on holiday with pals on July 30.",
   "seizure_background": false,
@@ -647797,7 +650440,7 @@
      "main": false
     }
    ],
-   "refails": 6
+   "refails": 7
   },
   "lead": "The convicts, identified as Alec Peter Chadwick, 39, and Riley Peter Emerson-Chadwick, 20, were arrested in July after arriving at the airport on a flight from Bangkok, Thailand.",
   "seizure_background": false,
@@ -688987,7 +691630,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 6
+   "refails": 7
   },
   "lead": "(EUROPA PRESS) - Las autoridades de Senegal han anunciado este viernes la detención de cuatro personas por su presunta implicación en el tráfico de migrantes hacia España, en medio del aumento de las travesías a través de la ruta del Atlántico, que tiene las…",
   "seizure_background": false
@@ -708512,7 +711155,8 @@
   "merged_ids": [
    "BWO-2026-2051"
   ],
-  "seizure_background": false
+  "seizure_background": false,
+  "lead": "KUALA LUMPUR: The Immigration Department has announced that the visa exemption for Indian nationals ends on Jan 1, 2027. From that date, Indian nationals must obtain a valid visa before entering Malaysia."
  },
  {
   "title": "Iraq, Egypt agree to lift entry visa requirements",
@@ -737904,6 +740548,7 @@
   "last_updated": "2026-11-29",
   "related": [
    "BWO-2026-7122",
+   "BWO-2026-6863",
    "BWO-2026-2679"
   ],
   "specialist": [
@@ -798679,9 +801324,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-05",
   "related": [
-   "BWO-2026-3776",
-   "BWO-2026-0910",
-   "BWO-2026-0873"
+   "BWO-2026-7274",
+   "BWO-2026-7083",
+   "BWO-2026-3776"
   ],
   "article": {
    "tried": true,
@@ -811076,7 +813721,7 @@
      "main": false
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -813954,7 +816599,7 @@
      "main": false
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -817412,7 +820057,7 @@
      "main": false
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -821683,7 +824328,7 @@
      "main": true
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -822789,7 +825434,7 @@
      "main": false
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -836583,7 +839228,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -842718,7 +845363,7 @@
      "main": true
     }
    ],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -846980,7 +849625,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -854501,7 +857146,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [],
   "nationality": [
@@ -860962,7 +863607,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 8
+   "refails": 9
   },
   "specialist": [
    [
@@ -865079,7 +867724,7 @@
    "agencies": [],
    "outcome": "",
    "sentence": "",
-   "refails": 11,
+   "refails": 12,
    "v": 4
   },
   "event_id": "BWO-2026-0961",
@@ -876793,9 +879438,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-03",
   "related": [
-   "BWO-2026-3776",
-   "BWO-2026-2170",
-   "BWO-2026-1318"
+   "BWO-2026-7274",
+   "BWO-2026-7083",
+   "BWO-2026-3776"
   ],
   "article": {
    "tried": true,
@@ -877934,7 +880579,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 9
+   "refails": 10
   },
   "specialist": [
    [
@@ -881820,7 +884465,7 @@
      "main": false
     }
    ],
-   "refails": 10
+   "refails": 11
   },
   "specialist": [
    [
@@ -885010,9 +887655,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-02",
   "related": [
+   "BWO-2026-7083",
    "BWO-2026-3776",
-   "BWO-2026-1318",
-   "BWO-2026-0910"
+   "BWO-2026-7274"
   ],
   "article": {
    "tried": true,
@@ -887604,7 +890249,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 9
+   "refails": 10
   },
   "specialist": [
    [
@@ -906524,7 +909169,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 10
+   "refails": 11
   },
   "specialist": [
    [
@@ -908353,7 +910998,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 6
+   "refails": 7
   },
   "lead": "Citizens of Saudi Arabia, Qatar, Kuwait, Oman and Bahrain still need a Schengen visa for short stays, while the UAE is the only Gulf Cooperation Council (GCC) country whose citizens can travel to the Schengen Area without one.",
   "seizure_background": false
@@ -920616,7 +923261,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 10
+   "refails": 11
   },
   "specialist": [
    [
@@ -925490,7 +928135,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 11
+   "refails": 12
   },
   "event_id": "BWO-2026-0709",
   "primary_category": "Unspecified documents",
@@ -935151,7 +937796,7 @@
     ]
    ],
    "seizures": [],
-   "refails": 6
+   "refails": 7
   },
   "specialist": [
    [
@@ -949128,6 +951773,7 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-01",
   "related": [
+   "BWO-2026-7080",
    "BWO-2026-7049"
   ],
   "specialist": [
