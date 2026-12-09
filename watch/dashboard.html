@@ -136,6 +136,7 @@
   .active { display:flex; gap:6px; flex-wrap:wrap; align-items:center; margin:0 0 12px; font-size:12.5px; color:var(--muted); }
   .active button { background:rgba(51,140,237,.12); border:1px solid rgba(51,140,237,.45); color:var(--ink); border-radius:20px; padding:4px 10px; cursor:pointer; font-size:12.5px; }
   .active button:hover { border-color:var(--accent); }
+  .active[hidden], .selhint[hidden] { display:none; }
   .active button.clear { background:none; border-color:var(--line); color:var(--muted); }
   .kpi .l { font-size:11.5px; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; }
   .kpi .n { font-size:30px; font-weight:700; margin-top:4px; font-variant-numeric:tabular-nums; line-height:1.1; }
@@ -583,6 +584,13 @@ $("fmode").onchange = e => { F.mode = e.target.value; update(); };
 $("fnat").onchange = e => { F.nat = e.target.value; update(); };
 $("fsrc").onchange = e => { F.src = e.target.value; update(); };
 $("freview").onchange = e => { F.review = e.target.value; update(); };
+/* empty the search box; if it held an Event ID (opened from a link), the usual 90 days and Caribbean come back too */
+function clearSearch() {
+  if (/^bwo-\d{4}-\d+$/.test(F.q)) { F.period = 90; setScope("region");
+    document.querySelectorAll("#period button").forEach(b => b.classList.toggle("on", b.dataset.v === "90")); }
+  F.q = ""; $("q").value = ""; update();
+  window.scrollTo({top: 0, behavior: "smooth"});
+}
 function findEvent(id) { F.q = id.toLowerCase(); $("q").value = id; F.period = 0; setScope("");
   document.querySelectorAll("#period button").forEach(b => b.classList.toggle("on", b.dataset.v === "0")); update();
   document.querySelector(".tablewrap").scrollIntoView({behavior: "smooth"}); }
@@ -917,7 +925,9 @@ function activeFilters() {
     + (on.length > 1 ? '<button class="clear" data-k="all">Clear all</button>' : "");
   $("active").querySelectorAll("button").forEach(b => b.onclick = () => {
     if (b.dataset.k === "all") { $("reset").click(); return; }
-    const k = b.dataset.k; F[k] = "";
+    const k = b.dataset.k;
+    if (k === "q") { clearSearch(); return; }
+    F[k] = "";
     if (k === "scope") setScope("");
     const sel = {group: "fgroup", topic: "ftopic", country: "fcountry", nat: "fnat", level: "flevel", mode: "fmode", review: "freview", src: "fsrc", q: "q"}[k];
     if (sel) $(sel).value = "";
@@ -1488,7 +1498,7 @@ function goTool(sec, id, portName) {
 }
 document.querySelectorAll(".tools a[data-go]").forEach(a => a.onclick = () => { const [sec, id] = a.dataset.go.split(":"); goTool(sec, id); });
 $("q").addEventListener("input", () => setTimeout(selHint, 0));
-$("qclear").onclick = () => { $("q").value = ""; F.q = ""; update(); $("q").focus(); };
+$("qclear").onclick = () => { clearSearch(); $("q").focus(); };
 document.querySelectorAll(".selbox .try button").forEach(b => b.onclick = () => { $("q").value = b.textContent; F.q = b.textContent.toLowerCase(); update(); });
 
 F.section = SEC[location.hash.slice(1)] ? location.hash.slice(1) : "overview";
