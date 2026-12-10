@@ -391446,10 +391446,8 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
-   "Drug trafficking",
-   "Firearms and ammunition",
-   "Immigration enforcement",
-   "Visa and entry policy"
+   "Irregular migration",
+   "Immigration enforcement"
   ],
   "matched_words": [
    "immigration laws"
@@ -391461,7 +391459,7 @@
   ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "Jamaica",
   "documents_count": 0,
   "people_count": 3,
   "weight_kg": 0,
@@ -391609,7 +391607,7 @@
   },
   "lead": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday.",
   "score": 25,
-  "level": "Medium",
+  "level": "Low",
   "reasons": [
    "Organised network or ring (+15: gang, networks)",
    "Weapons involved (+10: firearms)"
@@ -391617,16 +391615,12 @@
   "home": true,
   "region": true,
   "event_id": "BWO-2026-4237",
-  "primary_category": "Drug trafficking",
+  "primary_category": "Irregular migration",
   "tags": [
-   "Firearms and ammunition",
-   "Immigration enforcement",
-   "Visa and entry policy"
+   "Immigration enforcement"
   ],
   "groups": [
-   "Migration & Facilitation",
-   "Policy & Systems",
-   "Seizures & Contraband"
+   "Migration & Facilitation"
   ],
   "published": "2026-12-01",
   "event_date": "2026-11-29",
@@ -391653,85 +391647,7 @@
   "jamaica_connection": [
    "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Firearms"
-     ],
-     [
-      "Confirmation status",
-      "Suspected"
-     ],
-     [
-      "Quantity and unit (original)",
-      ""
-     ],
-     [
-      "Standardised quantity",
-      ""
-     ],
-     [
-      "Quantity qualifier",
-      ""
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      ""
-     ],
-     [
-      "Shipment / transport type",
-      "Vessel"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      "JCF; Jamaica Constabulary Force"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Arrest; Investigation"
-     ]
-    ]
-   ]
-  ],
+  "specialist": [],
   "nationality": [
    "Haiti"
   ],
@@ -391742,19 +391658,62 @@
     "to": "facts taken from the full article",
     "by": "automatic",
     "date": "2026-12-02"
+   },
+   {
+    "field": "primary_category",
+    "from": "Drug trafficking",
+    "to": "Irregular migration",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "categories",
+    "from": [
+     "Drug trafficking",
+     "Firearms and ammunition",
+     "Immigration enforcement",
+     "Visa and entry policy"
+    ],
+    "to": [
+     "Irregular migration",
+     "Immigration enforcement"
+    ],
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "destination",
+    "from": "Not reported",
+    "to": "Jamaica",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "interception",
+    "from": "Not reported",
+    "to": "Jamaica",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "level",
+    "from": "Medium",
+    "to": "Low",
+    "by": "Tiffany",
+    "date": "2026-12-10"
    }
   ],
-  "review_uncertainty": "",
-  "review_status": "Awaiting review",
+  "review_uncertainty": "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
+  "review_status": "Corrected",
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "destination": "Jamaica",
+   "interception": "Jamaica",
+   "interception_country": "Jamaica",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: Jamaica; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -391773,18 +391732,18 @@
    "independent": 1,
    "relationship": "Single source"
   },
-  "uncertainty": [],
-  "last_updated": "2026-12-02",
+  "uncertainty": [
+   "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-10",
   "related": [],
   "seizure_background": false,
   "review_seizure": {},
-  "insider_roles": [],
-  "substances": [
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": []
+  "review_note": "JCF (FNID) arrested 13 Haitians, including a minor, in Trelawny on 28-29 Nov for Aliens Act breaches; three found at a bar in Falmouth reportedly arrived by boat. No drugs or guns seized",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
+  "interception": "Jamaica"
  },
  {
   "title": "CWS Launches Haitian Aid Program as Jamaica Detains 13 Migrants",
@@ -431970,7 +431929,7 @@
    }
   ],
   "review_uncertainty": "",
-  "review_status": "Awaiting review",
+  "review_status": "Excluded",
   "journey": {
    "origin": "",
    "transit": [],
@@ -432015,10 +431974,13 @@
    "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-10",
   "related": [],
   "seizure_background": false,
   "review_seizure": {},
+  "review_note": "Duplicate of BWO-2026-4237 (same 13 Haitians arrested in Trelawny)",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
   "insider_roles": [],
   "substances": [
    "Firearms"
