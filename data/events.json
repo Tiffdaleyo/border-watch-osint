@@ -557816,12 +557816,11 @@
   "source": "Diálogo Americas",
   "lang": "en",
   "via": "Google News US",
-  "kind": "Incident",
+  "kind": "Update",
   "categories": [
-   "Border security",
-   "Cargo operations",
    "Drug trafficking",
-   "Firearms and ammunition"
+   "Border security",
+   "Cargo operations"
   ],
   "matched_words": [
    "cocaine"
@@ -557834,7 +557833,7 @@
   ],
   "airports": [],
   "origin": "",
-  "destination": "Jamaica",
+  "destination": "",
   "documents_count": 0,
   "people_count": 0,
   "weight_kg": 7200.0,
@@ -558081,24 +558080,16 @@
     }
    ]
   },
-  "score": 85,
-  "level": "High",
-  "reasons": [
-   "Organised network or ring (+15: networks, organized crime, syndicates)",
-   "Possible insider or corruption (+15: corruption)",
-   "Concealment method (body, luggage, cargo) (+15: hidden in)",
-   "Weapons involved (+10: firearms)",
-   "Transit or onward route (+10: bound for, transit)",
-   "Very large quantity: about 7200 kg (+20)"
-  ],
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
   "home": true,
   "region": true,
   "event_id": "BWO-2026-2870",
   "primary_category": "Drug trafficking",
   "tags": [
    "Border security",
-   "Cargo operations",
-   "Firearms and ammunition"
+   "Cargo operations"
   ],
   "groups": [
    "Border Integrity",
@@ -558118,7 +558109,7 @@
    "crossings": []
   },
   "transport_mode": "Mixed: Postal / courier, Maritime cargo, Small vessel",
-  "outcome": "Arrested",
+  "outcome": "Not applicable (update)",
   "outcome_note": "",
   "agencies": [
    "JCF",
@@ -558137,83 +558128,6 @@
    "Journey bound for Jamaica"
   ],
   "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine; Firearms"
-     ],
-     [
-      "Confirmation status",
-      ""
-     ],
-     [
-      "Quantity and unit (original)",
-      "more than 7,200 kg (Cocaine); 1,378 kg; 2-tonne; approximately 1,813 parcels; more than 725 kilograms (Cocaine)"
-     ],
-     [
-      "Standardised quantity",
-      "Not reported: 2000 kg"
-     ],
-     [
-      "Quantity qualifier",
-      "More than; Exact; Approximate"
-     ],
-     [
-      "Concealment method",
-      "hidden in 23 bags"
-     ],
-     [
-      "Concealment category",
-      "Courier parcel or mail; Vessel hull or compartment"
-     ],
-     [
-      "Shipment / transport type",
-      "Shipping container; Courier parcel / mail; Vessel"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      "Jamaica"
-     ],
-     [
-      "Seizing agency",
-      "JCF; Jamaica Customs; Jamaica Constabulary Force; JDF; Jamaica Defence Force; Coast Guard"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Investigation"
-     ]
-    ]
-   ],
    [
     "Border integrity",
     [
@@ -558244,19 +558158,58 @@
     "to": "facts taken from the full article",
     "by": "automatic",
     "date": "2026-11-28"
+   },
+   {
+    "field": "kind",
+    "from": "Incident",
+    "to": "Update",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "categories",
+    "from": [
+     "Border security",
+     "Cargo operations",
+     "Drug trafficking",
+     "Firearms and ammunition"
+    ],
+    "to": [
+     "Drug trafficking",
+     "Border security",
+     "Cargo operations"
+    ],
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "destination",
+    "from": "Jamaica",
+    "to": "",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "interception",
+    "from": "Not reported",
+    "to": "",
+    "by": "Tiffany",
+    "date": "2026-12-10"
    }
   ],
-  "review_uncertainty": "",
-  "review_status": "Awaiting review",
+  "review_uncertainty": "7,200 kg is Jamaica's total for Jan to late Aug 2026, not one seizure. Full article not opened; checked against its key takeaways",
+  "review_status": "Corrected",
   "journey": {
    "origin": "",
-   "transit": [],
-   "destination": "Jamaica",
-   "interception": "Kingston (JMKIN) (Jamaica)",
-   "interception_country": "Jamaica",
+   "transit": [
+    "Jamaica"
+   ],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
    "completeness": "Partial",
    "basis": "Explicitly stated in article",
-   "text": "Destination: Jamaica; origin not reported"
+   "text": "Transit: Jamaica; origin not reported; destination not reported"
   },
   "source_panel": {
    "sources": [
@@ -558284,11 +558237,10 @@
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
-   "Different quantities stated for cocaine: more than 7,200 kg, more than 725 kilograms (may be separate seizures or totals)",
-   "Not stated in the report: when it happened",
+   "7,200 kg is Jamaica's total for Jan to late Aug 2026, not one seizure. Full article not opened; checked against its key takeaways",
    "Journey only partly stated"
   ],
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-12-10",
   "related": [],
   "alerted": true,
   "merged_ids": [
@@ -558296,80 +558248,12 @@
    "BWO-2026-3457"
   ],
   "lead": "By Major Basil Jarrett Key Takeaways: - Jamaica seized more than 7,200 kg of cocaine by late August 2026—far exceeding the 1,378 kg taken in all of 2025—across sea, land and commercial-port operations that included a 2-tonne container seizure at Kingston…",
-  "seizure_background": false,
+  "seizure_background": true,
   "review_seizure": {},
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Firearms"
-  ],
-  "concealment_types": [
-   "Courier parcel or mail",
-   "Vessel hull or compartment"
-  ],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "more than 7,200 kg",
-    "qty": 7200.0,
-    "unit": "kg",
-    "std_qty": 7200.0,
-    "std_unit": "kg",
-    "qualifier": "More than",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "1,378 kg",
-    "qty": 1378.0,
-    "unit": "kg",
-    "std_qty": 1378.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "2-tonne",
-    "qty": 2.0,
-    "unit": "tonnes",
-    "std_qty": 2000.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": true,
-    "main": false
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "approximately 1,813 parcels",
-    "qty": 1813.0,
-    "unit": "packages",
-    "std_qty": 1813.0,
-    "std_unit": "packages",
-    "qualifier": "Approximate",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "more than 725 kilograms",
-    "qty": 725.0,
-    "unit": "kg",
-    "std_qty": 725.0,
-    "std_unit": "kg",
-    "qualifier": "More than",
-    "background": false,
-    "main": false
-   }
-  ]
+  "review_note": "Diálogo analysis by Basil Jarrett on Jamaica's cocaine seizures and shifting Caribbean routes, not a single incident",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
+  "interception": ""
  },
  {
   "title": "VIDEO. Dans les fauteuils rouges de \"Complément d'enquête\" : Yoann Barbereau, écrivain, ancien fugitif sous notice rouge Interpol",
