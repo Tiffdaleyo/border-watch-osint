@@ -4,6 +4,7 @@ The score is a simple, transparent points system set in config.yaml (section 'ri
 It flags events worth a closer look. It is never proof, and it never scores a person's nationality.
 """
 import datetime as dt
+import re
 from collections import Counter, defaultdict
 
 from .extract import compile_words, find_words, fold
@@ -50,7 +51,8 @@ def score_event(ev, risk_cfg, home_places, region_countries, region_words=()):
     ev["score"], ev["level"], ev["reasons"] = score, level, reasons
     home = [fold(x) for x in home_places]
     ev.pop("watch", None)          # the old watch list was removed on 28 Nov 2026
-    ev["home"] = any(h and h in folded for h in home)
+    # whole words only (plus "Jamaican", "Jamaicans"): "PICA" must not match "typically", "tropical" or "Picado"
+    ev["home"] = any(h and re.search(r"(?<!\w)" + re.escape(h) + r"(?:ns?)?(?!\w)", folded) for h in home)
     ev["region"] = (ev["home"] or any(c in region_countries for c in ev.get("countries", []))
                     or bool(find_words(compile_words(list(region_words)), folded)))
     return ev
