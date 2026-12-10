@@ -379,7 +379,9 @@ def load_reviews(path):
 
 EDITABLE = {"title", "primary_category", "categories", "event_date", "event_date_quality", "countries", "origin",
             "destination", "transit", "interception", "nationality", "transport_mode", "outcome", "agencies",
-            "summary_text", "level", "kind", "note"}
+            "summary_text", "level", "kind", "concealment_types", "cover_goods", "note"}
+# seizure fields are worked out after the review, so a review's value for these is kept aside and put back after
+SEIZURE_EDITABLE = {"concealment_types", "cover_goods"}
 
 
 def apply_review(ev, reviews, approved=None):
@@ -388,6 +390,8 @@ def apply_review(ev, reviews, approved=None):
     ev["corrections"] = []
     ev["review_uncertainty"] = ""
     ev["seizure_background"] = False
+    ev["review_seizure"] = {k: v for k, v in ((r.get("corrections") or {}) if status == "corrected" else {}).items()
+                            if k in SEIZURE_EDITABLE}
     if status in ("reviewed", "corrected", "excluded"):
         ev["review_status"] = status.capitalize()
         ev["review_note"] = r.get("note", "")
@@ -579,6 +583,10 @@ def _seizure(ev, art, text):
                                           for x in rows[r["Substance / item (as reported)"]][1].split("; ") if x))
     ev["concealment_types"] = [x for x in rows[r["Concealment category"]][1].split("; ") if x]
     ev["cover_goods"] = [x.rsplit(" (", 1)[1].rstrip(")") for x in rows[r["Cover load / goods used as cover"]][1].split("; ") if " (" in x]
+    for k, v in (ev.get("review_seizure") or {}).items():     # the reviewer's value wins (an empty list clears it)
+        ev[k] = v if isinstance(v, list) else ([v] if v else [])
+        label = "Concealment category" if k == "concealment_types" else "Cover load / goods used as cover"
+        rows[r[label]][1] = "; ".join(ev[k])
     ev["specialist"].insert(0, ["Seizure", rows])
     ev["seizures"] = art.get("seizures") if art.get("seizure_rows") is not None else qs
     pick_main_quantities(ev)
