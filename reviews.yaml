@@ -106,3 +106,15 @@ reviews:
       concealment_types: [Shipping container (structure or rip-on/rip-off), Cargo cover load]
       cover_goods: [Fruit and vegetables]
     uncertainty: 3.8 t seized in Ecuador and 3.7 t abroad; when and where the 3.7 t was seized is not stated. $430M is the minister's estimate
+  BWO-2026-2870:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-10
+    note: Diálogo analysis by Basil Jarrett on Jamaica's cocaine seizures and shifting Caribbean routes, not a single incident
+    corrections:
+      kind: Update
+      categories: [Drug trafficking, Border security, Cargo operations]
+      destination: ""
+      interception: ""
+    seizure_is_background: true
+    uncertainty: 7,200 kg is Jamaica's total for Jan to late Aug 2026, not one seizure. Full article not opened; checked against its key takeaways
