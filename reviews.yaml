@@ -118,3 +118,21 @@ reviews:
       interception: ""
     seizure_is_background: true
     uncertainty: 7,200 kg is Jamaica's total for Jan to late Aug 2026, not one seizure. Full article not opened; checked against its key takeaways
+  BWO-2026-1428:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-10
+    note: US Coast Guard stopped a 35-ft go-fast about 110 miles south-east of Portland Cottage, Jamaica on 4 Nov; about 2,425 lb of cocaine in 40 bales; two St Kitts and Nevis nationals and one Jamaican detained; offloaded at Miami Beach
+    corrections:
+      categories: [Drug trafficking, Border security]
+      origin: ""
+      destination: ""
+      interception: Jamaica
+      transport_mode: Small vessel
+      level: Medium
+    uncertainty: Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article
+  BWO-2026-1369:
+    status: excluded
+    by: Tiffany
+    date: 2026-12-10
+    note: Duplicate of BWO-2026-1428 (same $18M cocaine interdiction off Jamaica, offloaded at Miami Beach)
