@@ -300,7 +300,8 @@ def connections(ev, site):
         jm.append(f"Journey bound for {home}")
     if "pica" in folded.split() or "passport, immigration and citizenship agency" in folded:
         jm.append("PICA named")
-    if not jm and (home in countries or any(h and h in folded for h in home_places)):
+    if not jm and (home in countries or any(h and re.search(r"(?<!\w)" + re.escape(h) + r"(?:ns?)?(?!\w)", folded)
+                                            for h in home_places)):
         jm.append(f"{home} or a {home} place named in the report (role not stated)")
     return car, jm
 
