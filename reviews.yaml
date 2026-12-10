@@ -136,3 +136,20 @@ reviews:
     by: Tiffany
     date: 2026-12-10
     note: Duplicate of BWO-2026-1428 (same $18M cocaine interdiction off Jamaica, offloaded at Miami Beach)
+  BWO-2026-4237:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-10
+    note: JCF (FNID) arrested 13 Haitians, including a minor, in Trelawny on 28-29 Nov for Aliens Act breaches; three found at a bar in Falmouth reportedly arrived by boat. No drugs or guns seized
+    corrections:
+      primary_category: Irregular migration
+      categories: [Irregular migration, Immigration enforcement]
+      destination: Jamaica
+      interception: Jamaica
+      level: Low
+    uncertainty: The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated
+  BWO-2026-4044:
+    status: excluded
+    by: Tiffany
+    date: 2026-12-10
+    note: Duplicate of BWO-2026-4237 (same 13 Haitians arrested in Trelawny)
