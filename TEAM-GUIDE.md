@@ -367,19 +367,22 @@ reviews:
 Keep the spaces at the start of lines exactly as shown, two per level. **Never put case details in this file: it
 is public.**
 
-### Review policy (adopted 8 Dec 2026)
+### Review policy (adopted 8 Dec 2026, target raised to 10% on 10 Dec 2026)
 
-Nobody can check every report (about 900 a week), so reviews follow this order:
+**Target: at least 10% of each week's reports reviewed or corrected** (about 1,200 reports a week, so about 120 reviews
+a week, or 17 to 18 a day). The "Reviewed by a person" card on the Overview shows the current percentage.
+The older backlog is not part of the target. Reviews follow this order:
 
 | What | How much | Why |
 |---|---|---|
 | Reports used in an alert or the weekly bulletin, or quoted to the team | All of them, before they go out | Anything passed on must match its source |
-| Reports naming Jamaica | All of them (about 5 a week) | Most relevant to the team |
-| High review priority | From the top down, about 10 a day (15 minutes) | Read first, so checked first |
+| Reports naming Jamaica | All of them | Most relevant to the team |
+| High review priority | All of them, daily (about 17 a day) | Read first, so checked first; this alone is close to 10% |
 | Random sample | 30 reports a month | Measures accuracy; record the % correct |
 
-That is roughly 5 to 10% of all reports, and all of the ones that matter. Log every mistake found (Event ID and
-what was wrong) in the reviewer watch points so it can become a rule fix; each fix means less checking later.
+Reviews are signed with the reviewer's own name (`by: Tiffany`) and only after the reviewer has checked the story.
+Log every mistake found (Event ID and what was wrong) in the reviewer watch points so it can become a rule fix;
+each fix means less checking later.
 
 ## 10. Using the website
 

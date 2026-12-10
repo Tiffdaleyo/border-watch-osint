@@ -877,7 +877,7 @@ function kpis(rows) {
   // each card opens the matching list: [label, value, detail, colour, action, is-on, hint]
   const items = [
     ["Reports collected", rows.length, delta(rows.length, () => true), css("--accent"), "all", false, "See the list"],
-    ["Reviewed by a person", n(e => REVIEWED.includes(e.review_status)), `checked events, out of ${rows.length} collected automatically`, css("--g2"), "reviewed", F.review === "__reviewed", "Show only these"],
+    ["Reviewed by a person", n(e => REVIEWED.includes(e.review_status)), `${rows.length ? (100 * n(e => REVIEWED.includes(e.review_status)) / rows.length).toFixed(1) : 0}% of ${rows.length} reports · target 10%`, css("--g2"), "reviewed", F.review === "__reviewed", "Show only these"],
     ["Review priority: high", n(e => e.level === "High"), delta(n(e => e.level === "High"), e => e.level === "High"), LV.High, "high", F.level === "High", "Show only these"],
     [DATA.region, n(e => e.region), delta(n(e => e.region), e => e.region), css("--g3"), "region", F.scope === "region", "Show only these"],
     [DATA.home, n(e => e.home), delta(n(e => e.home), e => e.home), css("--home"), "home", F.scope === "home", "Show only these"],
