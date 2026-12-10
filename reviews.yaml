@@ -17,7 +17,7 @@
 # corrections:  optional. Fields you may correct: title, primary_category, categories, event_date,
 #               event_date_quality, countries, origin, transit, destination, interception, nationality,
 #               transport_mode, outcome, agencies,
-#               summary_text, level
+#               summary_text, level, kind (Incident or Update; Update removes the priority score)
 # seizure_is_background:  optional, true or false. Use true when the quantities in the story are an EARLIER
 #               seizure mentioned as history (for example a charge announcement that recalls the original bust).
 #               The story still counts, but its quantities are left out of the seizure totals and charts.
@@ -67,3 +67,42 @@ reviews:
     by: RR
     date: 2026-12-08
     note: Law firm guide explaining people-smuggling charges in France, not a news report of a case
+  BWO-2026-4235:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-09
+    note: News roundup on the CWS sponsorship for Haitians after TPS ended, plus the 13 Haitians detained in Trelawny. Not an incident
+    corrections:
+      kind: Update
+      primary_category: Irregular migration
+      categories: [Irregular migration]
+      destination: ""
+    uncertainty: No link to gangs established; gang references are the PM's general warning. The Trelawny arrest is recorded as an incident in BWO-2026-4237
+  BWO-2026-6549:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-09
+    note: CBP seizure of counterfeit designer goods at the Rochester port of entry. Nothing was hidden; the goods were the fakes
+    corrections:
+      transport_mode: ""
+      concealment_types: []
+  BWO-2026-6536:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-09
+    note: Two Jamaican men (49) charged in Cayman after a Coast Guard and RCIPS interdiction at sea; just over 150 lb of ganja and about 1 kg of cocaine
+    corrections:
+      categories: [Drug trafficking, Border security]
+      interception: Cayman Islands
+      transport_mode: Small vessel
+    uncertainty: Exact November date not given; where the boat came from is not stated
+  BWO-2026-6705:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-09
+    note: Ecuador operation Apocalipsis (7 Dec), 16 arrested, 7.5 t of cocaine hidden in banana export containers bound for Europe ("gancho ciego"). No Dominican Republic link
+    corrections:
+      countries: [Ecuador, Colombia, Turkey, Netherlands, Portugal, Spain, Italy]
+      concealment_types: [Shipping container (structure or rip-on/rip-off), Cargo cover load]
+      cover_goods: [Fruit and vegetables]
+    uncertainty: 3.8 t seized in Ecuador and 3.7 t abroad; when and where the 3.7 t was seized is not stated. $430M is the minister's estimate

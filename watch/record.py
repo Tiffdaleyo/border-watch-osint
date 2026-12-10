@@ -379,7 +379,9 @@ def load_reviews(path):
 
 EDITABLE = {"title", "primary_category", "categories", "event_date", "event_date_quality", "countries", "origin",
             "destination", "transit", "interception", "nationality", "transport_mode", "outcome", "agencies",
-            "summary_text", "level", "note"}
+            "summary_text", "level", "kind", "concealment_types", "cover_goods", "note"}
+# seizure fields are worked out after the review, so a review's value for these is kept aside and put back after
+SEIZURE_EDITABLE = {"concealment_types", "cover_goods"}
 
 
 def apply_review(ev, reviews, approved=None):
@@ -388,6 +390,8 @@ def apply_review(ev, reviews, approved=None):
     ev["corrections"] = []
     ev["review_uncertainty"] = ""
     ev["seizure_background"] = False
+    ev["review_seizure"] = {k: v for k, v in ((r.get("corrections") or {}) if status == "corrected" else {}).items()
+                            if k in SEIZURE_EDITABLE}
     if status in ("reviewed", "corrected", "excluded"):
         ev["review_status"] = status.capitalize()
         ev["review_note"] = r.get("note", "")
@@ -410,6 +414,10 @@ def apply_review(ev, reviews, approved=None):
                 ev["primary_category"] = primary_category(ev["categories"])
             ev["tags"] = [x for x in ev.get("categories", []) if x != ev.get("primary_category")]
             ev["groups"] = extract.groups_of(ev.get("categories", []))
+            if c.get("kind") == "Update":
+                # the reviewer says it is news (an agreement, campaign, analysis or statement), not a crime to score
+                ev["score"], ev["level"], ev["reasons"] = 0, "Update", []
+                ev["outcome"], ev["outcome_note"] = "Not applicable (update)", ""
     elif approved and ev.get("event_id") in approved and not ev.get("outcome_note"):
         # the reviewer read the daily draft and published it
         ev["review_status"] = "Reviewed"
@@ -512,11 +520,12 @@ def build(ev, site, reviews, approved=None):
             j["interception"], j["interception_country"] = art["interception"], art.get("interception_country", "")
         if j["transit"] and j["completeness"] == "Not reported":
             j["completeness"], j["basis"] = "Partial", "Explicitly stated in article"
-    if ev.get("transit"):
-        j["transit"] = ev["transit"] if isinstance(ev["transit"], list) else [ev["transit"]]
-    if ev.get("interception"):
-        j["interception"] = ev["interception"]
-        j["interception_country"] = extract._canonical(ev["interception"]) or j.get("interception_country", "")
+    # transit and interception are only on the record here when a review set them; an empty value clears the found one
+    if "transit" in ev:
+        j["transit"] = (ev["transit"] if isinstance(ev["transit"], list) else [ev["transit"]]) if ev["transit"] else []
+    if "interception" in ev:
+        j["interception"] = ev["interception"] or ""
+        j["interception_country"] = (extract._canonical(ev["interception"]) or j.get("interception_country", "")) if ev["interception"] else ""
     j["text"] = journey.describe(j)
     ev["journey"] = j
     _seizure(ev, art, text)
@@ -574,6 +583,10 @@ def _seizure(ev, art, text):
                                           for x in rows[r["Substance / item (as reported)"]][1].split("; ") if x))
     ev["concealment_types"] = [x for x in rows[r["Concealment category"]][1].split("; ") if x]
     ev["cover_goods"] = [x.rsplit(" (", 1)[1].rstrip(")") for x in rows[r["Cover load / goods used as cover"]][1].split("; ") if " (" in x]
+    for k, v in (ev.get("review_seizure") or {}).items():     # the reviewer's value wins (an empty list clears it)
+        ev[k] = v if isinstance(v, list) else ([v] if v else [])
+        label = "Concealment category" if k == "concealment_types" else "Cover load / goods used as cover"
+        rows[r[label]][1] = "; ".join(ev[k])
     ev["specialist"].insert(0, ["Seizure", rows])
     ev["seizures"] = art.get("seizures") if art.get("seizure_rows") is not None else qs
     pick_main_quantities(ev)

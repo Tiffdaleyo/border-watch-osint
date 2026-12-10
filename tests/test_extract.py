@@ -432,3 +432,14 @@ def test_route_ignores_from_place_to_country_scope_phrase():
     assert X.find_route("From Tennessee to Mexico, a whole-of-government investigation followed") == ("", "")
     assert X.find_route("migrants travelling from Haiti to the Bahamas") == ("Haiti", "Bahamas")
     assert X.find_route("two men en route to Canada with fake visas") == ("", "Canada")
+
+
+def test_home_place_is_a_whole_word():
+    from watch.analyze import score_event
+    def home(title):
+        ev = {"title": title, "summary": "", "kind": "Incident", "categories": []}
+        return score_event(ev, {}, ["Jamaica", "PICA"], [])["home"]
+    assert home("Holiday season typically brings counterfeit imports") is False
+    assert home("Seizure of psicotropicas in a tropical port; wife of Picado") is False
+    assert home("PICA warns of fake passport websites") is True
+    assert home("Two Jamaicans charged after drug bust") is True
