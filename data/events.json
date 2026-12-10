@@ -649598,7 +649598,7 @@
    }
   ],
   "review_uncertainty": "",
-  "review_status": "Awaiting review",
+  "review_status": "Excluded",
   "journey": {
    "origin": "Jamaica",
    "transit": [],
@@ -649629,7 +649629,7 @@
   "uncertainty": [
    "Journey only partly stated"
   ],
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-10",
   "related": [
    "BWO-2026-1144"
   ],
@@ -649781,6 +649781,9 @@
   "lead": "(CNS): Two 49-year-old men from Jamaica have been charged following a drug boat interdiction by the Cayman Islands Coast Guard and the RCIPS helicopter on Sunday.",
   "seizure_background": false,
   "review_seizure": {},
+  "review_note": "Duplicate of BWO-2026-6536 (same two Jamaican men charged in Cayman)",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
   "insider_roles": [],
   "substances": [
    "Cocaine",
