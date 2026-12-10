@@ -153,3 +153,10 @@ reviews:
     by: Tiffany
     date: 2026-12-10
     note: Duplicate of BWO-2026-4237 (same 13 Haitians arrested in Trelawny)
+  BWO-2026-1523:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-10
+    note: Jamaica and the US signed a Customs Mutual Assistance Agreement. An agreement, not an incident, so not ranked
+    corrections:
+      kind: Update
