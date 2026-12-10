@@ -129,8 +129,10 @@ def main():
     store.save(db_path, events)
 
     keep_from = (dt.date.today() - dt.timedelta(days=(cfg.get("run") or {}).get("report_days", 180))).isoformat()
-    # reports marked "excluded" in reviews.yaml stay in the data file but are not shown or counted
-    shown = sorted([e for e in events if e.get("date", "") >= keep_from and e.get("review_status") != "Excluded"],
+    # reports marked "excluded" or "duplicate" in reviews.yaml stay in the data file but are not shown or counted;
+    # a duplicate is listed in its original's sources instead
+    record.attach_duplicates(events)
+    shown = sorted([e for e in events if e.get("date", "") >= keep_from and e.get("review_status") not in ("Excluded", "Duplicate")],
                    key=lambda e: e["date"], reverse=True)
     summary = analyze.summarise(shown, cfg)
     report.write_dashboard(out_dir, shown, summary, cfg, added, demo=args.demo)

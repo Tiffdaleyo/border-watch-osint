@@ -393,12 +393,13 @@ def apply_review(ev, reviews, approved=None):
     ev["seizure_background"] = False
     ev["review_seizure"] = {k: v for k, v in ((r.get("corrections") or {}) if status == "corrected" else {}).items()
                             if k in SEIZURE_EDITABLE}
-    if status in ("reviewed", "corrected", "excluded"):
+    if status in ("reviewed", "corrected", "excluded", "duplicate"):
         ev["review_status"] = status.capitalize()
         ev["review_note"] = r.get("note", "")
         ev["review_by"] = r.get("by", "")
         ev["review_date"] = str(r.get("date", "") or "")
         ev["review_uncertainty"] = r.get("uncertainty", "")
+        ev["duplicate_of"] = str(r.get("duplicate_of", "") or "") if status == "duplicate" else ""
         # the reviewer says the quantities are history (an earlier seizure mentioned as background):
         # the story stays, its figures are kept in the record but left out of every seizure total
         ev["seizure_background"] = bool(r.get("seizure_is_background"))
@@ -629,3 +630,28 @@ def _specialist(ev, art, text):
             if v:
                 row[1] = v
     return head
+
+
+def attach_duplicates(events):
+    """Reports a reviewer marked 'duplicate' (status: duplicate, duplicate_of: BWO-...) are kept in the data file and
+    listed in the original's sources, but are not shown on their own or counted in any number or chart."""
+    by_id = {e.get("event_id"): e for e in events}
+    for d in events:
+        if d.get("review_status") != "Duplicate":
+            continue
+        orig = by_id.get(d.get("duplicate_of"))
+        if not orig or orig is d:
+            continue
+        panel = orig.setdefault("source_panel", {"sources": [], "supporting": 0, "independent": 1, "relationship": "Single source"})
+        if any(r.get("duplicate_id") == d.get("event_id") for r in panel.get("sources", [])):
+            continue
+        panel.setdefault("sources", []).append({
+            "publisher": d.get("source", ""), "url": d.get("source_url") or d.get("url", ""), "date": d.get("date", ""),
+            "type": (d.get("source_panel") or {}).get("type", ""), "lang": d.get("lang", ""),
+            "role": f"Duplicate report {d.get('event_id', '')}: {d.get('title', '')} (marked by the reviewer, not counted)",
+            "duplicate_id": d.get("event_id", "")})
+        panel["supporting"] = panel.get("supporting", 0) + 1
+        orig.setdefault("duplicates", []).append(d.get("event_id", ""))
+        panel["relationship"] = (panel.get("relationship", "Single source").split(". Duplicates marked")[0]
+                                 + ". Duplicates marked by the reviewer (not counted): " + ", ".join(orig["duplicates"]))
+        orig["source_relationship"] = panel["relationship"]

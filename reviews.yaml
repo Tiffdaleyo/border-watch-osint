@@ -7,6 +7,8 @@
 # status:       reviewed  = you checked it and it is right
 #               corrected = you fixed one or more fields (list them under corrections)
 #               excluded  = not relevant or wrong; it is hidden from the website and the counts (kept in the data file)
+#               duplicate = the same event as another report and adds nothing new; add duplicate_of: BWO-.... It is kept,
+#                           listed under the original's sources, and left out of every count and chart
 # note:         optional, what you checked (shown in the full record). Never put case details or personal data here:
 #               this file is public.
 # by:           optional, your initials
@@ -132,7 +134,8 @@ reviews:
       level: Medium
     uncertainty: Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article
   BWO-2026-1369:
-    status: excluded
+    status: duplicate
+    duplicate_of: BWO-2026-1428
     by: Tiffany
     date: 2026-12-10
     note: Duplicate of BWO-2026-1428 (same $18M cocaine interdiction off Jamaica, offloaded at Miami Beach)
@@ -149,7 +152,8 @@ reviews:
       level: Low
     uncertainty: The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated
   BWO-2026-4044:
-    status: excluded
+    status: duplicate
+    duplicate_of: BWO-2026-4237
     by: Tiffany
     date: 2026-12-10
     note: Duplicate of BWO-2026-4237 (same 13 Haitians arrested in Trelawny)
@@ -170,7 +174,8 @@ reviews:
       transport_mode: ""
     uncertainty: The 5 people are the alleged victims, not suspects. Allegations only
   BWO-2026-2425:
-    status: excluded
+    status: duplicate
+    duplicate_of: BWO-2026-6536
     by: Tiffany
     date: 2026-12-10
     note: Duplicate of BWO-2026-6536 (same two Jamaican men charged in Cayman)

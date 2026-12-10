@@ -26,7 +26,7 @@ def pick(events, today, home, since=None):
         since = (dt.date.fromisoformat(today) - dt.timedelta(days=RECENT_DAYS)).isoformat()
     return [e for e in events
             if (e.get("first_seen") or "") >= since and _recent(e, today) and not e.get("alerted") and e.get("kind") == "Incident"
-            and e.get("review_status") != "Excluded" and (e.get("level") == "High" or e.get("home"))]
+            and e.get("review_status") not in ("Excluded", "Duplicate") and (e.get("level") == "High" or e.get("home"))]
 
 
 def send(events, today, site, subject_prefix="", since=None, draft=False):
