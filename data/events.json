@@ -815645,7 +815645,7 @@
   "source": "Caribbean Today",
   "lang": "en",
   "via": "Google News US",
-  "kind": "Incident",
+  "kind": "Update",
   "categories": [
    "Border security",
    "Cargo operations",
@@ -815672,12 +815672,9 @@
   "other_sources": [
    "Caribbean National Weekly"
   ],
-  "score": 25,
-  "level": "Medium",
-  "reasons": [
-   "Organised network or ring (+15: networks)",
-   "Weapons involved (+10: firearms, guns)"
-  ],
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
   "home": true,
   "region": true,
   "source_url": "https://www.caribbeantoday.com/fr/sections/politics/jamaica-and-the-us-sign-customs-agreement-to-boost-border-security",
@@ -815854,7 +815851,7 @@
    "crossings": []
   },
   "transport_mode": "",
-  "outcome": "",
+  "outcome": "Not applicable (update)",
   "agencies": [
    "Customs"
   ],
@@ -815877,89 +815874,12 @@
     "date": "2026-11-20"
    }
   ],
-  "review_status": "Awaiting review",
-  "last_updated": "2026-12-01",
+  "review_status": "Corrected",
+  "last_updated": "2026-12-10",
   "related": [
    "BWO-2026-4065"
   ],
   "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Firearms"
-     ],
-     [
-      "Confirmation status",
-      ""
-     ],
-     [
-      "Quantity and unit (original)",
-      ""
-     ],
-     [
-      "Standardised quantity",
-      ""
-     ],
-     [
-      "Quantity qualifier",
-      ""
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      ""
-     ],
-     [
-      "Shipment / transport type",
-      ""
-     ],
-     [
-      "Declared commodity",
-      "the first of"
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      "Customs"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Investigation"
-     ]
-    ]
-   ],
    [
     "Border integrity",
     [
@@ -816000,6 +815920,13 @@
     "to": "facts taken from the full article",
     "by": "automatic",
     "date": "2026-12-01"
+   },
+   {
+    "field": "kind",
+    "from": "Incident",
+    "to": "Update",
+    "by": "Tiffany",
+    "date": "2026-12-10"
    }
   ],
   "review_uncertainty": "",
@@ -816028,9 +815955,7 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [
-   "Not stated in the report: when it happened, outcome"
-  ],
+  "uncertainty": [],
   "alerted": true,
   "merged_ids": [
    "BWO-2026-1553"
@@ -816038,13 +815963,9 @@
   "outcome_note": "",
   "seizure_background": false,
   "review_seizure": {},
-  "insider_roles": [],
-  "substances": [
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": []
+  "review_note": "Jamaica and the US signed a Customs Mutual Assistance Agreement. An agreement, not an incident, so not ranked",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10"
  },
  {
   "title": "Malaysia’s 30-Day Visa-Free Visits for Indians End This December",
