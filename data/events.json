@@ -104674,8 +104674,8 @@
    {
     "field": "concealment_types",
     "from": [
-     "Inside food or goods",
-     "Shipping container (structure or rip-on/rip-off)"
+     "Shipping container (structure or rip-on/rip-off)",
+     "Cargo cover load"
     ],
     "to": [
      "Shipping container (structure or rip-on/rip-off)",
@@ -104686,7 +104686,9 @@
    },
    {
     "field": "cover_goods",
-    "from": "Not reported",
+    "from": [
+     "Fruit and vegetables"
+    ],
     "to": [
      "Fruit and vegetables"
     ],
@@ -142010,9 +142012,7 @@
    },
    {
     "field": "concealment_types",
-    "from": [
-     "Clothing or footwear"
-    ],
+    "from": "Not reported",
     "to": [],
     "by": "Tiffany",
     "date": "2026-12-09"
@@ -326200,9 +326200,7 @@
   ],
   "summary_text": "The Maldives has long been one of the easiest tropical destinations to enter: most tourists receive a free visa on arrival with no advance consular paperwork. In late 2025 and 2026, however, the country’s immigration systems have undergone a rapid digital overhaul, including the introduction of electronic visas for arriving foreigners. As of late November 2026, travellers are asking a practical question: what does this shift from passport stamps to e-visas actually change for a typical beach holiday in the Maldives?",
   "caribbean_connection": [],
-  "jamaica_connection": [
-   "Jamaica or a Jamaica place named in the report (role not stated)"
-  ],
+  "jamaica_connection": [],
   "specialist": [
    [
     "Policy update",
@@ -667677,9 +667675,7 @@
   "caribbean_connection": [
    "Other explicit link (Caribbean named)"
   ],
-  "jamaica_connection": [
-   "Jamaica or a Jamaica place named in the report (role not stated)"
-  ],
+  "jamaica_connection": [],
   "sources": [
    {
     "publisher": "InSight Crime",
@@ -1030933,9 +1030929,7 @@
   "agencies": [],
   "summary_text": "Una operación conjunta de la Policía Nacional y los servicios de Aduanas, llevada a cabo esta tarde en el puerto de Tánger Med, permitió frustrar una operación de tráfico internacional de drogas y sustancias psicotrópicas e incautar un total de 971 kilos de cocaína. La droga fue descubierta durante las inspecciones fronterizas realizadas conjuntamente por los servicios de seguridad y de Aduanas.",
   "caribbean_connection": [],
-  "jamaica_connection": [
-   "Jamaica or a Jamaica place named in the report (role not stated)"
-  ],
+  "jamaica_connection": [],
   "sources": [
    {
     "publisher": "Le360 - Le média des actualités du Maroc",
