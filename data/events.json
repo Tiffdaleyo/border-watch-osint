@@ -111368,6 +111368,7 @@
   "review_by": "RR",
   "review_date": "2026-12-08",
   "review_seizure": {},
+  "duplicate_of": "",
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -118163,6 +118164,7 @@
   "review_note": "Ecuador operation Apocalipsis (7 Dec), 16 arrested, 7.5 t of cocaine hidden in banana export containers bound for Europe (\"gancho ciego\"). No Dominican Republic link",
   "review_by": "Tiffany",
   "review_date": "2026-12-09",
+  "duplicate_of": "",
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -126210,7 +126212,8 @@
   "review_note": "Law firm guide explaining people-smuggling charges in France, not a news report of a case",
   "review_by": "RR",
   "review_date": "2026-12-08",
-  "review_seizure": {}
+  "review_seizure": {},
+  "duplicate_of": ""
  },
  {
   "title": "RMAF drug smuggling case: Armed Forces chief confirms dismissal on the cards for arrested personnel",
@@ -139574,6 +139577,7 @@
   ],
   "seizure_background": true,
   "review_seizure": {},
+  "duplicate_of": "",
   "insider_roles": [],
   "substances": [
    "Methamphetamine",
@@ -155512,6 +155516,7 @@
   "review_note": "CBP seizure of counterfeit designer goods at the Rochester port of entry. Nothing was hidden; the goods were the fakes",
   "review_by": "Tiffany",
   "review_date": "2026-12-09",
+  "duplicate_of": "",
   "insider_roles": [],
   "substances": [
    "Counterfeit goods"
@@ -159386,13 +159391,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Cayman News Service",
+     "url": "https://caymannewsservice.com/2026/11/suspected-smugglers-charged-over-ganja-and-cocaine/",
+     "date": "2026-11-26",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-2425: Suspected smugglers charged over ganja and cocaine (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-2425"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -159405,6 +159419,7 @@
   "review_note": "Two Jamaican men (49) charged in Cayman after a Coast Guard and RCIPS interdiction at sea; just over 150 lb of ganja and about 1 kg of cocaine",
   "review_by": "Tiffany",
   "review_date": "2026-12-09",
+  "duplicate_of": "",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -159426,7 +159441,11 @@
     "background": false,
     "main": true
    }
-  ]
+  ],
+  "duplicates": [
+   "BWO-2026-2425"
+  ],
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425"
  },
  {
   "title": "Australia Warns Travelers About Fake Hotel Bookings and Visa Websites",
@@ -405093,13 +405112,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Limapagi",
+     "url": "https://www.limapagi.id/en/jamaica-haitians-border-security-arrests",
+     "date": "2026-12-01",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-4044: Jamaica Arrests 13 Haitians Amid Rising Border Security Concerns (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-4044"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -405112,7 +405140,12 @@
   "review_note": "JCF (FNID) arrested 13 Haitians, including a minor, in Trelawny on 28-29 Nov for Aliens Act breaches; three found at a bar in Falmouth reportedly arrived by boat. No drugs or guns seized",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
-  "interception": "Jamaica"
+  "duplicate_of": "",
+  "interception": "Jamaica",
+  "duplicates": [
+   "BWO-2026-4044"
+  ],
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044"
  },
  {
   "title": "CWS Launches Haitian Aid Program as Jamaica Detains 13 Migrants",
@@ -405429,7 +405462,8 @@
   "review_seizure": {},
   "review_note": "News roundup on the CWS sponsorship for Haitians after TPS ended, plus the 13 Haitians detained in Trelawny. Not an incident",
   "review_by": "Tiffany",
-  "review_date": "2026-12-09"
+  "review_date": "2026-12-09",
+  "duplicate_of": ""
  },
  {
   "title": "Mil agentes de los Mossos, Guardia Civil y Aduanas participan en una operación contra el narcotráfico",
@@ -445296,7 +445330,7 @@
    }
   ],
   "review_uncertainty": "",
-  "review_status": "Excluded",
+  "review_status": "Duplicate",
   "journey": {
    "origin": "",
    "transit": [],
@@ -445348,6 +445382,7 @@
   "review_note": "Duplicate of BWO-2026-4237 (same 13 Haitians arrested in Trelawny)",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
+  "duplicate_of": "BWO-2026-4237",
   "insider_roles": [],
   "substances": [
    "Firearms"
@@ -571584,6 +571619,7 @@
   "review_note": "Diálogo analysis by Basil Jarrett on Jamaica's cocaine seizures and shifting Caribbean routes, not a single incident",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
+  "duplicate_of": "",
   "interception": ""
  },
  {
@@ -649598,7 +649634,7 @@
    }
   ],
   "review_uncertainty": "",
-  "review_status": "Excluded",
+  "review_status": "Duplicate",
   "journey": {
    "origin": "Jamaica",
    "transit": [],
@@ -649784,6 +649820,7 @@
   "review_note": "Duplicate of BWO-2026-6536 (same two Jamaican men charged in Cayman)",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
+  "duplicate_of": "BWO-2026-6536",
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -829342,7 +829379,8 @@
   "review_seizure": {},
   "review_note": "Jamaica and the US signed a Customs Mutual Assistance Agreement. An agreement, not an incident, so not ranked",
   "review_by": "Tiffany",
-  "review_date": "2026-12-10"
+  "review_date": "2026-12-10",
+  "duplicate_of": ""
  },
  {
   "title": "Malaysia’s 30-Day Visa-Free Visits for Indians End This December",
@@ -842968,13 +843006,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "WIOD",
+     "url": "https://wiod.iheart.com/alternate/amp/2026-11-18-us-coast-guard-offloads-more-than-18-million-in-cocaine-at-miami-beach-station/",
+     "date": "2026-11-18",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-1369: U.S. Coast Guard Offloads More Than $18 Million in Cocaine at Miami Beach Station (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-1369"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -842986,6 +843033,7 @@
   "review_note": "US Coast Guard stopped a 35-ft go-fast about 110 miles south-east of Portland Cottage, Jamaica on 4 Nov; about 2,425 lb of cocaine in 40 bales; two St Kitts and Nevis nationals and one Jamaican detained; offloaded at Miami Beach",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
+  "duplicate_of": "",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
@@ -843020,7 +843068,11 @@
     "background": false,
     "main": false
    }
-  ]
+  ],
+  "duplicates": [
+   "BWO-2026-1369"
+  ],
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369"
  },
  {
   "title": "Video. Frontex patrols off Crete amid rising migrant arrivals from Libya",
@@ -855370,7 +855422,7 @@
     "date": "2026-11-19"
    }
   ],
-  "review_status": "Excluded",
+  "review_status": "Duplicate",
   "last_updated": "2026-12-10",
   "related": [
    "BWO-2026-0462"
@@ -855702,6 +855754,7 @@
   "review_note": "Duplicate of BWO-2026-1428 (same $18M cocaine interdiction off Jamaica, offloaded at Miami Beach)",
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
+  "duplicate_of": "BWO-2026-1428",
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -1055366,7 +1055419,8 @@
   "review_seizure": {},
   "review_note": "Jamaican woman living in Panama extradited to the US (Middle District of Pennsylvania) over a Publishers Clearing House lottery scam; co-defendant arrested in Las Vegas in Dec 2025",
   "review_by": "Tiffany",
-  "review_date": "2026-12-10"
+  "review_date": "2026-12-10",
+  "duplicate_of": ""
  },
  {
   "title": "US Virgin Islands Lobbies on Visa Waiver Act With Winston Taylor",
