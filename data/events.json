@@ -1487,11 +1487,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -1517,7 +1512,12 @@
    "BWO-2026-5651",
    "BWO-2026-5298",
    "BWO-2026-5293"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Detienen en Arizona a estadounidense que transportaba a dos migrantes mexicanos",
@@ -3662,11 +3662,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -3688,7 +3683,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-10",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "IRCC Extends Ebola Border & Visa Freeze to Feb 25, 2027",
@@ -5823,6 +5823,30 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Free Press Journal",
+     "url": "https://www.freepressjournal.in/amp/bhopal/bhopal-drug-trafficking-police-arrest-279-peddlers-and-seize-495-kg-marijuana-but-pubs-and-lounges-remain-unchecked",
+     "date": "2026-12-10",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: 171 grams, 495 kg, nearly 350 kg (may be separate seizures or totals)",
+   "Different quantities stated for mdma / ecstasy: 1.25 kg, 3 kg, nearly 150 grams (may be separate seizures or totals)",
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-10",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cannabis",
@@ -5905,31 +5929,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Free Press Journal",
-     "url": "https://www.freepressjournal.in/amp/bhopal/bhopal-drug-trafficking-police-arrest-279-peddlers-and-seize-495-kg-marijuana-but-pubs-and-lounges-remain-unchecked",
-     "date": "2026-12-10",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: 171 grams, 495 kg, nearly 350 kg (may be separate seizures or totals)",
-   "Different quantities stated for mdma / ecstasy: 1.25 kg, 3 kg, nearly 150 grams (may be separate seizures or totals)",
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-10",
-  "related": []
+  ]
  },
  {
   "title": "US Trains Sri Lankan Officials to Crack Down on Drug Smuggling Through Colombo Port",
@@ -6306,26 +6306,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Sri Lanka; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Methamphetamine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Methamphetamine",
-    "suspected": false,
-    "original": "463 kilograms",
-    "qty": 463.0,
-    "unit": "kg",
-    "std_qty": 463.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -6347,7 +6327,27 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-10",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Methamphetamine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Methamphetamine",
+    "suspected": false,
+    "original": "463 kilograms",
+    "qty": 463.0,
+    "unit": "kg",
+    "std_qty": 463.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "U.S. Issues New 10-Day Rule for Kenyans in America, Warns of Deportation",
@@ -7031,6 +7031,29 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Newswav",
+     "url": "https://newswav.com/article/large-scale-drug-courier-ring-linked-to-rmaf-case-busted-A2612_bsoXzb",
+     "date": "2026-12-10",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for methamphetamine: 1,032.41kg, 200kg, an estimated 150kg (may be separate seizures or totals)",
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2026-12-10",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Methamphetamine",
@@ -7120,30 +7143,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Newswav",
-     "url": "https://newswav.com/article/large-scale-drug-courier-ring-linked-to-rmaf-case-busted-A2612_bsoXzb",
-     "date": "2026-12-10",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for methamphetamine: 1,032.41kg, 200kg, an estimated 150kg (may be separate seizures or totals)",
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2026-12-10",
-  "related": []
+  ]
  },
  {
   "title": "Online Scams and Irregular Migration Risks",
@@ -11473,6 +11473,26 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Vozpopuli",
+     "url": "https://www.vozpopuli.com/espana/canarias/un-traficante-y-cero-kilos-de-droga-en-un-ano-el-agujero-negro-del-despliegue-de-frontex-en-canarias.html",
+     "date": "2026-12-10",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-10",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -11506,27 +11526,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Vozpopuli",
-     "url": "https://www.vozpopuli.com/espana/canarias/un-traficante-y-cero-kilos-de-droga-en-un-ano-el-agujero-negro-del-despliegue-de-frontex-en-canarias.html",
-     "date": "2026-12-10",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-10",
-  "related": []
+  ]
  },
  {
   "title": "Chinese Student Visa Renewals Stall After Proclamation 10043 Change",
@@ -14065,13 +14065,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Methamphetamine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -14093,7 +14086,14 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2026-12-10",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Methamphetamine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "This Azerbaijani was stripped of citizenship – a strange reason",
@@ -27896,6 +27896,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "BBC",
+     "url": "https://www.bbc.com/news/articles/cmkgdpk822yko",
+     "date": "2026-12-09",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cocaine: 1.7 tonnes, 2.75 tonnes, 225kg (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-10",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -27965,29 +27987,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "BBC",
-     "url": "https://www.bbc.com/news/articles/cmkgdpk822yko",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cocaine: 1.7 tonnes, 2.75 tonnes, 225kg (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-10",
-  "related": []
+  ]
  },
  {
   "title": "Ukrainian Man Sentenced to Eight Years for Drug Smuggling in Bali",
@@ -37342,7 +37342,7 @@
   "related": [
    "BWO-2026-6051",
    "BWO-2026-7570",
-   "BWO-2026-7649"
+   "BWO-2026-6820"
   ],
   "review_seizure": {}
  },
@@ -37908,7 +37908,8 @@
   "agency_country": "United States",
   "kind": "Incident",
   "categories": [
-   "Document fraud"
+   "Document fraud",
+   "Immigration enforcement"
   ],
   "matched_words": [
    "visa fraud"
@@ -37917,10 +37918,12 @@
   "document_types": [
    "Visa"
   ],
-  "countries": [],
+  "countries": [
+   "United States"
+  ],
   "airports": [],
   "origin": "",
-  "destination": "",
+  "destination": "United States",
   "documents_count": 2,
   "people_count": 2,
   "weight_kg": 0,
@@ -38098,16 +38101,22 @@
    ],
    "seizures": []
   },
-  "score": 0,
-  "level": "Low",
-  "reasons": [],
+  "score": 25,
+  "level": "Medium",
+  "reasons": [
+   "Exploitation or trafficking indicators (+15: victims)",
+   "Weapons involved (+10: gun)"
+  ],
   "home": false,
   "region": false,
   "event_id": "BWO-2026-7487",
   "primary_category": "Document fraud",
-  "tags": [],
+  "tags": [
+   "Immigration enforcement"
+  ],
   "groups": [
-   "Document & Identity Fraud"
+   "Document & Identity Fraud",
+   "Migration & Facilitation"
   ],
   "published": "2026-12-09",
   "event_date": "",
@@ -38205,12 +38214,12 @@
   "journey": {
    "origin": "",
    "transit": [],
-   "destination": "",
+   "destination": "United States",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: United States; origin not reported"
   },
   "source_panel": {
    "sources": [
@@ -38238,7 +38247,8 @@
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
-   "Not stated in the report: when it happened, where it happened"
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
   ],
   "last_updated": "2026-12-10",
   "related": [],
@@ -38248,7 +38258,8 @@
   ],
   "merged_ids": [
    "BWO-2026-7749"
-  ]
+  ],
+  "lead": "2 Louisville men indicted after alleged staged robbery for visa fraud conspiracy LOUISVILLE, Ky. – Two Louisville men are formally charged in connection with an alleged conspiracy to commit visa fraud via a staged armed robbery."
  },
  {
   "title": "Homeland Security Secretary says Texas' $7.5B border security reimbursement 'isn’t guaranteed'",
@@ -39336,379 +39347,6 @@
   "last_updated": "2026-12-10",
   "related": [],
   "review_seizure": {}
- },
- {
-  "title": "Sequestro di cocaina in porto",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RZ29hWHZYXzdmR1hia183Mm9QaU10dVJ3SEdONUQ5aFNKT1lFci1wWUYxRUgxNWd1UkhsMmhtbkhYZHNfSkNTT0dHc3IwV3FYOEF5MGdXOU1EV0ZHQUprdXZsV2VZdFJHVFZGbGdvc01JMG1WY0Jn?oc=5",
-  "date": "2026-12-09",
-  "source": "news-24.it",
-  "lang": "it",
-  "via": "Google News IT",
-  "kind": "Incident",
-  "categories": [
-   "Border security",
-   "Cargo operations",
-   "Drug trafficking"
-  ],
-  "matched_words": [
-   "cocaina"
-  ],
-  "action": false,
-  "document_types": [],
-  "countries": [
-   "Chile",
-   "Ecuador"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "6e41302b2667",
-  "first_seen": "2026-12-10",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "news-24.it",
-    "url": "https://toscana.news-24.it/2026/12/09/sequestro-di-cocaina-in-porto/",
-    "date": "2026-12-09"
-   }
-  ],
-  "source_url": "https://toscana.news-24.it/2026/12/09/sequestro-di-cocaina-in-porto/",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-10",
-   "event_date": "",
-   "event_date_quality": "unknown",
-   "read": true,
-   "kind": "Incident",
-   "lead": "Livorno, 9 dicembre 2026 – Sequestro di cocaina in porto da parte dell’Agenzia delle Dogane e della Guardia di Finanza, gli agenti hanno trovato 25 chili di cocaina purissima suddivisa in 20 panetti all’interno di un container di banane su una motobarca…",
-   "categories": [
-    "Border security",
-    "Cargo operations",
-    "Drug trafficking"
-   ],
-   "countries": [
-    "Chile",
-    "Ecuador"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [],
-   "agencies": [],
-   "outcome": "",
-   "transport": "Maritime cargo",
-   "location": {
-    "cities": [
-     "Chili (Chile)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Livorno, 9 dicembre 2026 – Sequestro di cocaina in porto da parte dell’Agenzia delle Dogane e della Guardia di Finanza, gli agenti hanno trovato 25 chili di cocaina purissima suddivisa in 20 panetti all’interno di un container di banane su una motobarca proveniente dall’Ecuador. La merce sequestrata avrebbe fruttato 5 milioni di euro e dopo le analisi è stata incenerita.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Border integrity",
-     [
-      [
-       "Organisation or role implicated",
-       ""
-      ],
-      [
-       "Alleged conduct",
-       ""
-      ],
-      [
-       "Location",
-       "Chile; Ecuador"
-      ],
-      [
-       "Investigation / disciplinary / criminal outcome",
-       ""
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cocaine"
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     "Shipping container"
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "Livorno, 9 dicembre 2026 – Sequestro di cocaina in porto da parte dell’Agenzia delle Dogane e della Guardia di Finanza, gli agenti hanno trovato 25 chili di cocaina purissima suddivisa in 20 panetti all’interno di un container di banane su una motobarca…",
-  "score": 0,
-  "level": "Low",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-7741",
-  "primary_category": "Drug trafficking",
-  "tags": [
-   "Border security",
-   "Cargo operations"
-  ],
-  "groups": [
-   "Border Integrity",
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-09",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [
-    "Chili (Chile)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Maritime cargo",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Livorno, 9 dicembre 2026 – Sequestro di cocaina in porto da parte dell’Agenzia delle Dogane e della Guardia di Finanza, gli agenti hanno trovato 25 chili di cocaina purissima suddivisa in 20 panetti all’interno di un container di banane su una motobarca proveniente dall’Ecuador. La merce sequestrata avrebbe fruttato 5 milioni di euro e dopo le analisi è stata incenerita.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine"
-     ],
-     [
-      "Confirmation status",
-      ""
-     ],
-     [
-      "Quantity and unit (original)",
-      ""
-     ],
-     [
-      "Standardised quantity",
-      ""
-     ],
-     [
-      "Quantity qualifier",
-      ""
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      ""
-     ],
-     [
-      "Shipment / transport type",
-      "Shipping container"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      ""
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      ""
-     ]
-    ]
-   ],
-   [
-    "Border integrity",
-    [
-     [
-      "Organisation or role implicated",
-      ""
-     ],
-     [
-      "Alleged conduct",
-      ""
-     ],
-     [
-      "Location",
-      "Chile; Ecuador"
-     ],
-     [
-      "Investigation / disciplinary / criminal outcome",
-      ""
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-10"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "news-24.it",
-     "url": "https://toscana.news-24.it/2026/12/09/sequestro-di-cocaina-in-porto/",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Not reported"
-    }
-   ],
-   "type": "News report",
-   "language": "Not reported",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened, outcome"
-  ],
-  "last_updated": "2026-12-10",
-  "related": [
-   "BWO-2026-7710",
-   "BWO-2026-7364"
-  ]
  },
  {
   "title": "Morocco Arrests Interpol-Wanted Suspect Attempting to Enter From Algeria",
@@ -50666,727 +50304,6 @@
   ]
  },
  {
-  "title": "Cocaina nel carico di banane, sequestro da 25 kg nel porto",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX2dUc2pjVE05dllMYkQ5azJOSEdhQ2sxU1d2SEZ5SXRzRVdKQlFMN1BvUDBvdURhM0pZdTRtTmFtY0hqb0Nwa01TSmZFZDFCMjJ6SXM1VWdrTnJ5ZkVkOEprSE8tcGk3dkU1OWliZTMwNVpzakhYQWxrY2pFSWZIOWNEY1dMcW5Fd1ZLME1xd3BsQ0pBbzFlQmNlb3gyYlVkd0lWREE1WXNINkg0TW1UTkFjSkhKd3pGdFliQ0RyZXpFRWIwdmg5M3JETlhZZWljdUlNYmp6R0ZRYkZYdlE3OUJvVlRxZ9IB6wFBVV95cUxNdC1GcVBLU1liWlM5blI2SjlXV3VTXzFEaHBuWFh6RmlyMXZzMDJtM09laVNpeDRCWG5QNG94RFRRTVY0WXpNYTRTSmd2dlpKWUhway1wSnZnODZ6RjZrZFRBdGotbUJZbjdmbC1kWnVBSTVPMUFBYTY3U1hMSWl4YXFKXzVSU2hhUlNUOC00TTZRZWdycDlHZEpIdlRtY2RRS3NDbE52T1ZCS0pQakduaXJDR1laa1llLW8yY2J4RlktbnkyZU1EbG83ekpYR0psa2tINDRyU2Jtcy1NaU5KQzBkZmQ4cS1fcVN3?oc=5",
-  "date": "2026-12-09",
-  "source": "RaiNews",
-  "lang": "it",
-  "via": "Google News IT",
-  "kind": "Incident",
-  "categories": [
-   "Border security",
-   "Cargo operations",
-   "Drug trafficking"
-  ],
-  "matched_words": [
-   "cocaina"
-  ],
-  "action": false,
-  "document_types": [],
-  "countries": [
-   "Ecuador"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 25.0,
-  "id": "2df246e3b6e6",
-  "first_seen": "2026-12-10",
-  "source_url": "https://www.rainews.it/tgr/toscana/articoli/2026/12/cocaina-nel-carico-di-banane-sequestro-da-25-kg-nel-porto-2b70b0ed-a13e-4d9d-84a3-378740370c5e.html",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-10",
-   "event_date": "",
-   "event_date_quality": "unknown",
-   "read": true,
-   "kind": "Incident",
-   "lead": "L'importante operazione antidroga è stata condotta dalla Guardia di Finanza e dall’Agenzia delle Dogane e dei Monopoli.",
-   "categories": [
-    "Border security",
-    "Cargo operations",
-    "Drug trafficking"
-   ],
-   "countries": [
-    "Ecuador"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 25.0,
-   "origin": "",
-   "destination": "",
-   "terms": [],
-   "agencies": [],
-   "outcome": "",
-   "transport": "Maritime cargo",
-   "location": {
-    "cities": [],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "L'importante operazione antidroga è stata condotta dalla Guardia di Finanza e dall’Agenzia delle Dogane e dei Monopoli. Gli oltre 25 Kg di cocaina purissima sequestrati era suddivisa in 20 panetti nascosti all’interno di un container contenente frutta (banane) imbarcato su una motonave proveniente dall’Ecuador.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Border integrity",
-     [
-      [
-       "Organisation or role implicated",
-       ""
-      ],
-      [
-       "Alleged conduct",
-       ""
-      ],
-      [
-       "Location",
-       "Ecuador"
-      ],
-      [
-       "Investigation / disciplinary / criminal outcome",
-       ""
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cocaine"
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     "25 kg (Cocaine)"
-    ],
-    [
-     "Standardised quantity",
-     "Same as original"
-    ],
-    [
-     "Quantity qualifier",
-     "Exact"
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     "Shipping container"
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": [
-    {
-     "substance": "Cocaine",
-     "suspected": false,
-     "original": "25 kg",
-     "qty": 25.0,
-     "unit": "kg",
-     "std_qty": 25.0,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    }
-   ]
-  },
-  "lead": "L'importante operazione antidroga è stata condotta dalla Guardia di Finanza e dall’Agenzia delle Dogane e dei Monopoli.",
-  "score": 10,
-  "level": "Low",
-  "reasons": [
-   "Large quantity: about 25 kg (+10)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-7710",
-  "sources": [
-   {
-    "publisher": "RaiNews",
-    "url": "https://www.rainews.it/tgr/toscana/articoli/2026/12/cocaina-nel-carico-di-banane-sequestro-da-25-kg-nel-porto-2b70b0ed-a13e-4d9d-84a3-378740370c5e.html",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Ore12",
-    "url": "https://www.ore12.net/livorno-sequestrati-25-chili-di-cocaina-nascosti-nel-container-di-banane/",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "gonews.it",
-    "url": "https://www.gonews.it/2026/12/09/cocaina-container-banane/",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Firenze Post",
-    "url": "https://www.firenzepost.it/2026/12/09/livorno-maxi-sequestro-di-cocaina-al-porto-25-chili-nascosti-in-un-carico-di-banane/",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Zazoom Social News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEwwVlRzZ0tuTmNXQjY0QnotSVdEbUJVWFR2YmxOYk0tTDNYbWNkbUJnVHpaSGNmcGlYbXBMbHppQ3pXZ244SGVpNWYxWVdSMFFwdlJTdTc2TjNMa2UxTWl2MXRQNkZwSXdIN2U0OFo3ZnFHLS14aHQ2T0F2QS1OOHd2bHBKVG1iSW03bG5ySjQwUnJZdXY4anRFNTlEeXBHMVMwNmwxZlhJM2U2T3hSRHA5UFYySTlMTVpmY2JYQnVaUDh3?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Versiliatoday",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE1WdnNLdnRtVmlGUWgtOVNRTFVnazktY3lTT2RCdlF2X18xWHphRGlEQVN5MGtUVEtGS1pQckFBRklVNkJTYzBjUkU5WEhDdlZTc0h0TmQ2alZrdkdORXBtTFlTd3lWaVdFTjU2YnNtay1lTVhpR2V0dGlhLWprSmlic3p2WGMxc0tORkFGWElWd3M0M2RrSG9lZ2dPV1QyV2RlaGJXclh4SDlnaHQ1ZEVGNkpFZzhEQXVvVVpLNnQwYkRMNURZ?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Messaggero Marittimo",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1NYcXBBU1ZuSWFQZ0s3YU0wV09aVFN6TTFybnRXY0JsV1V0cFI0akRMRzFXWXRUNDhuRnlpWTVKeU5VakQ2RkQwMTU1WWItcC1zenJYZFlzX1RVM1NJVEpKYTlid29sQTQ1VEZqR0xrZGtaRkVxMzRTN3hGUHFpbURuY1NDU1ZWNmNKcw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "GrNet.it",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkREQzBOcFlKVkpkQzFFenE2V2JhUU9kMnEyNHBBZEt0YXNMUEpBbjJQVmMwMS1RcS0tV2VyY2ZkWlJjV1hlWnJKaUhtN3NTalM5YXFlUnoyZjZweTNxeGFTWFA1V0drNF9kSDNzNmN4dVFnWFVLclNVUXU1bVVnTHFXSVlJYklFcVIxemJDd0FKa095SWFXb3g0VFBKTzQ5?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "TGregione.it",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEc4TUNYVFltWGpCTWd4cWgzQ1pwNllTUFJZU1V1QjQ4WlJTWDA2WS1ZNVVKb0xVa0lfWGlHVUJtTzZ0WkZLcWROYjZwdFhxRnV6dnA0LU1NWlh3Z0E4N2x6NkYtZjN6TnRibnY1RVd2eWxrNi13UkxrRHE3VHlJVkhacVJ4djJETWtBcU14QXZScWdvMDVjTHlLdzJJUFU4T2c?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Maremma News",
-    "url": "https://maremmanews.it/cronaca/2026-12-09/maxi-sequestro-di-cocaina-al-porto-oltre-25-chili-nascosti-in-un-container-di-banane",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Il Tirreno",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTzJsU1REVDBjSS1JOXRlRXIxNGJMaGtjTndFVll6X1lHbl9EQ3BLTkRveHhRYl9aMDFUdEFldTlWc0k1WjZzVTNVbmxvSDNHb2pSTU1PT0N6SEhSWUZ2WmFfQWdpMEtXdEdpMEVoTWxRYmt2UkVHWXh3ZDZQWTROTXNKNENLd0EzTGpRTC13b25idFYtOEs2YWxNZFRqaS1PbmI2LXR1SDFteFhKeWhIbEF0Q2VHcE8wTGllMkZYbUlrenpvcVVibWRPbkdJWEFRVDRUUUZzVjZPMU9DUWVzS1I5RWd5d294SUZsZXg5cXNjVURPVlVSaA?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Corriere Livornese",
-    "url": "https://corrierelivornese.it/livorno/cronaca/cocaina-nascosta-nel-carico-di-banane-proveniente-dallecuador-maxisequestro-al-porto-di-livorno/",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "ANSA",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQUZfYkJCOTE1bDV1SVp3dFU4WVNXWUhwMDROUVJlX3VJb1NLQnFWcmphMlN6MWhGc2pHZEJTQl9JbGl1QUdoRjdHamRObktvdXc4ZVczZEhnSEZfeEYwdGw3OGVjNWdDY1ZUdTJVQl82MmVIQzV1QnpqZXNUajdNV21zdlFoN2FuWUlqYnVXZ2c3bEs4WGxxUTVPUjJ1c1FzcXpLeUJGdDFLd1hCOFBVdW9PVXlUcldabUtvTmtkUEUzQ1ZxeE1JaDdDMkdiN0VzaEZjSUYxbm5WVWhyMDhlX29YUk9kaHFINlpSd9IB8gFBVV95cUxNdG5aSFpNbjFLaDhCWXc4RDEwTGVfUi1TZmlPUGdQc0Z3amxBLUtoeDJ0UDAtSGNoQThqVVRDTXRaQV9LbkdrdjhzSFRxSnMyeTBSQW0tbDVQbThCdm9GUzkwUGhoeTlpNVZSOFo5UFY0UWdCUW4wb0lCb1hoaEY2eFpsTjRkOUNVeU0ySFVLVVRnYVlTeTVvc0w5dVFibXg4bWNySmF3VTZVbkt1QkN0VW1BWnBJeUF0Z3ppeGJEYkNtbzdOMVBXTl8wX0Q1NWpRYnBfXzZXbUdZUW9lSEVBRHZxeWRDRWVkNGZVZ3ktZ1J0dw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Italpress",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeE9zeTdYdlluQXlqUGxnN2Z2azdQcDVsa1NMTmZVY3g4ZzFldzJUVjNORHBKWXZyNXd2T0ZJd2pPeDJqTF9JR1JIdEpOOWllWkJTV2d3bk9SREl6ODctWDcxTHNPYkgxRkV3VVBsWnZnNU16UWs1RVJyek5nOTlNdldzdVFKMWpUaUoxeDRhOVFtQzZMSm9haEV4X1pPSUpaeUQxX09Cbw?oc=5",
-    "date": "2026-12-09"
-   },
-   {
-    "publisher": "Notiziario USPI",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjBwQnpENUNhLVFFLURuYm5xOFRaYzVsMXlWd2hRUFd0SkdFYThDUjl6anMxdElSOUtkT2JycWVXNGt6QVAtNElnOXBqRnl4MGlLRFBuX1EzY2hfVl85WElOR3ZqUHFkZ0RYYUp2UkpPY3kweWVqM1BQVU9NUXd4TS1NeWVWMTVYWmkyUXpQYzVxLVF2VVJ3Njh4Vm5Ea2l5ZFFhVS1zMjNGQXV5OVHSAa4BQVVfeXFMTnIwcEJ6RDVDYS1RRS1EbmJucThUWmM1bDF5VndoUVBXdEpHRWE4Q1I5empzMXRJUjlLZE9icnFlVzRrekFQLTRJZzlwakZ5eDBpS0RQbl9RM2NoX1ZfOVhJTkd2alBxZGdEWGFKdlJKT2N5MHllajNQUFVPTVF3eE0tTXllVjE1WFppMlF6UGM1cS1RdlVSdzY4eFZuRGtpeWRRYVUtczIzRkF1eTlR?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Pavia Uno TV",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEZEMzBwUHZ2S2FmR0JGREp2RVhqSUNzczJWMW5pRTdqN1pXaEtseGdETXdFeWhvZGRpR1pWNDNpM0xlc3BZbHl2aEFMMHZqdEtodldKenh0OVgxNVFrOW1uSF9hQlJPT1d2ZV95X2o2X1BzRjIwTG1iRjM3MzE0MHpmN082azBPSEFKNFBpb2t5SnNkRUpybDYzS08xOTh1aVdHZE1fZw?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "vetrina tv",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUpIZzVuN3BteUMwWVo1a1lRRXMyRlZhdnhFT0hXVHBQNTlzY1AxUlBCdVhkNXdxcFQtRmpiTVJwZ3ZyYlk4clU1dTdfS3g0aWNFT2lnbTRJdW5INnc1d3hNQV9aRjNoUUR6cXR1VjR5VXZaamhkWG00SWZyeDFDYWptTU5FZHFiclFUQWNET2kzWHVJSmtzSG90YWJuNDZyUmZSTUVB?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Radio Lombardia",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1NCNmpBVFVOdzJqdGZsZ0tubllRWS1FTDhWVUNrWWhQZWV2aldqVXJVUWVsMGtza0lHclAxYVZncG5ROHZIUENQamhJWlZpcWZlaUN5VmwxRUtYS3ZyaXpXZnk3V05lbnhCOWNQXzNaWXRlb1BveHVidGdIZE9VejVTLXp2MXNDN0ZvRlU3UXE1ZDE3UlpOcjM1TXFkVl9sWFNiaHJKR0U0Nk8tVmtjOXM5a2ZPMW1FZFZJ?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "TuttOggi",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemtIaHZtMnJNd1dBUFB6T0taOFNYSXNicTVuR09XVU9kaE02WXozaDZWWUJnNkNNNXlqQ29VMjVIZ1RWemhaWmpWeE9XTUo4cE10eFUxNmlUaTJvRVo1aWh0bTcyVERFS1JDWXJXcmN4c0o1dU84OG80TV94cmNndzJzcmVtSVBwSTBqV0s1MUR3eWhyS1FZaUNENm5abWx5bl9Gd0dzR0RoS1BD?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "Padovanews",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc2NHREdBV2tJYzl2Qk5HUUUyd3ZrRHBOSWxtRDZqdnpuQ2xQTlZLQlJJbmRsRlpLZXQwN3NVVWRFVEpCVmtrUzBUaVUtdkEwN3BLQnJvckdyalgxTmo0VUtBbVQ4RGNud2Y1c3NNaUxrQU9aamNvUU5ZWjFPS3ZmQXRzYTFLZ2hmQjB4ZFVtZ1A2WmhhakpQc1Q3MTNzX0FkNzdBMmJLRjEyQXJfQzVpXzVuWHMyZw?oc=5",
-    "date": "2026-12-09",
-    "lang": "it"
-   },
-   {
-    "publisher": "VTrend",
-    "url": "https://vtrend.it/maxi-sequestro-di-cocaina-nel-porto-25-chili-nascosti-tra-le-banane/",
-    "date": "2026-12-10",
-    "lang": "it"
-   },
-   {
-    "publisher": "Il Telegrafo di Livorno",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzNFU2hIWE81VXY3QUNmd1c5SkxaalI4alFBOW5sNjQ1elFxTDRGSDJmWUZjVzhGTTVqdFBvNVpJOTMzY0lPQVhhZmlYcjBJLXdXY2E3SlJ2Q3dhQzdyM3RLc016RmpnT3hDWVllNVlqekVoQ2dfTFROUEtLVmVNaEt3Zzh6OFU?oc=5",
-    "date": "2026-12-10"
-   }
-  ],
-  "merged_ids": [
-   "BWO-2026-7734",
-   "BWO-2026-7751",
-   "BWO-2026-7753",
-   "BWO-2026-7759",
-   "BWO-2026-7767",
-   "BWO-2026-7773",
-   "BWO-2026-7780",
-   "BWO-2026-7783",
-   "BWO-2026-7789",
-   "BWO-2026-7790",
-   "BWO-2026-7792",
-   "BWO-2026-7795",
-   "BWO-2026-7799",
-   "BWO-2026-7838",
-   "BWO-2026-7860"
-  ],
-  "other_sources": [
-   "ANSA",
-   "Corriere Livornese",
-   "Firenze Post",
-   "GrNet.it",
-   "Il Telegrafo di Livorno",
-   "Il Tirreno",
-   "Italpress",
-   "Maremma News",
-   "Messaggero Marittimo",
-   "Notiziario USPI",
-   "Ore12",
-   "Padovanews",
-   "Pavia Uno TV",
-   "Radio Lombardia",
-   "TGregione.it",
-   "TuttOggi",
-   "VTrend",
-   "Versiliatoday",
-   "Zazoom Social News",
-   "gonews.it",
-   "vetrina tv"
-  ],
-  "primary_category": "Drug trafficking",
-  "tags": [
-   "Border security",
-   "Cargo operations"
-  ],
-  "groups": [
-   "Border Integrity",
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-09",
-  "event_date": "",
-  "event_date_quality": "unknown",
-  "location": {
-   "cities": [],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Maritime cargo",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "L'importante operazione antidroga è stata condotta dalla Guardia di Finanza e dall’Agenzia delle Dogane e dei Monopoli. Gli oltre 25 Kg di cocaina purissima sequestrati era suddivisa in 20 panetti nascosti all’interno di un container contenente frutta (banane) imbarcato su una motonave proveniente dall’Ecuador.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine"
-     ],
-     [
-      "Confirmation status",
-      ""
-     ],
-     [
-      "Quantity and unit (original)",
-      "25 kg (Cocaine)"
-     ],
-     [
-      "Standardised quantity",
-      "Same as original"
-     ],
-     [
-      "Quantity qualifier",
-      "Exact"
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      ""
-     ],
-     [
-      "Shipment / transport type",
-      "Shipping container"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      ""
-     ],
-     [
-      "Origin",
-      ""
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      ""
-     ],
-     [
-      "Seizing agency",
-      ""
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      ""
-     ]
-    ]
-   ],
-   [
-    "Border integrity",
-    [
-     [
-      "Organisation or role implicated",
-      ""
-     ],
-     [
-      "Alleged conduct",
-      ""
-     ],
-     [
-      "Location",
-      "Ecuador"
-     ],
-     [
-      "Investigation / disciplinary / criminal outcome",
-      ""
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-10"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "25 kg",
-    "qty": 25.0,
-    "unit": "kg",
-    "std_qty": 25.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "RaiNews",
-     "url": "https://www.rainews.it/tgr/toscana/articoli/2026/12/cocaina-nel-carico-di-banane-sequestro-da-25-kg-nel-porto-2b70b0ed-a13e-4d9d-84a3-378740370c5e.html",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Ore12",
-     "url": "https://www.ore12.net/livorno-sequestrati-25-chili-di-cocaina-nascosti-nel-container-di-banane/",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "gonews.it",
-     "url": "https://www.gonews.it/2026/12/09/cocaina-container-banane/",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Firenze Post",
-     "url": "https://www.firenzepost.it/2026/12/09/livorno-maxi-sequestro-di-cocaina-al-porto-25-chili-nascosti-in-un-carico-di-banane/",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Zazoom Social News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEwwVlRzZ0tuTmNXQjY0QnotSVdEbUJVWFR2YmxOYk0tTDNYbWNkbUJnVHpaSGNmcGlYbXBMbHppQ3pXZ244SGVpNWYxWVdSMFFwdlJTdTc2TjNMa2UxTWl2MXRQNkZwSXdIN2U0OFo3ZnFHLS14aHQ2T0F2QS1OOHd2bHBKVG1iSW03bG5ySjQwUnJZdXY4anRFNTlEeXBHMVMwNmwxZlhJM2U2T3hSRHA5UFYySTlMTVpmY2JYQnVaUDh3?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Versiliatoday",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWE1WdnNLdnRtVmlGUWgtOVNRTFVnazktY3lTT2RCdlF2X18xWHphRGlEQVN5MGtUVEtGS1pQckFBRklVNkJTYzBjUkU5WEhDdlZTc0h0TmQ2alZrdkdORXBtTFlTd3lWaVdFTjU2YnNtay1lTVhpR2V0dGlhLWprSmlic3p2WGMxc0tORkFGWElWd3M0M2RrSG9lZ2dPV1QyV2RlaGJXclh4SDlnaHQ1ZEVGNkpFZzhEQXVvVVpLNnQwYkRMNURZ?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Messaggero Marittimo",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1NYcXBBU1ZuSWFQZ0s3YU0wV09aVFN6TTFybnRXY0JsV1V0cFI0akRMRzFXWXRUNDhuRnlpWTVKeU5VakQ2RkQwMTU1WWItcC1zenJYZFlzX1RVM1NJVEpKYTlid29sQTQ1VEZqR0xrZGtaRkVxMzRTN3hGUHFpbURuY1NDU1ZWNmNKcw?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "GrNet.it",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYkREQzBOcFlKVkpkQzFFenE2V2JhUU9kMnEyNHBBZEt0YXNMUEpBbjJQVmMwMS1RcS0tV2VyY2ZkWlJjV1hlWnJKaUhtN3NTalM5YXFlUnoyZjZweTNxeGFTWFA1V0drNF9kSDNzNmN4dVFnWFVLclNVUXU1bVVnTHFXSVlJYklFcVIxemJDd0FKa095SWFXb3g0VFBKTzQ5?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "TGregione.it",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZEc4TUNYVFltWGpCTWd4cWgzQ1pwNllTUFJZU1V1QjQ4WlJTWDA2WS1ZNVVKb0xVa0lfWGlHVUJtTzZ0WkZLcWROYjZwdFhxRnV6dnA0LU1NWlh3Z0E4N2x6NkYtZjN6TnRibnY1RVd2eWxrNi13UkxrRHE3VHlJVkhacVJ4djJETWtBcU14QXZScWdvMDVjTHlLdzJJUFU4T2c?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Maremma News",
-     "url": "https://maremmanews.it/cronaca/2026-12-09/maxi-sequestro-di-cocaina-al-porto-oltre-25-chili-nascosti-in-un-container-di-banane",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Il Tirreno",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTzJsU1REVDBjSS1JOXRlRXIxNGJMaGtjTndFVll6X1lHbl9EQ3BLTkRveHhRYl9aMDFUdEFldTlWc0k1WjZzVTNVbmxvSDNHb2pSTU1PT0N6SEhSWUZ2WmFfQWdpMEtXdEdpMEVoTWxRYmt2UkVHWXh3ZDZQWTROTXNKNENLd0EzTGpRTC13b25idFYtOEs2YWxNZFRqaS1PbmI2LXR1SDFteFhKeWhIbEF0Q2VHcE8wTGllMkZYbUlrenpvcVVibWRPbkdJWEFRVDRUUUZzVjZPMU9DUWVzS1I5RWd5d294SUZsZXg5cXNjVURPVlVSaA?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Corriere Livornese",
-     "url": "https://corrierelivornese.it/livorno/cronaca/cocaina-nascosta-nel-carico-di-banane-proveniente-dallecuador-maxisequestro-al-porto-di-livorno/",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "ANSA",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQUZfYkJCOTE1bDV1SVp3dFU4WVNXWUhwMDROUVJlX3VJb1NLQnFWcmphMlN6MWhGc2pHZEJTQl9JbGl1QUdoRjdHamRObktvdXc4ZVczZEhnSEZfeEYwdGw3OGVjNWdDY1ZUdTJVQl82MmVIQzV1QnpqZXNUajdNV21zdlFoN2FuWUlqYnVXZ2c3bEs4WGxxUTVPUjJ1c1FzcXpLeUJGdDFLd1hCOFBVdW9PVXlUcldabUtvTmtkUEUzQ1ZxeE1JaDdDMkdiN0VzaEZjSUYxbm5WVWhyMDhlX29YUk9kaHFINlpSd9IB8gFBVV95cUxNdG5aSFpNbjFLaDhCWXc4RDEwTGVfUi1TZmlPUGdQc0Z3amxBLUtoeDJ0UDAtSGNoQThqVVRDTXRaQV9LbkdrdjhzSFRxSnMyeTBSQW0tbDVQbThCdm9GUzkwUGhoeTlpNVZSOFo5UFY0UWdCUW4wb0lCb1hoaEY2eFpsTjRkOUNVeU0ySFVLVVRnYVlTeTVvc0w5dVFibXg4bWNySmF3VTZVbkt1QkN0VW1BWnBJeUF0Z3ppeGJEYkNtbzdOMVBXTl8wX0Q1NWpRYnBfXzZXbUdZUW9lSEVBRHZxeWRDRWVkNGZVZ3ktZ1J0dw?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Italpress",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeE9zeTdYdlluQXlqUGxnN2Z2azdQcDVsa1NMTmZVY3g4ZzFldzJUVjNORHBKWXZyNXd2T0ZJd2pPeDJqTF9JR1JIdEpOOWllWkJTV2d3bk9SREl6ODctWDcxTHNPYkgxRkV3VVBsWnZnNU16UWs1RVJyek5nOTlNdldzdVFKMWpUaUoxeDRhOVFtQzZMSm9haEV4X1pPSUpaeUQxX09Cbw?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    },
-    {
-     "publisher": "Notiziario USPI",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjBwQnpENUNhLVFFLURuYm5xOFRaYzVsMXlWd2hRUFd0SkdFYThDUjl6anMxdElSOUtkT2JycWVXNGt6QVAtNElnOXBqRnl4MGlLRFBuX1EzY2hfVl85WElOR3ZqUHFkZ0RYYUp2UkpPY3kweWVqM1BQVU9NUXd4TS1NeWVWMTVYWmkyUXpQYzVxLVF2VVJ3Njh4Vm5Ea2l5ZFFhVS1zMjNGQXV5OVHSAa4BQVVfeXFMTnIwcEJ6RDVDYS1RRS1EbmJucThUWmM1bDF5VndoUVBXdEpHRWE4Q1I5empzMXRJUjlLZE9icnFlVzRrekFQLTRJZzlwakZ5eDBpS0RQbl9RM2NoX1ZfOVhJTkd2alBxZGdEWGFKdlJKT2N5MHllajNQUFVPTVF3eE0tTXllVjE1WFppMlF6UGM1cS1RdlVSdzY4eFZuRGtpeWRRYVUtczIzRkF1eTlR?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Pavia Uno TV",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUEZEMzBwUHZ2S2FmR0JGREp2RVhqSUNzczJWMW5pRTdqN1pXaEtseGdETXdFeWhvZGRpR1pWNDNpM0xlc3BZbHl2aEFMMHZqdEtodldKenh0OVgxNVFrOW1uSF9hQlJPT1d2ZV95X2o2X1BzRjIwTG1iRjM3MzE0MHpmN082azBPSEFKNFBpb2t5SnNkRUpybDYzS08xOTh1aVdHZE1fZw?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "vetrina tv",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcUpIZzVuN3BteUMwWVo1a1lRRXMyRlZhdnhFT0hXVHBQNTlzY1AxUlBCdVhkNXdxcFQtRmpiTVJwZ3ZyYlk4clU1dTdfS3g0aWNFT2lnbTRJdW5INnc1d3hNQV9aRjNoUUR6cXR1VjR5VXZaamhkWG00SWZyeDFDYWptTU5FZHFiclFUQWNET2kzWHVJSmtzSG90YWJuNDZyUmZSTUVB?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Radio Lombardia",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN1NCNmpBVFVOdzJqdGZsZ0tubllRWS1FTDhWVUNrWWhQZWV2aldqVXJVUWVsMGtza0lHclAxYVZncG5ROHZIUENQamhJWlZpcWZlaUN5VmwxRUtYS3ZyaXpXZnk3V05lbnhCOWNQXzNaWXRlb1BveHVidGdIZE9VejVTLXp2MXNDN0ZvRlU3UXE1ZDE3UlpOcjM1TXFkVl9sWFNiaHJKR0U0Nk8tVmtjOXM5a2ZPMW1FZFZJ?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "TuttOggi",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPemtIaHZtMnJNd1dBUFB6T0taOFNYSXNicTVuR09XVU9kaE02WXozaDZWWUJnNkNNNXlqQ29VMjVIZ1RWemhaWmpWeE9XTUo4cE10eFUxNmlUaTJvRVo1aWh0bTcyVERFS1JDWXJXcmN4c0o1dU84OG80TV94cmNndzJzcmVtSVBwSTBqV0s1MUR3eWhyS1FZaUNENm5abWx5bl9Gd0dzR0RoS1BD?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Padovanews",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc2NHREdBV2tJYzl2Qk5HUUUyd3ZrRHBOSWxtRDZqdnpuQ2xQTlZLQlJJbmRsRlpLZXQwN3NVVWRFVEpCVmtrUzBUaVUtdkEwN3BLQnJvckdyalgxTmo0VUtBbVQ4RGNud2Y1c3NNaUxrQU9aamNvUU5ZWjFPS3ZmQXRzYTFLZ2hmQjB4ZFVtZ1A2WmhhakpQc1Q3MTNzX0FkNzdBMmJLRjEyQXJfQzVpXzVuWHMyZw?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "VTrend",
-     "url": "https://vtrend.it/maxi-sequestro-di-cocaina-nel-porto-25-chili-nascosti-tra-le-banane/",
-     "date": "2026-12-10",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "it"
-    },
-    {
-     "publisher": "Il Telegrafo di Livorno",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONzNFU2hIWE81VXY3QUNmd1c5SkxaalI4alFBOW5sNjQ1elFxTDRGSDJmWUZjVzhGTTVqdFBvNVpJOTMzY0lPQVhhZmlYcjBJLXdXY2E3SlJ2Q3dhQzdyM3RLc016RmpnT3hDWVllNVlqekVoQ2dfTFROUEtLVmVNaEt3Zzh6OFU?oc=5",
-     "date": "2026-12-10",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "Not reported"
-    }
-   ],
-   "type": "News report",
-   "language": "it",
-   "supporting": 21,
-   "independent": 1,
-   "relationship": "1 independent source; 21 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened, outcome"
-  ],
-  "last_updated": "2026-12-10",
-  "related": [
-   "BWO-2026-7741",
-   "BWO-2026-7364"
-  ]
- },
- {
   "title": "Man extradited from New York to face 30 felony counts in DeSoto County",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlhBU2EzeVdlXzlGMWw3RnoyM20xUE4wZ2Y1bGl5Rmw1UmZTcHBrelNGQjhLYVZ4Nm5aNHVnOVlMZ1dJMnlKSDd2aU1NVFBsUnZKVmliaW1HNzUycnc1ME1IM1RsMWl4V3A3cHdnbHdoaUluaWhDRzQ1eGdsbkF5UE9FOFhpRUkyZFpFMWtvdjZQaTFfM3pGbEI4SmpmZ0XSAbMBQVVfeXFMUDZvUTMzTl9kSTNJZEh0NlQ5ZHNUbngyZkk3ZVJVMGUtWFZsZzZDUjF0Qk5sd2hPaTNGRzVLdzBxOTZGcUJZekFtTmlJeENRMUNVWWNKYVVUYUJ6UVl2MFkwTVVLSlpuZmdlbV9sWW9aclJYZ0tyamN3enVNSTdzcmR5UUEybTRVM3dPcm9nSklocm9hLUZ0MWtvVTktNnRJX0VFMTNJMDFlMkxuTnotczFVUWM?oc=5",
@@ -51979,14 +50896,6 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: China; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cash",
-   "Wildlife"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -52009,7 +50918,15 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-10",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cash",
+   "Wildlife"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Tax Debt in Ukraine: What Can Lead to Account Blocking and Travel Bans Abroad",
@@ -61193,6 +60110,7 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
+   "Border security",
    "Cargo operations",
    "Drug trafficking"
   ],
@@ -61202,7 +60120,9 @@
   ],
   "action": true,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "Ecuador"
+  ],
   "airports": [],
   "origin": "",
   "destination": "",
@@ -61402,9 +60322,11 @@
   ],
   "primary_category": "Drug trafficking",
   "tags": [
+   "Border security",
    "Cargo operations"
   ],
   "groups": [
+   "Border Integrity",
    "Seizures & Contraband"
   ],
   "published": "2026-12-09",
@@ -61501,6 +60423,27 @@
       ""
      ]
     ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "Livorno (ITLIV)"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      ""
+     ]
+    ]
    ]
   ],
   "nationality": [],
@@ -61560,11 +60503,14 @@
    "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
-   "Not stated in the report: when it happened, where it happened"
+   "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-10",
-  "related": [],
+  "related": [
+   "BWO-2026-1434"
+  ],
   "review_seizure": {},
+  "lead": "Prosegue senza sosta la lotta al narcotraffico da parte del personale dell’Agenzia delle Dogane e dei Monopoli (ADM) e della Guardia di Finanza che hanno condotto nel porto di Livorno un’altra importante operazione antidroga conclusasi con il sequestro di…",
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -62357,13 +61303,17 @@
   "id": "0098a6951391",
   "first_seen": "2026-12-10",
   "other_sources": [
+   "ANSA",
    "Agenzia stampa Mobilità",
    "Corriere Livornese",
    "Firenze Post",
+   "GrNet.it",
+   "Il Telegrafo di Livorno",
    "Il Tirreno",
    "Italpress",
    "La Nazione",
    "Maremma News",
+   "Messaggero Marittimo",
    "Notiziario USPI",
    "Ore12",
    "Padovanews",
@@ -62374,6 +61324,7 @@
    "Telegranducato di Toscana",
    "ToscanaMediaNews.it",
    "TuttOggi",
+   "VTrend",
    "Versiliatoday",
    "Zazoom Social News",
    "blueconomy.com",
@@ -62701,8 +61652,25 @@
    "BWO-2026-7598",
    "BWO-2026-7695",
    "BWO-2026-7699",
+   "BWO-2026-7710",
    "BWO-2026-7719",
-   "BWO-2026-7743"
+   "BWO-2026-7734",
+   "BWO-2026-7741",
+   "BWO-2026-7743",
+   "BWO-2026-7751",
+   "BWO-2026-7753",
+   "BWO-2026-7759",
+   "BWO-2026-7767",
+   "BWO-2026-7773",
+   "BWO-2026-7780",
+   "BWO-2026-7783",
+   "BWO-2026-7789",
+   "BWO-2026-7790",
+   "BWO-2026-7792",
+   "BWO-2026-7795",
+   "BWO-2026-7799",
+   "BWO-2026-7838",
+   "BWO-2026-7860"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -63068,10 +62036,7 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-10",
-  "related": [
-   "BWO-2026-7741",
-   "BWO-2026-7710"
-  ],
+  "related": [],
   "review_seizure": {},
   "insider_roles": [],
   "substances": [
@@ -97807,353 +96772,6 @@
   "review_seizure": {}
  },
  {
-  "title": "Philippine tour groups to be eligible for visa-free entry to South Korea in 2027 — report",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNThBMUVwWjFUVzNoZ2dOR2p4eV95SFFSRFQzX1pSMUNkSldNSk1zUnMzTGw3VFBDamtibUh1MVl4ZURwZmxya3FyLW1jb2YtcG1XWl9ISUM5RzNSbzN0ME81U2NLVVp0Z3VwZVVvUThrRzJucFhKSUYycFpOajMzNUl6dVg3czlLUEFuV0o1eUVzNXFCZjE1cjFNVlZXZWxNSHBUYkpvRU1XR2dqbkFzTFdtQkZSclRzcXJaLVh4ckNBUkdkN09ZZmdYekxUdTRvSVZwa1k2ajJuR0xBREUtSVdFOUtWUdIB6wFBVV95cUxOZi1TSE9iQXNEYUpUVW85ZUVXa25UX3lvN2MwM09kNUNuNExhX2NnSVNvUGpWYXZvRkRDVHZyZEFRaFBzc0xiTUlnTTBDb1VBWFI2TXhhUmhNT29qNFBSeFgtVzB6dmVYWUozbW44TEdabHZ1TXdPeFlRb3Q3YktnaUhRY1A1dTZmUmNwTy1YcnFNemZuUXl2djJaWTk0YURLaXdWUjVvTjZlWUlncDJzdW42T2htMWpCbXgyY05lTW1aT3YybUZ2WG84SlFpbkNncGlETTU4ZkptdkF1Q2ZjRV9Oa3Z1WF90NXRV?oc=5",
-  "date": "2026-12-08",
-  "source": "GMA Network",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Update",
-  "categories": [
-   "Visa and entry policy"
-  ],
-  "matched_words": [
-   "visa-free"
-  ],
-  "action": false,
-  "document_types": [
-   "Visa"
-  ],
-  "countries": [
-   "South Korea"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "South Korea",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "3d6b26df6af9",
-  "first_seen": "2026-12-10",
-  "other_sources": [
-   "BusinessMirror",
-   "Gulf News"
-  ],
-  "sources": [
-   {
-    "publisher": "GMA Network",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNThBMUVwWjFUVzNoZ2dOR2p4eV95SFFSRFQzX1pSMUNkSldNSk1zUnMzTGw3VFBDamtibUh1MVl4ZURwZmxya3FyLW1jb2YtcG1XWl9ISUM5RzNSbzN0ME81U2NLVVp0Z3VwZVVvUThrRzJucFhKSUYycFpOajMzNUl6dVg3czlLUEFuV0o1eUVzNXFCZjE1cjFNVlZXZWxNSHBUYkpvRU1XR2dqbkFzTFdtQkZSclRzcXJaLVh4ckNBUkdkN09ZZmdYekxUdTRvSVZwa1k2ajJuR0xBREUtSVdFOUtWUdIB6wFBVV95cUxOZi1TSE9iQXNEYUpUVW85ZUVXa25UX3lvN2MwM09kNUNuNExhX2NnSVNvUGpWYXZvRkRDVHZyZEFRaFBzc0xiTUlnTTBDb1VBWFI2TXhhUmhNT29qNFBSeFgtVzB6dmVYWUozbW44TEdabHZ1TXdPeFlRb3Q3YktnaUhRY1A1dTZmUmNwTy1YcnFNemZuUXl2djJaWTk0YURLaXdWUjVvTjZlWUlncDJzdW42T2htMWpCbXgyY05lTW1aT3YybUZ2WG84SlFpbkNncGlETTU4ZkptdkF1Q2ZjRV9Oa3Z1WF90NXRV?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "publisher": "BusinessMirror",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTBIVmtZS0ozQlJPOTQ1ZTZJcGJMTlNQUkpiVjNjSVJ4RmtQRWxpR2dMVWVycDE4UU9mZ0JlbWxGT0syNzRsUkw4S1gzdnZxQzlGVnVjbWQ0UlJ2TjVSQlhnbVN4dU1Ud0N0M0psVU9LbmpqR0RadVV3d0FubktxREVBZmNjRHd3YmlMQVdqNGE3ODBOMU1yRUs2UTFIRm1vdXpkNFh3Vm1kdUJXc1N6a190YThjZjFVVXlwa1NfRUxYNWd2dFFBT0t3?oc=5",
-    "date": "2026-12-08"
-   },
-   {
-    "publisher": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2puYmEyUkRWbnZhUGtDX0NTb0lpMHNfaWQyMnIxOE1ram1LSTM2YzhLblVlX0VpLVZNRnZ2NlVnU0dGU1RoSm5pSFpqNXNWTmxmblY4cFJZNlFWV0Z4NFZKSGhnOFJ0Q0Z6dHRlZy1sOFFNQ2I0WUlOakdWTmp2eHc4NjNXeEVTbjltZnhaS2xQd1FCYTVPUTRpek9xd2luYUhJRnI5dFEzdE5VTHpkUTQ0S0RQU2pjN1hWM0hnRnktVUZtNzlJ0gHaAUFVX3lxTFAyTEM0cG1fWlVaZ1NJVDNaZUpTdFdmcVZ6NnpWSWk1Y2FLSWRjUkE3cGEzQ2I5YzZLTDdPV05GZG1Dc09GWWRBMXpxaEh4MUhxRHItTWtiZDF5eWI2T3FSa2xuQ2d5dGF3ZERDR0ZBTVFJbGlWUGNRQXhTV0xZSjZDdkxOOXpkZk1SQ2ZXWHlEQ1BTTTNvTi1sNXh3ZDR0aWstTElJQUhoZUQ0c3UtUzZRMkIwUXFvWjU4am1xOEh6akJOR3pzVGdJVWNGanhNVTV1SEpEWWNwUWlB?oc=5",
-    "date": "2026-12-09"
-   }
-  ],
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-10",
-   "event_date": "2026-12-07",
-   "event_date_quality": "approximate",
-   "read": true,
-   "kind": "Update",
-   "lead": "Online visa applications and exemptions aim to attract millions of tourists by 2027. Planning a trip to South Korea in 2027?",
-   "categories": [
-    "Border technology",
-    "Visa and entry policy"
-   ],
-   "countries": [
-    "South Korea"
-   ],
-   "airports": [],
-   "document_types": [
-    "Passport",
-    "Visa"
-   ],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "Cambodia",
-   "destination": "South Korea",
-   "terms": [
-    "airport",
-    "airports",
-    "e-visa",
-    "eta applications",
-    "online visa"
-   ],
-   "agencies": [],
-   "outcome": "",
-   "transport": "Air passenger",
-   "location": {
-    "cities": [],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Online visa applications and exemptions aim to attract millions of tourists by 2027. Planning a trip to South Korea in 2027? Getting there could become easier, with the government announcing plans for online visa applications, expanded visa exemptions and faster airport entry procedures. The measures were unveiled on Monday, at the 12th National Tourism Strategy Meeting at Incheon International Airport, chaired by President Lee Jae-myung.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Policy update",
-     [
-      [
-       "Issuing authority",
-       "European Union; President"
-      ],
-      [
-       "Affected travellers / documents",
-       "visitors from asian markets"
-      ],
-      [
-       "Announcement date (publication)",
-       "2026-12-09"
-      ],
-      [
-       "Effective date",
-       "68 Countries (as stated)"
-      ],
-      [
-       "Exceptions",
-       "eligible travellers from"
-      ],
-      [
-       "Status",
-       "Proposed / planned"
-      ],
-      [
-       "Official guidance link",
-       "https://travel-europe.europa.eu/"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [
-    "United Kingdom"
-   ],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     ""
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     "Cambodia"
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "South Korea"
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-7649",
-  "merged_ids": [
-   "BWO-2026-7652",
-   "BWO-2026-7715"
-  ],
-  "primary_category": "Visa and entry policy",
-  "tags": [],
-  "groups": [
-   "Policy & Systems"
-  ],
-  "published": "2026-12-08",
-  "event_date": "2026-12-07",
-  "event_date_quality": "approximate",
-  "location": {
-   "cities": [],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Air passenger",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Online visa applications and exemptions aim to attract millions of tourists by 2027. Planning a trip to South Korea in 2027? Getting there could become easier, with the government announcing plans for online visa applications, expanded visa exemptions and faster airport entry procedures. The measures were unveiled on Monday, at the 12th National Tourism Strategy Meeting at Incheon International Airport, chaired by President Lee Jae-myung.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      "European Union; President"
-     ],
-     [
-      "Affected travellers / documents",
-      "visitors from asian markets"
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-12-09"
-     ],
-     [
-      "Effective date",
-      "68 Countries (as stated)"
-     ],
-     [
-      "Exceptions",
-      "eligible travellers from"
-     ],
-     [
-      "Status",
-      "Proposed / planned"
-     ],
-     [
-      "Official guidance link",
-      "https://travel-europe.europa.eu/"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "United Kingdom"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-10"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "South Korea",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Partial",
-   "basis": "Explicitly stated in article",
-   "text": "Destination: South Korea; origin not reported"
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "GMA Network",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNThBMUVwWjFUVzNoZ2dOR2p4eV95SFFSRFQzX1pSMUNkSldNSk1zUnMzTGw3VFBDamtibUh1MVl4ZURwZmxya3FyLW1jb2YtcG1XWl9ISUM5RzNSbzN0ME81U2NLVVp0Z3VwZVVvUThrRzJucFhKSUYycFpOajMzNUl6dVg3czlLUEFuV0o1eUVzNXFCZjE1cjFNVlZXZWxNSHBUYkpvRU1XR2dqbkFzTFdtQkZSclRzcXJaLVh4ckNBUkdkN09ZZmdYekxUdTRvSVZwa1k2ajJuR0xBREUtSVdFOUtWUdIB6wFBVV95cUxOZi1TSE9iQXNEYUpUVW85ZUVXa25UX3lvN2MwM09kNUNuNExhX2NnSVNvUGpWYXZvRkRDVHZyZEFRaFBzc0xiTUlnTTBDb1VBWFI2TXhhUmhNT29qNFBSeFgtVzB6dmVYWUozbW44TEdabHZ1TXdPeFlRb3Q3YktnaUhRY1A1dTZmUmNwTy1YcnFNemZuUXl2djJaWTk0YURLaXdWUjVvTjZlWUlncDJzdW42T2htMWpCbXgyY05lTW1aT3YybUZ2WG84SlFpbkNncGlETTU4ZkptdkF1Q2ZjRV9Oa3Z1WF90NXRV?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "BusinessMirror",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTBIVmtZS0ozQlJPOTQ1ZTZJcGJMTlNQUkpiVjNjSVJ4RmtQRWxpR2dMVWVycDE4UU9mZ0JlbWxGT0syNzRsUkw4S1gzdnZxQzlGVnVjbWQ0UlJ2TjVSQlhnbVN4dU1Ud0N0M0psVU9LbmpqR0RadVV3d0FubktxREVBZmNjRHd3YmlMQVdqNGE3ODBOMU1yRUs2UTFIRm1vdXpkNFh3Vm1kdUJXc1N6a190YThjZjFVVXlwa1NfRUxYNWd2dFFBT0t3?oc=5",
-     "date": "2026-12-08",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Gulf News",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2puYmEyUkRWbnZhUGtDX0NTb0lpMHNfaWQyMnIxOE1ram1LSTM2YzhLblVlX0VpLVZNRnZ2NlVnU0dGU1RoSm5pSFpqNXNWTmxmblY4cFJZNlFWV0Z4NFZKSGhnOFJ0Q0Z6dHRlZy1sOFFNQ2I0WUlOakdWTmp2eHc4NjNXeEVTbjltZnhaS2xQd1FCYTVPUTRpek9xd2luYUhJRnI5dFEzdE5VTHpkUTQ0S0RQU2pjN1hWM0hnRnktVUZtNzlJ0gHaAUFVX3lxTFAyTEM0cG1fWlVaZ1NJVDNaZUpTdFdmcVZ6NnpWSWk1Y2FLSWRjUkE3cGEzQ2I5YzZLTDdPV05GZG1Dc09GWWRBMXpxaEh4MUhxRHItTWtiZDF5eWI2T3FSa2xuQ2d5dGF3ZERDR0ZBTVFJbGlWUGNRQXhTV0xZSjZDdkxOOXpkZk1SQ2ZXWHlEQ1BTTTNvTi1sNXh3ZDR0aWstTElJQUhoZUQ0c3UtUzZRMkIwUXFvWjU4am1xOEh6akJOR3pzVGdJVWNGanhNVTV1SEpEWWNwUWlB?oc=5",
-     "date": "2026-12-09",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 2,
-   "independent": 1,
-   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-10",
-  "related": [
-   "BWO-2026-3989",
-   "BWO-2026-7496",
-   "BWO-2026-6820"
-  ]
- },
- {
   "title": "Rapport waarschuwt voor toename mensenhandel via TikTok en WhatsApp",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmNpTUtsQUd4VHd5NlYwWS15Q3E5QTMwa3B3d3paNW1uV1JNR3gyMVBFbGFEdkZmaEhBTDROaXZ4OEdtd3JITnVXT3RWOTl1UU1NVzdKRENHR0ZMVkdNMXB2cmZWNUVNWVh6ZjV4blVQQ2N0S3hKUWJETFYwalpFeXBZOVFuYW1zS2xCcklLZEdvTndTVW5BbzNaVXUxeVhyMUJRcmJHMjM1MmFTczRSUzJQSEwzMy1OSkttbWpsbWhqNEpGSWhyZGlvZXZpMXNw?oc=5",
@@ -119428,12 +118046,6 @@
     "field": "countries",
     "from": [
      "Ecuador",
-     "Colombia",
-     "Turkey",
-     "Netherlands",
-     "Portugal",
-     "Spain",
-     "Italy",
      "Dominican Republic"
     ],
     "to": [
@@ -140876,14 +139488,14 @@
    },
    {
     "field": "origin",
-    "from": "Mexico",
+    "from": "Not reported",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "United States",
+    "from": "Mexico",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -149471,7 +148083,6 @@
   "last_updated": "2026-12-08",
   "related": [
    "BWO-2026-6646",
-   "BWO-2026-7649",
    "BWO-2026-3989"
   ],
   "seizure_background": false,
@@ -153658,7 +152269,10 @@
    "BWO-2026-7356",
    "BWO-2026-7419",
    "BWO-2026-7532",
-   "BWO-2026-7555"
+   "BWO-2026-7555",
+   "BWO-2026-7649",
+   "BWO-2026-7652",
+   "BWO-2026-7715"
   ],
   "review_seizure": {}
  },
@@ -406397,10 +405011,10 @@
   ],
   "summary_text": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday. The JCF said that its Firearms and Narcotics Investigation Division (FNID) carried out the arrests as part of intensified efforts to protect Jamaica’s borders and enforce immigration laws.",
   "caribbean_connection": [
-   "Destination (Jamaica)"
+   "Occurred in or named: Jamaica"
   ],
   "jamaica_connection": [
-   "Journey bound for Jamaica"
+   "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
   "specialist": [],
   "nationality": [
@@ -406427,7 +405041,6 @@
      "Drug trafficking",
      "Firearms and ammunition",
      "Immigration enforcement",
-     "Irregular migration",
      "Visa and entry policy"
     ],
     "to": [
@@ -406439,7 +405052,7 @@
    },
    {
     "field": "destination",
-    "from": "Jamaica",
+    "from": "Not reported",
     "to": "Jamaica",
     "by": "Tiffany",
     "date": "2026-12-10"
@@ -423916,9 +422529,9 @@
   ],
   "last_updated": "2026-12-04",
   "related": [
-   "BWO-2026-7649",
    "BWO-2026-6820",
-   "BWO-2026-7496"
+   "BWO-2026-7496",
+   "BWO-2026-7654"
   ],
   "merged_ids": [
    "BWO-2026-5534",
@@ -440288,9 +438901,7 @@
    "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
-  "related": [
-   "BWO-2026-1523"
-  ],
+  "related": [],
   "seizure_background": false,
   "review_seizure": {}
  },
@@ -830588,10 +829199,10 @@
   },
   "lead": "KINGSTON, Jamaica – Jamaica and the United States have signed a Customs Mutual Assistance Agreement (CMAA) to deepen security cooperation and border protection.",
   "event_id": "BWO-2026-1523",
-  "primary_category": "Drug trafficking",
+  "primary_category": "Border security",
   "tags": [
-   "Border security",
    "Cargo operations",
+   "Drug trafficking",
    "Firearms and ammunition"
   ],
   "groups": [
@@ -830634,9 +829245,7 @@
   ],
   "review_status": "Corrected",
   "last_updated": "2026-12-10",
-  "related": [
-   "BWO-2026-4065"
-  ],
+  "related": [],
   "specialist": [
    [
     "Border integrity",
@@ -830683,6 +829292,13 @@
     "field": "kind",
     "from": "Incident",
     "to": "Update",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "primary_category",
+    "from": "Drug trafficking",
+    "to": "Border security",
     "by": "Tiffany",
     "date": "2026-12-10"
    }
@@ -1056632,7 +1055248,7 @@
    "ports": [],
    "crossings": []
   },
-  "transport_mode": "Postal / courier",
+  "transport_mode": "",
   "outcome": "Charged",
   "agencies": [],
   "summary_text": "A Jamaican woman living in Panama has been extradited to the United States, where she is facing charges in connection with an alleged lottery scam that targeted victims, including an elderly Pennsylvania resident. Campbell, 29, was extradited from Panama last week, according to a statement by the United States Attorney’s Office for the Middle District of Pennsylvania. Campbell and 38-year-old Jeremie L.",
@@ -1056654,8 +1055270,8 @@
     "date": "2026-11-03"
    }
   ],
-  "review_status": "Awaiting review",
-  "last_updated": "2026-12-01",
+  "review_status": "Corrected",
+  "last_updated": "2026-12-10",
   "related": [],
   "specialist": [
    [
@@ -1056700,9 +1055316,16 @@
     "to": "facts taken from the full article",
     "by": "automatic",
     "date": "2026-12-01"
+   },
+   {
+    "field": "transport_mode",
+    "from": "Postal / courier",
+    "to": "",
+    "by": "Tiffany",
+    "date": "2026-12-10"
    }
   ],
-  "review_uncertainty": "",
+  "review_uncertainty": "The 5 people are the alleged victims, not suspects. Allegations only",
   "source_panel": {
    "sources": [
     {
@@ -1056728,14 +1055351,19 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [],
+  "uncertainty": [
+   "The 5 people are the alleged victims, not suspects. Allegations only"
+  ],
   "alerted": true,
   "merged_ids": [
    "BWO-2026-0427"
   ],
   "outcome_note": "",
   "seizure_background": false,
-  "review_seizure": {}
+  "review_seizure": {},
+  "review_note": "Jamaican woman living in Panama extradited to the US (Middle District of Pennsylvania) over a Publishers Clearing House lottery scam; co-defendant arrested in Las Vegas in Dec 2025",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10"
  },
  {
   "title": "US Virgin Islands Lobbies on Visa Waiver Act With Winston Taylor",
