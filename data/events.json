@@ -829271,9 +829271,8 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
-   "Border security",
-   "Cargo operations",
-   "Drug trafficking"
+   "Drug trafficking",
+   "Border security"
   ],
   "matched_words": [
    "cocaine"
@@ -829286,8 +829285,8 @@
    "United States"
   ],
   "airports": [],
-  "origin": "Jamaica",
-  "destination": "United States",
+  "origin": "",
+  "destination": "",
   "documents_count": 0,
   "people_count": 0,
   "weight_kg": 1100.0,
@@ -829295,7 +829294,7 @@
   "first_seen": "2026-11-26",
   "other_sources": [],
   "score": 45,
-  "level": "High",
+  "level": "Medium",
   "reasons": [
    "Organised network or ring (+15: networks)",
    "Transit or onward route (+10: transit)",
@@ -829486,8 +829485,7 @@
   "event_id": "BWO-2026-1428",
   "primary_category": "Drug trafficking",
   "tags": [
-   "Border security",
-   "Cargo operations"
+   "Border security"
   ],
   "groups": [
    "Border Integrity",
@@ -829504,7 +829502,7 @@
    "ports": [],
    "crossings": []
   },
-  "transport_mode": "Mixed: Maritime cargo, Small vessel, Air passenger",
+  "transport_mode": "Small vessel",
   "outcome": "Arrested",
   "agencies": [
    "Coast Guard"
@@ -829523,8 +829521,8 @@
     "date": "2026-11-19"
    }
   ],
-  "review_status": "Awaiting review",
-  "last_updated": "2026-12-01",
+  "review_status": "Corrected",
+  "last_updated": "2026-12-10",
   "related": [
    "BWO-2026-1456"
   ],
@@ -829574,7 +829572,7 @@
      ],
      [
       "Origin",
-      "Jamaica"
+      ""
      ],
      [
       "Transit",
@@ -829582,7 +829580,7 @@
      ],
      [
       "Destination",
-      "United States"
+      ""
      ],
      [
       "Seizing agency",
@@ -829633,14 +829631,14 @@
    "Jamaica"
   ],
   "journey": {
-   "origin": "Jamaica",
+   "origin": "",
    "transit": [],
-   "destination": "United States",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Complete",
-   "basis": "Explicitly stated in article",
-   "text": "Jamaica → United States"
+   "destination": "",
+   "interception": "Jamaica",
+   "interception_country": "Jamaica",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
   },
   "corrections": [
    {
@@ -829649,9 +829647,58 @@
     "to": "facts taken from the full article",
     "by": "automatic",
     "date": "2026-12-01"
+   },
+   {
+    "field": "categories",
+    "from": [
+     "Border security",
+     "Cargo operations",
+     "Drug trafficking"
+    ],
+    "to": [
+     "Drug trafficking",
+     "Border security"
+    ],
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "origin",
+    "from": "Jamaica",
+    "to": "",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "destination",
+    "from": "United States",
+    "to": "",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "interception",
+    "from": "Not reported",
+    "to": "Jamaica",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "transport_mode",
+    "from": "Mixed: Maritime cargo, Small vessel, Air passenger",
+    "to": "Small vessel",
+    "by": "Tiffany",
+    "date": "2026-12-10"
+   },
+   {
+    "field": "level",
+    "from": "High",
+    "to": "Medium",
+    "by": "Tiffany",
+    "date": "2026-12-10"
    }
   ],
-  "review_uncertainty": "",
+  "review_uncertainty": "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article",
   "source_panel": {
    "sources": [
     {
@@ -829669,11 +829716,17 @@
    "independent": 1,
    "relationship": "Single source"
   },
-  "uncertainty": [],
+  "uncertainty": [
+   "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
+  ],
   "alerted": true,
   "outcome_note": "",
   "seizure_background": false,
   "review_seizure": {},
+  "review_note": "US Coast Guard stopped a 35-ft go-fast about 110 miles south-east of Portland Cottage, Jamaica on 4 Nov; about 2,425 lb of cocaine in 40 bales; two St Kitts and Nevis nationals and one Jamaican detained; offloaded at Miami Beach",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
+  "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -842057,8 +842110,8 @@
     "date": "2026-11-19"
    }
   ],
-  "review_status": "Automatically collected",
-  "last_updated": "2026-11-28",
+  "review_status": "Excluded",
+  "last_updated": "2026-12-10",
   "related": [
    "BWO-2026-0462"
   ],
@@ -842386,6 +842439,9 @@
   "lead": "More than $18 million worth of illegal narcotics was brought ashore in South Florida this week following a major maritime drug bust in the Caribbean. Coast Guard, crews offloaded the massive haul at Base Miami Beach on Tuesday.",
   "seizure_background": false,
   "review_seizure": {},
+  "review_note": "Duplicate of BWO-2026-1428 (same $18M cocaine interdiction off Jamaica, offloaded at Miami Beach)",
+  "review_by": "Tiffany",
+  "review_date": "2026-12-10",
   "insider_roles": [],
   "substances": [
    "Cocaine"
