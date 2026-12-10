@@ -160,3 +160,12 @@ reviews:
     note: Jamaica and the US signed a Customs Mutual Assistance Agreement. An agreement, not an incident, so not ranked
     corrections:
       kind: Update
+      primary_category: Border security
+  BWO-2026-0418:
+    status: corrected
+    by: Tiffany
+    date: 2026-12-10
+    note: Jamaican woman living in Panama extradited to the US (Middle District of Pennsylvania) over a Publishers Clearing House lottery scam; co-defendant arrested in Las Vegas in Dec 2025
+    corrections:
+      transport_mode: ""
+    uncertainty: The 5 people are the alleged victims, not suspects. Allegations only
