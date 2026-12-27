@@ -256,7 +256,7 @@ permanganate and 4-ANPP / ANPP. "50 kg of fentanyl precursors" counts as precurs
 
 ## 7. Review priority (the score)
 
-> **Review priority = what to read first. It never means a person, country or region is risky.** The site says this under the filter bar, in "About the data" and in every "Why this score".
+> **Review priority = what to read first. It never means a person, country or region is risky.** The site says this on the "How to read this site" page, in "About the data" and in every "Why this score".
 
 On the site this is called **Review priority** (it was "High-risk" before). It tells a reviewer what to look at first;
 it is not a judgement about any person or country. Only **incidents** are scored, from 0 to 100. **High** means 40 points or more, and **Medium** means 20 or more.
@@ -722,3 +722,4 @@ Privacy rules are in `watch/privacy.py`.
 | 2026-11-28 | **Phone view:** compact side menu with Tools & settings, slimmer search, filters folded behind More filters and no longer pinned, story lists as a bottom sheet, and taller charts so legends fit. |
 | 2026-11-29 | New **Checks** tab: a click-to-open chart of where to look next (travel documents, visas, flights, people and companies, trafficking signs), drawn from one text file, `watch/tools/checks.md`, that can be edited on GitHub with one line per source. |
 | 2026-11-30 | The collection now also runs about 12:45 Jamaica time (back-up 14:45). It updates the site only; new alerts it finds go into the next morning's draft email. |
+| 2026-12-27 | The notice at the top of the dashboard is now one short line. The full explanation is on the **How to read this site** page, which also gained the two points it was missing: click a map bubble to see its stories, and a priority flag is not evidence. |
