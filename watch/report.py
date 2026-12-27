@@ -8,7 +8,7 @@ import os
 from .extract import GROUPS
 from .places import CENTROIDS, COUNTRIES
 from .record import NR, port_label
-from . import languages
+from . import arrivals, languages
 from . import bulletin_charts as bc
 from .ports import PORTS as PORT_LIST
 
@@ -190,6 +190,7 @@ def write_dashboard(out_dir, events, summary, cfg, new_today, demo=False):
         "report_days": (cfg.get("run") or {}).get("report_days", 180),
         "home": site.get("home_country", ""), "region": site.get("region_name", "Region"),
         "method": _method(cfg),
+        "arrivals": arrivals.load(os.path.join(os.path.dirname(HERE), "arrivals.yaml")),
         "region_countries": site.get("region_countries", []),
         "all_countries": sorted(COUNTRIES),
         "centroids": {c: CENTROIDS[c] for c in {c for e in events for c in e.get("countries", []) + e.get("nationality", [])

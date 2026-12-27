@@ -401,6 +401,7 @@ sits at the top and scrolls sideways.
 | **Overview** | A short summary. It opens on the Caribbean. It shows key numbers (reports collected, reviewed by a person, review priority high, Caribbean, Jamaica, updates, largest seizure total), a "Sections at a glance" panel, the map (it shows where countries are named in the news read, not how much happens there; quiet areas may be ones the site cannot read, see Language coverage), the priority feed, activity over time and the latest developments. Detailed charts are inside each section. |
 | **Passports & Documents** | Document & Identity Fraud group |
 | **Immigration & Irregular Movement** | Migration & Facilitation group: irregular movements, smuggling, enforcement, deportations |
+| **Arrivals in Jamaica** | Irregular arrivals in Jamaica and returns: figures for the year, a sourced timeline and the matching daily reports (section 10e) |
 | **Human Trafficking** | Human trafficking only (kept separate from smuggling) |
 | **Citizenship & Residence** | Citizenship policy, citizenship by investment, application fraud |
 | **Border Security** | Border Integrity group: watch lists and INTERPOL, aviation security, stowaways, corruption, terrorism |
@@ -422,7 +423,7 @@ smuggling ring appears in both Passports & Documents and Immigration.
 - **🔗 Copy link** copies a link straight to the section, for example `…/border-watch-osint/#seizures`. Bookmark it or
   send it to the team.
 
-**Section links:** `#overview`, `#documents`, `#migration`, `#trafficking`, `#citizenship`, `#border`, `#seizures`,
+**Section links:** `#overview`, `#documents`, `#migration`, `#arrivals`, `#trafficking`, `#citizenship`, `#border`, `#seizures`,
 `#policy`, `#official`. A link ending in an Event ID (for example `#BWO-2026-0123`) still opens that report.
 
 **Everywhere on the site:**
@@ -523,6 +524,22 @@ movement, trafficking, visa and entry rules, and border integrity.
 
 **Print / save as PDF** gives a clean printout of 2 to 3 pages: the menus are left out. The weekly email uses the
 same page (section 2b).
+
+## 10e. Arrivals in Jamaica
+
+Two parts, kept apart on purpose:
+
+1. **The figures and the timeline** are written by hand from published articles and live in `arrivals.yaml`. They do **not** update themselves.
+   To add a landing, court case or return, open the file on GitHub, click the pencil, copy a block, change it and
+   commit, then run **publish**. Change `checked:` to the day you looked. Every entry needs a public link. Never add a
+   name, or anything learned at work.
+2. **All reports** below them fills itself every day. `watch/arrivals.py` picks a report when it names people by
+   nationality, uses words about irregular arrival, stay or return, and is about Jamaica (the country, a Jamaican place,
+   or a Jamaican publisher). The places and publishers are in `config.yaml` (`home_landing_places`, `home_publishers`).
+
+The rule is the same for every nationality, and nationality never adds review-priority points. Before 27 December 2026
+headlines such as "28 Haitians in custody after arrival in Portland" were skipped, because they contain no word such as
+"migrant". Reports skipped before that date are not in the report list; the timeline covers the main ones.
 
 ## 11. Email: Monday bulletin and alerts
 
@@ -634,6 +651,7 @@ Privacy rules are in `watch/privacy.py`.
 |---|---|
 | `config.yaml` | All settings |
 | `reviews.yaml` | Team review decisions |
+| `arrivals.yaml`, `watch/arrivals.py` | Arrivals in Jamaica: sourced timeline, and the rule that finds the daily reports |
 | `run.py` | Runs every step in order |
 | `watch/collect.py` | Searches the news |
 | `watch/extract.py` | Categories, groups, places, routes, numbers |
@@ -723,3 +741,4 @@ Privacy rules are in `watch/privacy.py`.
 | 2026-11-29 | New **Checks** tab: a click-to-open chart of where to look next (travel documents, visas, flights, people and companies, trafficking signs), drawn from one text file, `watch/tools/checks.md`, that can be edited on GitHub with one line per source. |
 | 2026-11-30 | The collection now also runs about 12:45 Jamaica time (back-up 14:45). It updates the site only; new alerts it finds go into the next morning's draft email. |
 | 2026-12-27 | The notice at the top of the dashboard is now one short line. The full explanation is on the **How to read this site** page, which also gained the two points it was missing: click a map bubble to see its stories, and a priority flag is not evidence. |
+| 2026-12-27 | New section **Arrivals in Jamaica**: 2026 figures and a sourced timeline of irregular arrivals and returns (`arrivals.yaml`), plus the matching daily reports. New searches for these stories, and a new rule that keeps headlines naming people by nationality ("28 Haitians in custody after arrival in Portland"), which were skipped before. |

@@ -580,9 +580,20 @@ def extract(item, focus_countries=()):
     actions = find_words(_ACTION_RE, folded)
     if actions and re.search(r"(?<!\w)(?:migrant|migrante|immigrant|refugee|asylum seeker)s?(?!\w)", folded):
         cats.setdefault("Irregular migration", ["migrants + " + actions[0]])
+    # "28 Haitians in custody after arrival in Portland": people named by nationality, not as "migrants" (watch/arrivals.py)
+    from . import arrivals
+    arrival = arrivals.match(text, item.get("source", ""))
+    if arrival:
+        cats.setdefault("Irregular migration", ["irregular arrival in " + arrivals.SITE["home"]])
+        if arrival["returned"]:
+            cats.setdefault("Deportation and returns", ["returned or ordered to leave"])
+        if arrival["stopped"] and not actions:
+            actions = ["taken into custody"]
     if not cats:
         return None
     countries = find_countries(text)
+    if arrival and arrivals.SITE["home"] not in countries:
+        countries.append(arrivals.SITE["home"])
     # goods topics need a border, journey or shipment angle, or a country we focus on
     if not _CONTEXT_RE.search(folded) and not (set(countries) & set(focus_countries)):
         for k in GOODS_TOPICS:
@@ -609,6 +620,8 @@ def extract(item, focus_countries=()):
         bool(actions) and bool(set(cats) & ACTION_TOPICS))
     if crime and not [a for a in actions if a != "held"] and _COOP_RE.search(folded):
         crime = False          # a country joins a network or signs an agreement against a crime: news, not a case
+    if arrival and arrival["roundup"] and not set(cats) & CRIME_TOPICS:
+        crime = False          # "160 arrested this year": a yearly total or a warning, not a case
     origin, dest = find_route(text)
     return {
         "kind": "Incident" if crime else "Update",
@@ -621,6 +634,6 @@ def extract(item, focus_countries=()):
         "origin": origin,
         "destination": dest,
         "documents_count": find_count(_DOC_COUNT_RE, text),
-        "people_count": find_count(_PEOPLE_COUNT_RE, text),
+        "people_count": max(find_count(_PEOPLE_COUNT_RE, text), arrival["people"] if arrival else 0),
         "weight_kg": find_weight_kg(text),
     }

@@ -443,3 +443,56 @@ def test_home_place_is_a_whole_word():
     assert home("Seizure of psicotropicas in a tropical port; wife of Picado") is False
     assert home("PICA warns of fake passport websites") is True
     assert home("Two Jamaicans charged after drug bust") is True
+
+
+def _arrivals():
+    import yaml
+    from watch import arrivals
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    with open(os.path.join(root, "config.yaml"), encoding="utf-8") as f:
+        arrivals.setup(yaml.safe_load(f)["site"])
+    return arrivals
+
+
+def test_arrivals_named_by_nationality_are_kept():
+    _arrivals()
+    for t in ["28 Haitians now in custody after arrival in Portland", "Eleven Haitians detained after landing in Alligator Pond",
+              "28 Haitians returned after arriving illegally in Portland", "FNID arrests 13 Haitians under Aliens Act",
+              "Cubans who arrived by boat in St. James on Monday charged with illegal entry"]:
+        f = extract({"title": t, "source": "Jamaica Observer"})
+        assert f and "Irregular migration" in f["categories"] and "Jamaica" in f["countries"], t
+    f = extract({"title": "28 Haitians returned after arriving illegally in Portland", "source": "Jamaica Observer"})
+    assert "Deportation and returns" in f["categories"] and f["people_count"] == 28
+
+
+def test_arrivals_rule_is_the_same_for_every_nationality():
+    a = _arrivals()
+    for people, country in [("Haitians", "Haiti"), ("Cubans", "Cuba"), ("Colombians", "Colombia"), ("Canadians", "Canada")]:
+        assert a.match(f"Six {people} detained in Jamaica after landing by boat")["nationalities"] == [country]
+
+
+def test_arrivals_leaves_other_news_alone():
+    a = _arrivals()
+    for t in ["Haitian musicians land big award in Kingston", "Cuban doctors arrive in Jamaica",
+              "Two Colombians arrested in Jamaica with cocaine", "12 Hondurans detained in Jamaica over illegal fishing",
+              "Jamaicans deported from the United States arrive in Kingston",
+              "US judge halts deportation of Haitians"]:
+        assert a.match(t, "Jamaica Observer") is None, t
+    # the same headline from a paper elsewhere is not about Jamaica (there is a Portland in Oregon)
+    assert a.match("Haitians detained after landing in Portland", "The Oregonian") is None
+
+
+def test_arrivals_timeline_file_is_complete():
+    a = _arrivals()
+    d = a.load(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "arrivals.yaml"))
+    assert d["timeline"] and d["figures"]
+    for x in d["timeline"] + d["figures"]:
+        assert x["url"].startswith("https://") and x["source"]
+    for x in d["timeline"]:
+        assert x["type"] in ("Landing", "Found inland", "Court", "Return") and len(x["date"]) == 10 and x["nationality"] and x["where"]
+
+
+def test_arrivals_yearly_total_is_an_update_not_a_scored_case():
+    _arrivals()
+    f = extract({"title": "UN warns mounting Haiti deportations putting pressure on resources; 160 arrested in Jamaica this year"})
+    assert f["kind"] == "Update"

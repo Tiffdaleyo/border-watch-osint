@@ -17,7 +17,7 @@ import yaml
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
-from watch import alerts, analyze, collect, demo, extract, fulltext, record, report, store  # noqa: E402
+from watch import alerts, analyze, arrivals, collect, demo, extract, fulltext, record, report, store  # noqa: E402
 
 
 def main():
@@ -40,6 +40,7 @@ def main():
     with open(os.path.join(HERE, "config.yaml"), encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
     site = cfg.get("site") or {}
+    arrivals.setup(site)
     days = args.days or (cfg.get("run") or {}).get("lookback_days", 2)
     db_path = os.path.join(HERE, "data", "demo_events.json" if args.demo else "events.json")
     out_dir = os.path.join(HERE, "draft" if args.draft else "docs")
@@ -100,6 +101,7 @@ def main():
             ev["weight_kg"] = 0       # a weight only counts for a seizure (stops money or other figures being read as kg)
         analyze.score_event(ev, cfg.get("risk") or {}, site.get("home_places", []), site.get("region_countries", []),
                              site.get("region_words", []))
+        arrivals.tag(ev)
     # the full event record: ID, dates, location, connections, transport, outcome, review status, sources, related
     reviews = record.load_reviews(os.path.join(HERE, "reviews.yaml"))
     record.assign_ids(events)

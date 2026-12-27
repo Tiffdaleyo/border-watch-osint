@@ -97,6 +97,20 @@
   .shead .acts { display:flex; gap:8px; flex-wrap:wrap; }
   .shead .acts button, .shead .acts a { background:var(--panel); border:1px solid var(--line); color:var(--ink); border-radius:10px; padding:7px 12px; cursor:pointer; font-size:12.5px; }
   .shead .acts button:hover, .shead .acts a:hover { border-color:var(--accent); }
+  /* arrivals in the home country: figures and timeline */
+  .arrfig { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:10px 0 14px; }
+  .arrfig div { background:var(--panel2); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:12.5px; line-height:1.45; color:var(--muted); }
+  .arrfig b { display:block; font-size:26px; line-height:1.1; color:var(--ink); } .arrfig strong { display:block; color:var(--ink); font-size:13.5px; margin:3px 0; }
+  .arrfig a, .arr a { color:var(--accent); }
+  .arr { list-style:none; margin:10px 0 0; padding:0; }
+  .arr li { display:grid; grid-template-columns:112px 1fr; gap:4px 14px; padding:11px 0; border-top:1px solid var(--line); font-size:13.5px; line-height:1.45; }
+  .arr .dt { color:var(--muted); font-variant-numeric:tabular-nums; } .arr .dt small { display:block; font-size:11px; color:var(--dim); }
+  .arr .hd { font-weight:600; } .arr .ty { font-size:11px; font-weight:600; border:1px solid var(--line); background:var(--panel2); border-radius:20px; padding:1px 8px; margin-right:7px; white-space:nowrap; }
+  .arr .ty.Return { color:var(--g3); border-color:var(--g3); }
+  .arrbtn { display:flex; gap:6px; flex-wrap:wrap; }
+  .arrbtn button { background:var(--panel2); border:1px solid var(--line); color:var(--muted); border-radius:20px; padding:5px 11px; cursor:pointer; font-size:12.5px; }
+  .arrbtn button.on { color:var(--ink); border-color:var(--accent); font-weight:600; }
+  @media (max-width:720px) { .arrfig { grid-template-columns:1fr; } .arr li { grid-template-columns:1fr; } .arr .dt small { display:inline; margin-left:6px; } }
   .chips { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 14px; }
   .chips button { background:var(--panel); border:1px solid var(--line); color:var(--muted); border-radius:20px; padding:5px 11px; cursor:pointer; font-size:12.5px; }
   .chips button b { color:var(--ink); font-weight:600; margin-left:4px; font-variant-numeric:tabular-nums; }
@@ -347,7 +361,15 @@
       <h2>Sections at a glance</h2><div class="sub">Reports in the selected period and scope · click a section to open it</div>
       <div class="glance" id="glance"></div>
     </section>
-    <section class="card s8">
+    <section class="card s12" id="arrcard" data-sec="arrivals">
+      <h2>2026 so far: what has been reported</h2>
+      <div class="sub">Put together from the linked articles, last updated <span id="arrdate"></span>. These figures and the timeline do not change with the filters above.</div>
+      <div class="arrfig" id="arrfig"></div>
+      <div class="head"><h2>Timeline</h2><div class="arrbtn" id="arrbtn"></div></div>
+      <ul class="arr" id="arr"></ul>
+      <p class="lk-note"><b>How to read this:</b> the timeline lists only cases found in public news, so it is not complete and its numbers do not add up to the totals above. Nationality is shown because the reports state it. It never affects review priority, and it says nothing about any one person. New reports are collected every day and appear in All reports below.</p>
+    </section>
+    <section class="card s8" data-not="arrivals">
       <div class="head"><div><h2>Where it is happening</h2><div class="sub">Bubble size = reports naming the country · red pulse = has high review-priority incidents</div><div class="sub" style="margin-top:3px"><b>Caution:</b> shows where countries are named in the news we read, not a measure of how much happens there. Quiet areas may be ones we can't read: see <a href="javascript:void 0" style="color:var(--accent)" onclick="goTool('border', 'langmap')">Language coverage</a>.</div></div>
         <div class="mapbtns"><button id="mWorld">World</button><button id="mCar">__REGION__</button></div></div>
       <div class="mapwrap"><div id="map" class="chart" style="height:430px"></div><div class="mappop" id="mappop" hidden></div></div>
@@ -355,7 +377,7 @@
         <span><i style="background:rgba(235,98,99,.9);box-shadow:0 0 0 3px rgba(235,98,99,.25)"></i>has high review-priority incidents</span>
         <span>bigger bubble = more reports</span><span><b>Click a bubble or a country</b> to list its stories · scroll to zoom · drag to move</span></div>
     </section>
-    <section class="card s4">
+    <section class="card s4" data-not="arrivals">
       <h2>Priority feed</h2><div class="sub">High review-priority incidents and anything naming __HOME__</div>
       <ul class="feed" id="priority"></ul>
     </section>
@@ -374,7 +396,7 @@
       <div id="lkOut"><p class="lk-note">Pick an origin and a destination, then press Look up.</p></div>
     </section>
 
-    <section class="card s8">
+    <section class="card s8" data-not="arrivals">
       <h2>Activity over time<span class="nst" id="nst-trend"></span></h2><div class="sub howcount">Each story counted once, by its main category. Bars add up to the total.</div><div class="sub">Reports per <span id="unit">week</span>, by main group · click a bar or its name to see the stories</div>
       <div id="trend" class="chart" style="height:300px"></div>
       <div class="sub" style="margin-top:6px"><b>News is not ground truth:</b> it reflects what journalists and agencies chose to publish. A rise in reports can mean more media attention, not more activity.</div>
@@ -524,6 +546,7 @@ const SECTIONS = [
   {id: "overview", label: "Overview", desc: "A short summary: key numbers, the map, the latest developments and a tile for every section. Starts on __REGION__; switch to World or __HOME__ at the top. Detailed charts are inside each section. Open a section above to see only that subject."},
   {id: "documents", label: "Passports & Documents", group: "Document & Identity Fraud", desc: "Forged, fraudulent, altered or misused passports, visas, permits and identity documents; impostors (look-alike use of a genuine document); fake supporting documents; digital identity fraud."},
   {id: "migration", nav: "Immigration", label: "Immigration & Irregular Movement", group: "Migration & Facilitation", desc: "Irregular movements and interceptions, migrant smuggling, immigration enforcement, deportations and returns."},
+  {id: "arrivals", nav: "Arrivals in __HOME__", label: "Irregular arrivals in __HOME__", flag: "arrival", desc: "People reported arriving in __HOME__ outside the normal entry points or without permission to stay, and their return home. In 2026 the reports are mostly about people from Haiti and Cuba."},
   {id: "trafficking", nav: "Trafficking", label: "Human Trafficking", group: "Human Trafficking", desc: "Human trafficking and exploitation, kept separate from migrant smuggling. Victims are never named."},
   {id: "citizenship", nav: "Citizenship", label: "Citizenship & Residence", group: "Citizenship & Residence", desc: "Citizenship and residence policy (including citizenship by investment), naturalisation, and fraudulent applications."},
   {id: "border", label: "Border Security", group: "Border Integrity", desc: "Watch lists and INTERPOL notices, wanted-person interceptions, aviation security, stowaways, corruption and insider help, terrorism and sanctions."},
@@ -533,12 +556,13 @@ const SECTIONS = [
    subs: [["", "All official"], ["agency", "Agencies"], ["mission", "Embassies & high commissions"]]},
 ];
 SECTIONS.forEach(x => { x.gi = x.group ? GROUPS.findIndex(g => g[0] === x.group) : -1;
-  x.color = x.gi >= 0 ? GCOL[x.gi] : x.id === "official" ? css("--home") : css("--accent"); });
+  x.color = x.gi >= 0 ? GCOL[x.gi] : x.id === "arrivals" ? GCOL[1] : x.id === "official" ? css("--home") : css("--accent"); });
 const SEC = Object.fromEntries(SECTIONS.map(x => [x.id, x]));
 function inSection(e, id) {
   const x = SEC[id];
   if (!x || id === "overview") return true;
   if (id === "official") return !!e.official;
+  if (x.flag) return !!e[x.flag];
   return e.categories.some(c => topicGroup[c] === x.gi);
 }
 const NR = '<span class="nr">Not reported</span>';
@@ -1393,6 +1417,24 @@ function portLookup() {
 $("pkGo").onclick = portLookup;
 $("pkIn").onkeydown = e => { if (e.key === "Enter") portLookup(); };
 
+/* ---------------- Arrivals in the home country (arrivals.yaml) ---------------- */
+function drawArrivals(nat) {
+  const A = DATA.arrivals, all = A ? A.timeline : [];
+  if (!A) { $("arrcard").remove(); return; }
+  const day = d => new Date(d + "T12:00:00").toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric"});
+  const link = x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>`;
+  $("arrdate").textContent = day(A.checked);
+  $("arrfig").innerHTML = A.figures.map(x => `<div><b>${esc(x.value)}</b><strong>${esc(x.label)}</strong>${esc(x.detail)} ${link(x)}</div>`).join("");
+  const nats = [...new Set(all.map(x => x.nationality))].sort();
+  $("arrbtn").innerHTML = [["", "All"], ...nats.map(n => [n, "From " + n]), ["Return", "Returns"]].map(([v, l]) =>
+    `<button data-v="${esc(v)}" class="${v === nat ? "on" : ""}">${esc(l)}</button>`).join("");
+  $("arrbtn").querySelectorAll("button").forEach(b => b.onclick = () => drawArrivals(b.dataset.v));
+  $("arr").innerHTML = all.filter(x => !nat || x.nationality === nat || x.type === nat).map(x => `<li>
+    <div class="dt">${esc(day(x.date))}${x.date_note ? `<small>${esc(x.date_note)}</small>` : ""}</div>
+    <div><span class="ty ${esc(x.type.split(" ")[0])}">${esc(x.type)}</span><span class="hd">${x.people ? `${x.people} ${x.people === 1 ? "person" : "people"} from ${esc(x.nationality)}` : "From " + esc(x.nationality)}</span> · ${esc(x.where)}<br>${esc(x.text)} ${link(x)}</div></li>`).join("");
+}
+drawArrivals("");
+
 /* ---------------- Sections ---------------- */
 function sectionUI() {
   const x = SEC[F.section];
@@ -1425,7 +1467,7 @@ function sectionUI() {
 function showCards() {
   document.querySelectorAll(".grid > section").forEach(c => {
     const s = c.dataset.sec;
-    if (!s || s.split(" ").includes(F.section)) c.removeAttribute("data-hide"); else c.setAttribute("data-hide", "");
+    if (c.dataset.not !== F.section && (!s || s.split(" ").includes(F.section))) c.removeAttribute("data-hide"); else c.setAttribute("data-hide", "");
   });
   $("fgroup").style.display = F.section === "overview" ? "" : "none";
   setTimeout(() => Object.values(charts).forEach(c => c.resize()), 0);

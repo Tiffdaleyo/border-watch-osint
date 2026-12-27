@@ -1,0 +1,149 @@
+# Irregular arrivals in Jamaica: the timeline shown in the "Arrivals in Jamaica" section
+# ---------------------------------------------------------------------------------------------------
+# New reports are collected automatically every day and appear in that section's report list. This file is the
+# summary above that list: add an entry when something new is published. To add one, copy a block, change it, commit.
+#
+# Rules: only what a public news report or agency has published, always with its link. Never a person's name, and
+# never anything learned at work. If a report gives no exact date, write the date it was published and put
+# "reported" in date_note.
+#
+# type:   Landing, Found inland, Court (hearings, fines, deportation orders) or Return (only when a return is reported as done)
+# people: the number the report gives (leave out if it gives none)
+
+checked: 2026-12-27        # the day somebody last looked through the news for this page
+
+figures:
+  - value: "About 160"
+    label: "Haitians arrested in 2026"
+    detail: "In 24 incidents, 1 January to 1 December. The police count a few days earlier was 148 people in 22 incidents."
+    source: "Jamaica Gleaner, 1 Dec 2026"
+    url: "https://jamaica-gleaner.com/article/news/20261201/border-watch-un-warns-mounting-haiti-deportations-putting-pressure-resources"
+  - value: "More than 100"
+    label: "Returned to Haiti in 2026"
+    detail: "People who had landed in Jamaica, January to October, according to the UN. No exact Jamaican total was found."
+    source: "Jamaica Gleaner, 1 Dec 2026"
+    url: "https://jamaica-gleaner.com/article/news/20261201/border-watch-un-warns-mounting-haiti-deportations-putting-pressure-resources"
+  - value: "9"
+    label: "Cubans deported in 2026"
+    detail: "January to mid-September, from PICA. In all of 2025 it was 12. No total for Cuban landings was found."
+    source: "Jamaica Gleaner, 13 Sep 2026"
+    url: "https://jamaica-gleaner.com/article/news/20260913/fleeing-cuba-finding-jamaica"
+
+timeline:
+  - date: 2026-12-21
+    date_note: reported
+    type: Court
+    nationality: Haiti
+    people: 1
+    where: "St James Parish Court"
+    text: "Man who came by boat in 2018 fined for illegal entry. The judge said he stays in custody until the fine is paid or his return is arranged."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/12/21/marrying-jcan-doesnt-help-judge-tells-haitian/"
+  - date: 2026-11-29
+    type: Found inland
+    nationality: Haiti
+    people: 13
+    where: "Falmouth area, Trelawny"
+    text: "Held under the Aliens Act in overnight police operations. One was a minor. Police said the first three had come by boat."
+    source: "Nationwide 90FM"
+    url: "https://nationwideradiojm.com/fnid-arrests-13-haitians-under-aliens-act/"
+  - date: 2026-11-18
+    type: Landing
+    nationality: Haiti
+    people: 11
+    where: "Alligator Pond, Manchester"
+    text: "Seven men and four women taken into custody. Police estimated that up to 20 people had landed."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/11/18/eleven-haitians-detained-landing-alligator-pond/"
+  - date: 2026-10-09
+    type: Found inland
+    nationality: Haiti
+    people: 23
+    where: "Near the Ken Jones Highway, St Thomas"
+    text: "Intercepted and taken into custody."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
+  - date: 2026-10-09
+    date_note: reported
+    type: Found inland
+    nationality: Haiti
+    people: 4
+    where: "Annotto Bay, St Mary"
+    text: "Stopped on the main road. Police were looking into how the group arrived and whether anyone local helped."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/10/09/22-haitians-apprehended-across-three-parishes-one-week/"
+  - date: 2026-09-29
+    type: Found inland
+    nationality: Haiti
+    people: 18
+    where: "Portland (11) and Ocho Rios, St Ann (7)"
+    text: "Two groups found on the same day. The seven in Ocho Rios were on a bus."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/10/09/22-haitians-apprehended-across-three-parishes-one-week/"
+  - date: 2026-08-24
+    type: Landing
+    nationality: Cuba
+    people: 6
+    where: "Harvey Beach, Coral Gardens, St James"
+    text: "Arrived by boat, handed to immigration and charged with illegal entry."
+    source: "Irie FM"
+    url: "https://iriefm.net/cubans-who-arrived-by-boat-in-st-james-on-monday-charged-with-illegal-entry/"
+  - date: 2026-07-30
+    type: Court
+    nationality: Haiti
+    people: 8
+    where: "St Catherine Parish Court"
+    text: "Deportation orders signed for the group found on 17 July, and the illegal entry charges were withdrawn. Their lawyer planned a court challenge. No report of the outcome was found."
+    source: "Jamaica Gleaner"
+    url: "https://jamaica-gleaner.com/article/news/20260801/deportation-orders-issued-haitians-found-old-harbour-lawyer-mount-legal"
+  - date: 2026-07-17
+    type: Landing
+    nationality: Haiti
+    people: 8
+    where: "Bushy Park, Old Harbour, St Catherine"
+    text: "Five men and three women found after their small boat reportedly got into difficulty on the way to the United States."
+    source: "Jamaica Gleaner"
+    url: "https://jamaica-gleaner.com/article/news/20260801/deportation-orders-issued-haitians-found-old-harbour-lawyer-mount-legal"
+  - date: 2026-06-25
+    type: Return
+    nationality: Haiti
+    people: 28
+    where: "Portland"
+    text: "The group that landed on 22 June was returned to Haiti three days later."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/06/26/28-haitians-returned-arriving-illegally-portland/"
+  - date: 2026-06-22
+    type: Landing
+    nationality: Haiti
+    people: 28
+    where: "Passley Gardens area, Portland"
+    text: "21 men, four women and three children, found in separate groups during the day."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/06/22/update-28-haitians-now-custody-arrival-portland/"
+  - date: 2026-05-18
+    date_note: reported
+    type: Court
+    nationality: Cuba
+    people: 3
+    where: "St James Parish Court"
+    text: "Three men who landed at Lilliput in October 2024 and had been working since were fined and ordered removed."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/05/18/cuban-trio-fined-months-working-illegally-st-james/"
+  - date: 2026-04-19
+    date_note: reported
+    type: Court
+    nationality: Haiti
+    people: 1
+    where: "St James Parish Court"
+    text: "Pleaded guilty to illegal entry. Fined and ordered deported."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/04/19/another-haitian-entered-island-illegally-ordered-deported/"
+  - date: 2026-01-10
+    date_note: reported
+    type: Court
+    nationality: Cuba
+    people: 2
+    where: "St James Parish Court"
+    text: "Two men who came by boat in 2020 were fined for illegal entry. The judge did not order them deported."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/01/10/cubans-entered-jamaica-illegally-spared-deportation-order/"

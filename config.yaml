@@ -10,6 +10,14 @@ site:
   url: "https://tiffdaleyo.github.io/border-watch-osint/"   # used for links in emails
   home_country: "Jamaica"          # events mentioning this country are highlighted
   home_places: ["Jamaica", "Kingston", "Montego Bay", "Norman Manley", "Sangster", "Ocho Rios", "Negril", "PICA"]
+  # Used to spot reports about irregular arrivals in the home country (watch/arrivals.py): places whose name points
+  # to Jamaica on its own, and local publishers, whose headlines often name only a parish ("Haitians land in Portland")
+  home_landing_places: ["Montego Bay", "Port Antonio", "Alligator Pond", "Old Harbour", "Annotto Bay", "Ocho Rios",
+                        "Passley Gardens", "Boston Beach", "Morant Bay", "Morant Point", "Port Maria", "Falmouth, Trelawny",
+                        "Trelawny", "Negril", "Savanna-la-Mar", "Black River, St Elizabeth", "Treasure Beach", "Pedro Cays"]
+  home_publishers: ["Jamaica Gleaner", "Jamaica Observer", "Jamaica Star", "The Star", "Radio Jamaica News Online", "RJR News",
+                    "Nationwide 90FM", "Nationwide Radio", "Irie FM", "Loop Jamaica", "Jamaica Information Service",
+                    "Our Today", "Jamaica Constabulary Force", "PICA (Jamaica)"]
   region_name: "Caribbean"
   region_words: ["Caribbean", "CARICOM", "IMPACS", "Caribe", "Caraibes", "West Indies"]   # these words also count as the region
   region_countries: ["Jamaica", "Haiti", "Dominican Republic", "Cuba", "Bahamas", "Turks and Caicos Islands",
@@ -45,7 +53,11 @@ sources:
       - {lang: de, hl: de,     gl: DE, ceid: "DE:de"}
       - {lang: it, hl: it,     gl: IT, ceid: "IT:it"}
     queries:
-      en: ["fake passports seized", "forged passport arrested airport", "fraudulent passport arrested",
+      en: [# irregular arrivals in Jamaica and returns (first, so they are always searched)
+           "Haitians Jamaica landed", "Haitians Jamaica repatriated", "Haitians Portland Jamaica", "Cubans Jamaica boat",
+           "Cubans Jamaica illegal entry", "Cubans Jamaica repatriated", "Jamaica illegal entry Aliens Act",
+           "Jamaica irregular migration",
+           "fake passports seized", "forged passport arrested airport", "fraudulent passport arrested",
            "passport fraud ring", "counterfeit visas seized", "visa fraud arrested", "identity fraud passport",
            "impostor passport airport", "migrant smuggling arrested", "human smuggling airport arrested",
            "human trafficking airport intercepted", "fake documents migrants arrested",
@@ -99,12 +111,12 @@ sources:
            "human trafficking victims rescued", "forced labour trafficking arrested", "trafficking Caribbean victims",
            # border technology
            "e-gates airport biometric", "biometric border control"]
-      es: ["cocaína incautada aeropuerto", "contenedor cocaína incautado", "armas incautadas aduana",
+      es: ["cubanos Jamaica barco", "cubanos repatriados Jamaica", "cocaína incautada aeropuerto", "contenedor cocaína incautado", "armas incautadas aduana",
            "dinero no declarado aeropuerto", "migración irregular", "nuevos requisitos de visa", "exigencia de visa", "notificación roja Interpol",
            "migrantes interceptados", "pasaportes falsos detenido", "pasaporte falso aeropuerto", "red de falsificación de documentos",
            "tráfico de migrantes detenidos", "visas falsas detenidos", "trata de personas aeropuerto",
            "precursores químicos incautados", "insumos químicos incautados"]
-      fr: ["cocaïne saisie aéroport", "mule cocaïne interpellée", "migration irrégulière", "obligation de visa", "notice rouge Interpol", "faux passeports interpellé", "passeport falsifié aéroport", "filière d'immigration clandestine démantelée",
+      fr: ["Haïtiens Jamaïque rapatriés", "cocaïne saisie aéroport", "mule cocaïne interpellée", "migration irrégulière", "obligation de visa", "notice rouge Interpol", "faux passeports interpellé", "passeport falsifié aéroport", "filière d'immigration clandestine démantelée",
            "fraude documentaire aéroport"]
       pt: ["cocaína apreendida aeroporto", "contêiner cocaína apreendido", "migração irregular", "exigência de visto", "difusão vermelha Interpol", "passaportes falsos preso", "passaporte falso aeroporto", "tráfico de migrantes preso"]
       nl: ["cocaïne onderschept haven", "bolletjesslikker Schiphol", "vals paspoort aangehouden", "mensensmokkel aangehouden",
