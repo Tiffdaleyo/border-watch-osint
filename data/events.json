@@ -942403,7 +942403,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -942419,9 +942419,10 @@
   "duplicate_of": "",
   "duplicates": [
    "BWO-2026-2425",
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1187820,7 +1187821,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1187836,9 +1187837,10 @@
   "duplicate_of": "",
   "duplicates": [
    "BWO-2026-4044",
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
   "arrival": [
    "Haiti"
   ],
@@ -1625734,7 +1625736,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1625749,9 +1625751,10 @@
   "duplicate_of": "",
   "duplicates": [
    "BWO-2026-1369",
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
