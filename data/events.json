@@ -328,6 +328,33 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: India; destination not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The Rising Nepal",
+     "url": "https://risingnepaldaily.com/news/90284",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: 2,885 tablets, 75 capsules (may be separate seizures or totals)",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-27",
+  "related": [
+   "BWO-2026-14283",
+   "BWO-2026-5611",
+   "BWO-2026-5486"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis"
@@ -373,33 +400,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "The Rising Nepal",
-     "url": "https://risingnepaldaily.com/news/90284",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: 2,885 tablets, 75 capsules (may be separate seizures or totals)",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-14283",
-   "BWO-2026-5611",
-   "BWO-2026-5486"
   ]
  },
  {
@@ -1588,16 +1588,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Thailand; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [
-   "Swallowed / internal body",
-   "Luggage contents"
-  ],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -1624,7 +1614,17 @@
    "BWO-2026-13472",
    "BWO-2026-1224",
    "BWO-2026-1140"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [
+   "Swallowed / internal body",
+   "Luggage contents"
+  ],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Canada-based TikTok network linked to suspected migrant smuggling",
@@ -3165,9 +3165,6 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: Cambodia; origin not reported"
   },
-  "insider_roles": [
-   "Government official"
-  ],
   "source_panel": {
    "sources": [
     {
@@ -3205,7 +3202,10 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [
+   "Government official"
+  ]
  },
  {
   "title": "American Fugitive Caught After Five Hours; Police Cite Visa Fraud, He Alleges Illegal Detention",
@@ -5579,6 +5579,46 @@
    "basis": "Explicitly stated in article",
    "text": "Thailand → South Africa"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Daily Post Nigeria",
+     "url": "https://dailypost.ng/2026/12/27/ndlea-intercepts-cocaine-shipment-in-dried-fish-arrests-safrican-with-bags-of-loud/",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Vanguard News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3FjUG9yZExPaGlIdk8yNTRxRXBhZXp2dElnV01qQXpvOG5vMWlhSEd1bEpfU1lFanBudWRuLXU5SnJJMG9scExXVTFySERYNTdkam5jZjFwZzgtU2F3cU1ZSDN1TVdPV3FXZEdQX1ViRDZ3VklsRzBlUW4wQVNCRUoyWkRRR0hreDJTMEdENkxIR0FKQXBSN2hlYmhTeEdOekZpb1VuRWF4dkMz0gGyAUFVX3lxTE9MM1VpOHV0UGZ1bHNFeTh1OTlKN0JDbUpqWlgtdEFWWm1FUnE1WTlkUHhVb0ZiNk44S0lfSG1oNVozMzVCaEM1dVNlY2tEYzlIc0FKTXdoNFctLTcwUGtKQTVLcEZUQ3lRN0M4X2s2RWphTmJVU2RUWl85Zk5iRXdPSjJVT0hTV3hobmZnUENZYjdpZHk1elNOV1ZJMndIYkFxNXRLNnhocmtqMFFsU3UwSnc?oc=5",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Voice of Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUzBYZUwxdlBKQVlXN3VWX0EwNGtjS0ZoMTJzY1B4TjY3T1l2bVY2NmdDY0lIUWJGS0lBLUh3enc4OWtCSk80aEFYNGVTeGI2RkdRN2hHZVBsSmQzVnhfOEFjMjgwSGsyby1nT2J5WVhvR0NrMEJRdXhpVFktYWZqTi1aVWxBQQ?oc=5",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 2,
+   "independent": 1,
+   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-27",
+  "related": [
+   "BWO-2026-11034",
+   "BWO-2026-6354",
+   "BWO-2026-1660"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -5667,46 +5707,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Daily Post Nigeria",
-     "url": "https://dailypost.ng/2026/12/27/ndlea-intercepts-cocaine-shipment-in-dried-fish-arrests-safrican-with-bags-of-loud/",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Vanguard News",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ3FjUG9yZExPaGlIdk8yNTRxRXBhZXp2dElnV01qQXpvOG5vMWlhSEd1bEpfU1lFanBudWRuLXU5SnJJMG9scExXVTFySERYNTdkam5jZjFwZzgtU2F3cU1ZSDN1TVdPV3FXZEdQX1ViRDZ3VklsRzBlUW4wQVNCRUoyWkRRR0hreDJTMEdENkxIR0FKQXBSN2hlYmhTeEdOekZpb1VuRWF4dkMz0gGyAUFVX3lxTE9MM1VpOHV0UGZ1bHNFeTh1OTlKN0JDbUpqWlgtdEFWWm1FUnE1WTlkUHhVb0ZiNk44S0lfSG1oNVozMzVCaEM1dVNlY2tEYzlIc0FKTXdoNFctLTcwUGtKQTVLcEZUQ3lRN0M4X2s2RWphTmJVU2RUWl85Zk5iRXdPSjJVT0hTV3hobmZnUENZYjdpZHk1elNOV1ZJMndIYkFxNXRLNnhocmtqMFFsU3UwSnc?oc=5",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Voice of Nigeria",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUzBYZUwxdlBKQVlXN3VWX0EwNGtjS0ZoMTJzY1B4TjY3T1l2bVY2NmdDY0lIUWJGS0lBLUh3enc4OWtCSk80aEFYNGVTeGI2RkdRN2hHZVBsSmQzVnhfOEFjMjgwSGsyby1nT2J5WVhvR0NrMEJRdXhpVFktYWZqTi1aVWxBQQ?oc=5",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 2,
-   "independent": 1,
-   "relationship": "1 independent source; 2 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-11034",
-   "BWO-2026-6354",
-   "BWO-2026-1660"
   ]
  },
  {
@@ -16044,333 +16044,6 @@
   ]
  },
  {
-  "title": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW10WkZsQVVjSXBDYnBqdHdwQXYzcnYwOUd1X3AyeVE1bGZQM1MxYllLeGJ6TkJiMm5MMEEtSEZncDRXeTRLMFczQUlfX3dYVm81SlNSTWpNQW03NXdjWGU3Z2RoQ3lZU0JMWHpZOF8xNHQyZFZBQjVQNGtfSms3VUlpSUhCTk5qbzNfbXU4NDZPdEIwUEZYNVJjMmx6UnpQXzF1SHpSOENCOVVZ?oc=5",
-  "date": "2026-12-26",
-  "source": "Travels Dubai",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Update",
-  "categories": [
-   "Visa and entry policy"
-  ],
-  "matched_words": [
-   "visa rules"
-  ],
-  "action": false,
-  "document_types": [
-   "Visa"
-  ],
-  "countries": [
-   "Saudi Arabia",
-   "United Arab Emirates"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 90,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "8debed27d2c2",
-  "first_seen": "2026-12-26",
-  "other_sources": [
-   "Kuwait Times"
-  ],
-  "sources": [
-   {
-    "publisher": "Travels Dubai",
-    "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-    "date": "2026-12-26"
-   },
-   {
-    "publisher": "Kuwait Times",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVREbzA5cHZKZ3FVNkc1MTJfY1JGb3hZUTZRdTFBS0o3aGJ5VDdTRy1DcGlEYUpmUFVJSE9SVUplbnBWOGJYNTlGVnQzV0dYMFVQTW1yZTFreFhnYU5ZN1kwRGIyNVV5Wll1TEFzUUs4MjRSNzdlMlJ2c2ZINkhGOXdMOUlXajZfQ0lvWjFsMWxzNmpzc1hPYVdYcG4yTzBLTnfSAaYBQVVfeXFMUE5hSVR2NFpQaFNXbGM5ejdTcjJEcV9Kb3VSaE1TQVpNbzU0UFJRRG1paWpxYXFkbFNGdVVyT0NXU0QwQnROS01Ecy1FdjB3QmJ6enMyQzFwUFREMFlnNVA0UU9PVmFSamFsaHozbk1VdkFmQzJCUXp5SHdsR0szdng1Qlp3QkhiRkYwZnlZNnd3M3lQbjltVHlid0JzbVQycXJYX0J6Zw?oc=5",
-    "date": "2026-12-26"
-   }
-  ],
-  "source_url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-26",
-   "event_date": "2026-12-25",
-   "event_date_quality": "approximate",
-   "read": true,
-   "kind": "Update",
-   "lead": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending…",
-   "categories": [
-    "Visa and entry policy"
-   ],
-   "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates"
-   ],
-   "airports": [],
-   "document_types": [
-    "Visa"
-   ],
-   "documents_count": 90,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [
-    "biometric"
-   ],
-   "agencies": [],
-   "outcome": "",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Dubai (United Arab Emirates)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending the permitted stay for single-entry visitors from 30 to 90 days and removing occupation-based restrictions for expatriates living in Gulf Cooperation Council (GCC) countries.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Policy update",
-     [
-      [
-       "Issuing authority",
-       "European Union"
-      ],
-      [
-       "Affected travellers / documents",
-       "tourists"
-      ],
-      [
-       "Announcement date (publication)",
-       "2026-12-26"
-      ],
-      [
-       "Effective date",
-       "30 To 90 (as stated)"
-      ],
-      [
-       "Exceptions",
-       ""
-      ],
-      [
-       "Status",
-       "Active / in force"
-      ],
-      [
-       "Official guidance link",
-       "https://travel-europe.europa.eu/"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     ""
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending…",
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-14369",
-  "primary_category": "Visa and entry policy",
-  "tags": [],
-  "groups": [
-   "Policy & Systems"
-  ],
-  "published": "2026-12-26",
-  "event_date": "2026-12-25",
-  "event_date_quality": "approximate",
-  "location": {
-   "cities": [
-    "Dubai (United Arab Emirates)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending the permitted stay for single-entry visitors from 30 to 90 days and removing occupation-based restrictions for expatriates living in Gulf Cooperation Council (GCC) countries.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      "European Union"
-     ],
-     [
-      "Affected travellers / documents",
-      "tourists"
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-12-26"
-     ],
-     [
-      "Effective date",
-      "30 To 90 (as stated)"
-     ],
-     [
-      "Exceptions",
-      ""
-     ],
-     [
-      "Status",
-      "Active / in force"
-     ],
-     [
-      "Official guidance link",
-      "https://travel-europe.europa.eu/"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-26"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Travels Dubai",
-     "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-     "date": "2026-12-26",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Kuwait Times",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVREbzA5cHZKZ3FVNkc1MTJfY1JGb3hZUTZRdTFBS0o3aGJ5VDdTRy1DcGlEYUpmUFVJSE9SVUplbnBWOGJYNTlGVnQzV0dYMFVQTW1yZTFreFhnYU5ZN1kwRGIyNVV5Wll1TEFzUUs4MjRSNzdlMlJ2c2ZINkhGOXdMOUlXajZfQ0lvWjFsMWxzNmpzc1hPYVdYcG4yTzBLTnfSAaYBQVVfeXFMUE5hSVR2NFpQaFNXbGM5ejdTcjJEcV9Kb3VSaE1TQVpNbzU0UFJRRG1paWpxYXFkbFNGdVVyT0NXU0QwQnROS01Ecy1FdjB3QmJ6enMyQzFwUFREMFlnNVA0UU9PVmFSamFsaHozbk1VdkFmQzJCUXp5SHdsR0szdng1Qlp3QkhiRkYwZnlZNnd3M3lQbjltVHlid0JzbVQycXJYX0J6Zw?oc=5",
-     "date": "2026-12-26",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 1,
-   "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-26",
-  "related": [
-   "BWO-2026-14250",
-   "BWO-2026-14210"
-  ],
-  "merged_ids": [
-   "BWO-2026-14407"
-  ]
- },
- {
   "title": "Lifting the travel ban due to tax debt: How to understand the 180-day period and the June 30, 2028 deadline?",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTDNFT3l0V0NZeXIzLVA1c1pxclMyMmUzSEVCcFU0N2dsOUphY1V2bm9ET29GR25rUk5sWS04bTQ0cmE1bEJQWGx6eS1XUmhWQUgyM09Zc0FYeDZfQWxIZVNwMEMyODJCc1BzMU5YSmktZF95VHM0X0tWT0FiZEo5cGVSX1g0WWVlQVFCUW5Gd2MwM3YwTmpXYmdpQXJMaENhNnFNLTQ1SFdFNkNrUlE?oc=5",
@@ -18044,6 +17717,7 @@
   "id": "84b99c37879f",
   "first_seen": "2026-12-26",
   "other_sources": [
+   "Kuwait Times",
    "Travels Dubai"
   ],
   "sources": [
@@ -18055,6 +17729,16 @@
    {
     "publisher": "Travels Dubai",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW10WkZsQVVjSXBDYnBqdHdwQXYzcnYwOUd1X3AyeVE1bGZQM1MxYllLeGJ6TkJiMm5MMEEtSEZncDRXeTRLMFczQUlfX3dYVm81SlNSTWpNQW03NXdjWGU3Z2RoQ3lZU0JMWHpZOF8xNHQyZFZBQjVQNGtfSms3VUlpSUhCTk5qbzNfbXU4NDZPdEIwUEZYNVJjMmx6UnpQXzF1SHpSOENCOVVZ?oc=5",
+    "date": "2026-12-26"
+   },
+   {
+    "publisher": "Travels Dubai",
+    "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
+    "date": "2026-12-26"
+   },
+   {
+    "publisher": "Kuwait Times",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVREbzA5cHZKZ3FVNkc1MTJfY1JGb3hZUTZRdTFBS0o3aGJ5VDdTRy1DcGlEYUpmUFVJSE9SVUplbnBWOGJYNTlGVnQzV0dYMFVQTW1yZTFreFhnYU5ZN1kwRGIyNVV5Wll1TEFzUUs4MjRSNzdlMlJ2c2ZINkhGOXdMOUlXajZfQ0lvWjFsMWxzNmpzc1hPYVdYcG4yTzBLTnfSAaYBQVVfeXFMUE5hSVR2NFpQaFNXbGM5ejdTcjJEcV9Kb3VSaE1TQVpNbzU0UFJRRG1paWpxYXFkbFNGdVVyT0NXU0QwQnROS01Ecy1FdjB3QmJ6enMyQzFwUFREMFlnNVA0UU9PVmFSamFsaHozbk1VdkFmQzJCUXp5SHdsR0szdng1Qlp3QkhiRkYwZnlZNnd3M3lQbjltVHlid0JzbVQycXJYX0J6Zw?oc=5",
     "date": "2026-12-26"
    }
   ],
@@ -18223,7 +17907,9 @@
   "region": false,
   "event_id": "BWO-2026-14250",
   "merged_ids": [
-   "BWO-2026-14257"
+   "BWO-2026-14257",
+   "BWO-2026-14369",
+   "BWO-2026-14407"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -18321,18 +18007,33 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "Travels Dubai",
+     "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
+     "date": "2026-12-26",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Kuwait Times",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLVREbzA5cHZKZ3FVNkc1MTJfY1JGb3hZUTZRdTFBS0o3aGJ5VDdTRy1DcGlEYUpmUFVJSE9SVUplbnBWOGJYNTlGVnQzV0dYMFVQTW1yZTFreFhnYU5ZN1kwRGIyNVV5Wll1TEFzUUs4MjRSNzdlMlJ2c2ZINkhGOXdMOUlXajZfQ0lvWjFsMWxzNmpzc1hPYVdYcG4yTzBLTnfSAaYBQVVfeXFMUE5hSVR2NFpQaFNXbGM5ejdTcjJEcV9Kb3VSaE1TQVpNbzU0UFJRRG1paWpxYXFkbFNGdVVyT0NXU0QwQnROS01Ecy1FdjB3QmJ6enMyQzFwUFREMFlnNVA0UU9PVmFSamFsaHozbk1VdkFmQzJCUXp5SHdsR0szdng1Qlp3QkhiRkYwZnlZNnd3M3lQbjltVHlid0JzbVQycXJYX0J6Zw?oc=5",
+     "date": "2026-12-26",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 1,
+   "supporting": 3,
    "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 3 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-26",
   "related": [
-   "BWO-2026-14369",
    "BWO-2026-7464"
   ]
  },
@@ -26348,9 +26049,7 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-26",
-  "related": [
-   "BWO-2026-14369"
-  ],
+  "related": [],
   "merged_ids": [
    "BWO-2026-14347",
    "BWO-2026-14452"
@@ -38115,9 +37814,9 @@
   ],
   "last_updated": "2026-12-25",
   "related": [
+   "BWO-2026-14096",
    "BWO-2026-14422",
-   "BWO-2026-14285",
-   "BWO-2026-14275"
+   "BWO-2026-14285"
   ]
  },
  {
@@ -46496,21 +46195,29 @@
   "via": "Google News US",
   "kind": "Incident",
   "categories": [
-   "Unspecified documents"
+   "Border security",
+   "Passport fraud"
   ],
   "matched_words": [
    "forged documents"
   ],
   "action": true,
   "document_types": [
-   "Passport"
+   "Passport",
+   "Visa"
   ],
-  "countries": [],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 4,
-  "people_count": 0,
+  "countries": [
+   "India",
+   "South Africa",
+   "Pakistan"
+  ],
+  "airports": [
+   "Delhi Indira Gandhi (DEL)"
+  ],
+  "origin": "Pakistan",
+  "destination": "India",
+  "documents_count": 12,
+  "people_count": 4,
   "weight_kg": 0,
   "id": "946e32fd62a1",
   "first_seen": "2026-12-25",
@@ -46708,16 +46415,22 @@
    ],
    "seizures": []
   },
-  "score": 0,
+  "score": 15,
   "level": "Low",
-  "reasons": [],
+  "reasons": [
+   "Detected at an airport or border post (+5: airport)",
+   "Several documents: 12 (+10)"
+  ],
   "home": false,
   "region": false,
   "event_id": "BWO-2026-14096",
-  "primary_category": "Unspecified documents",
-  "tags": [],
+  "primary_category": "Passport fraud",
+  "tags": [
+   "Border security"
+  ],
   "groups": [
-   "Document & Identity Fraud"
+   "Document & Identity Fraud",
+   "Border Integrity"
   ],
   "published": "2026-12-25",
   "event_date": "2026-12-11",
@@ -46763,6 +46476,27 @@
       "Visa or document application"
      ]
     ]
+   ],
+   [
+    "Border integrity",
+    [
+     [
+      "Organisation or role implicated",
+      ""
+     ],
+     [
+      "Alleged conduct",
+      ""
+     ],
+     [
+      "Location",
+      "Delhi Indira Gandhi (DEL)"
+     ],
+     [
+      "Investigation / disciplinary / criminal outcome",
+      "Arrested"
+     ]
+    ]
    ]
   ],
   "nationality": [
@@ -46782,14 +46516,14 @@
   "review_seizure": {},
   "review_status": "Automatically collected",
   "journey": {
-   "origin": "",
+   "origin": "Pakistan",
    "transit": [],
-   "destination": "",
+   "destination": "India",
    "interception": "Delhi Indira Gandhi (DEL) (India)",
    "interception_country": "India",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Complete",
+   "basis": "Explicitly stated in article",
+   "text": "Pakistan → India"
   },
   "source_panel": {
    "sources": [
@@ -46816,14 +46550,17 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
+  "uncertainty": [],
   "last_updated": "2026-12-27",
-  "related": [],
+  "related": [
+   "BWO-2026-14109",
+   "BWO-2026-14086",
+   "BWO-2026-14422"
+  ],
   "merged_ids": [
    "BWO-2026-14454"
-  ]
+  ],
+  "lead": "Delhi Police Registers Case Against 4 Pakistanis For Alleged Fake Indian Passports According to the FIR, the four passengers - Iqbalshad Qawal, Mohammad Dilshad Sabri Qawwal, Mohammad Naushad and Mohammad Irshad - were intercepted by immigration officials at…"
  },
  {
   "title": "FM Botchorishvili: Visa restrictions on certain categories of people are wholly discriminatory and contrary to European standards",
@@ -58290,8 +58027,8 @@
   "last_updated": "2026-12-25",
   "related": [
    "BWO-2026-14209",
-   "BWO-2026-14422",
-   "BWO-2026-14285"
+   "BWO-2026-14096",
+   "BWO-2026-14422"
   ]
  },
  {
@@ -216121,7 +215858,8 @@
   ],
   "last_updated": "2026-12-21",
   "related": [
-   "BWO-2026-14109"
+   "BWO-2026-14109",
+   "BWO-2026-14096"
   ]
  },
  {
@@ -898833,9 +898571,7 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-08",
-  "related": [
-   "BWO-2026-4303"
-  ],
+  "related": [],
   "other_sources": [],
   "seizure_background": false,
   "review_seizure": {}
@@ -901186,12 +900922,6 @@
     "field": "countries",
     "from": [
      "Ecuador",
-     "Colombia",
-     "Turkey",
-     "Netherlands",
-     "Portugal",
-     "Spain",
-     "Italy",
      "Dominican Republic"
     ],
     "to": [
@@ -922931,14 +922661,14 @@
    },
    {
     "field": "origin",
-    "from": "Mexico",
+    "from": "Not reported",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "United States",
+    "from": "Mexico",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -942658,13 +942388,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Cayman News Service",
+     "url": "https://caymannewsservice.com/2026/11/suspected-smugglers-charged-over-ganja-and-cocaine/",
+     "date": "2026-11-26",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-2425: Suspected smugglers charged over ganja and cocaine (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-2425"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -942679,9 +942418,10 @@
   "review_date": "2026-12-09",
   "duplicate_of": "",
   "duplicates": [
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1175577,10 +1175317,12 @@
   "kind": "Update",
   "categories": [
    "Deportation and returns",
+   "Irregular migration",
    "Visa and entry policy"
   ],
   "matched_words": [
-   "deportations"
+   "deportations",
+   "irregular arrival in Jamaica"
   ],
   "action": true,
   "document_types": [],
@@ -1175792,8 +1175534,9 @@
   "home": true,
   "region": true,
   "event_id": "BWO-2026-4303",
-  "primary_category": "Deportation and returns",
+  "primary_category": "Irregular migration",
   "tags": [
+   "Deportation and returns",
    "Visa and entry policy"
   ],
   "groups": [
@@ -1175922,9 +1175665,7 @@
    "Journey only partly stated"
   ],
   "last_updated": "2026-12-02",
-  "related": [
-   "BWO-2026-6715"
-  ],
+  "related": [],
   "merged_ids": [
    "BWO-2026-5040",
    "BWO-2026-5304",
@@ -1175933,7 +1175674,10 @@
    "BWO-2026-5904"
   ],
   "seizure_background": false,
-  "review_seizure": {}
+  "review_seizure": {},
+  "arrival": [
+   "Haiti"
+  ]
  },
  {
   "title": "Photo Swaps To Forged Passports: Nine Gujaratis Named In FIRs At Delhi's IGI Airport",
@@ -1187979,10 +1187723,10 @@
   ],
   "summary_text": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday. The JCF said that its Firearms and Narcotics Investigation Division (FNID) carried out the arrests as part of intensified efforts to protect Jamaica’s borders and enforce immigration laws.",
   "caribbean_connection": [
-   "Destination (Jamaica)"
+   "Occurred in or named: Jamaica"
   ],
   "jamaica_connection": [
-   "Journey bound for Jamaica"
+   "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
   "specialist": [],
   "nationality": [
@@ -1188009,7 +1187753,6 @@
      "Drug trafficking",
      "Firearms and ammunition",
      "Immigration enforcement",
-     "Irregular migration",
      "Visa and entry policy"
     ],
     "to": [
@@ -1188021,7 +1187764,7 @@
    },
    {
     "field": "destination",
-    "from": "Jamaica",
+    "from": "Not reported",
     "to": "Jamaica",
     "by": "Tiffany",
     "date": "2026-12-10"
@@ -1188062,13 +1187805,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Limapagi",
+     "url": "https://www.limapagi.id/en/jamaica-haitians-border-security-arrests",
+     "date": "2026-12-01",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-4044: Jamaica Arrests 13 Haitians Amid Rising Border Security Concerns (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-4044"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1188083,9 +1187835,13 @@
   "review_date": "2026-12-10",
   "duplicate_of": "",
   "duplicates": [
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044",
+  "arrival": [
+   "Haiti"
+  ],
   "interception": "Jamaica"
  },
  {
@@ -1188404,7 +1188160,10 @@
   "review_note": "News roundup on the CWS sponsorship for Haitians after TPS ended, plus the 13 Haitians detained in Trelawny. Not an incident",
   "review_by": "Tiffany",
   "review_date": "2026-12-09",
-  "duplicate_of": ""
+  "duplicate_of": "",
+  "arrival": [
+   "Haiti"
+  ]
  },
  {
   "title": "Mil agentes de los Mossos, Guardia Civil y Aduanas participan en una operación contra el narcotráfico",
@@ -1227946,10 +1227705,12 @@
   "categories": [
    "Border security",
    "Drug trafficking",
-   "Firearms and ammunition"
+   "Firearms and ammunition",
+   "Irregular migration"
   ],
   "matched_words": [
-   "border security"
+   "border security",
+   "irregular arrival in Jamaica"
   ],
   "action": true,
   "document_types": [],
@@ -1228162,9 +1227923,11 @@
   "primary_category": "Drug trafficking",
   "tags": [
    "Border security",
-   "Firearms and ammunition"
+   "Firearms and ammunition",
+   "Irregular migration"
   ],
   "groups": [
+   "Migration & Facilitation",
    "Border Integrity",
    "Seizures & Contraband"
   ],
@@ -1228358,6 +1228121,9 @@
   "review_by": "Tiffany",
   "review_date": "2026-12-10",
   "duplicate_of": "BWO-2026-4237",
+  "arrival": [
+   "Haiti"
+  ],
   "insider_roles": [],
   "substances": [
    "Firearms"
@@ -1625953,13 +1625719,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "WIOD",
+     "url": "https://wiod.iheart.com/alternate/amp/2026-11-18-us-coast-guard-offloads-more-than-18-million-in-cocaine-at-miami-beach-station/",
+     "date": "2026-11-18",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-1369: U.S. Coast Guard Offloads More Than $18 Million in Cocaine at Miami Beach Station (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-1369"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1625973,9 +1625748,10 @@
   "review_date": "2026-12-10",
   "duplicate_of": "",
   "duplicates": [
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
