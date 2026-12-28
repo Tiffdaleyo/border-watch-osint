@@ -32,7 +32,7 @@ figures:
 # The paragraph under the figures. No totals here: the figure above is the only one the page gives for arrests.
 context:
   title: "The border security challenge"
-  text: "The Ministry of National Security and the Jamaica Constabulary Force say they face more than the arrivals themselves. The Minister has said that many boats can be intercepted, but not all of them. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
+  text: "The Minister of National Security and the Jamaica Constabulary Force have publicly described several difficulties. The Minister has said that many boats can be intercepted, but not all of them. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
   sources:
     - source: "Jamaica Observer, 25 Nov 2026"
       url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
@@ -104,7 +104,7 @@ timeline:
     nationality: Haiti
     people: 18
     where: "Portland (11) and Ocho Rios, St Ann (7)"
-    text: "Two groups found on the same day. The seven in Ocho Rios were on a bus."
+    text: "Two groups, both found on public transport. The Gleaner's report puts the Ocho Rios group a day later."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/10/09/22-haitians-apprehended-across-three-parishes-one-week/"
   - date: 2026-08-29
