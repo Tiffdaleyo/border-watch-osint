@@ -328,6 +328,28 @@
    "basis": "Explicitly stated in article",
    "text": "Canada → Albania"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "cna.al",
+     "url": "https://www.cna.al/english/kronika/operacioni-anchor-5-sekuestrohen-232-kg-kokaine-nga-kanadaja-ne-nje-gara-i484642",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-27",
+  "related": [
+   "BWO-2026-9921"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -363,28 +385,6 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "cna.al",
-     "url": "https://www.cna.al/english/kronika/operacioni-anchor-5-sekuestrohen-232-kg-kokaine-nga-kanadaja-ne-nje-gara-i484642",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-9921"
   ]
  },
  {
@@ -714,6 +714,30 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Nation Thailand",
+     "url": "https://www.nationthailand.com/news/general/40075118",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-27",
+  "related": [
+   "BWO-2026-1205",
+   "BWO-2026-1199",
+   "BWO-2026-1140"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -735,30 +759,6 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Nation Thailand",
-     "url": "https://www.nationthailand.com/news/general/40075118",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-14537",
-   "BWO-2026-1205",
-   "BWO-2026-1199"
   ]
  },
  {
@@ -2189,13 +2189,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cash"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -2215,7 +2208,14 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cash"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Un Consulado mexicano da protección a migrante detenido por ICE que requiere diálisis",
@@ -2484,11 +2484,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -2510,7 +2505,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Egypt's FM Reviews Refugee Affairs And Efforts To Combat Irregular Migration",
@@ -3419,6 +3419,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Press Information Bureau",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355673",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for gold / precious metals: 2.042 kg, 51.78 kg (may be separate seizures or totals)"
+  ],
+  "last_updated": "2026-12-27",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -3502,29 +3524,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Press Information Bureau",
-     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355673",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for gold / precious metals: 2.042 kg, 51.78 kg (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-27",
-  "related": []
+  ]
  },
  {
   "title": "BEYOND THE BORDER: Your student visa was approved! Yayy! What’s new on how to keep it",
@@ -4819,485 +4819,6 @@
   "related": []
  },
  {
-  "title": "NDLEA Intercepts 21.45kg of Cocaine at Lagos Airport, Arrests Businessman, South African",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1FMSThwaDRLWXZDTmV3MWJwVEJwbmNyOVFSNk9ETlJvS09tY01Bd3NNelVGd0xuZUtoVFV5SXdKRzFLODJDUE40VWhhRGgzbVM1YWwzLWxtZ2xzbEUtZFhQSDVWV0pQNEI2QXp3VjE1UWw5U2Q2NjVVLXhOdzRfaUliazRlckR6WWptR1BubXVfZllJQ1F2UTB2MVdKeW1aQVlCY3Blbjhjbzh2OFRoWndFaWIzN28?oc=5",
-  "date": "2026-12-27",
-  "source": "Freedom Online",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Incident",
-  "categories": [
-   "Cargo operations",
-   "Drug trafficking"
-  ],
-  "matched_words": [
-   "cocaine"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [
-   "Nigeria",
-   "South Africa"
-  ],
-  "airports": [
-   "Lagos Murtala Muhammed (LOS)"
-  ],
-  "origin": "Thailand",
-  "destination": "South Africa",
-  "documents_count": 0,
-  "people_count": 23,
-  "weight_kg": 21.4,
-  "id": "a13bc9ce66c6",
-  "first_seen": "2026-12-27",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "Freedom Online",
-    "url": "https://freedomonline.com.ng/ndlea-intercepts-21-45kg-of-cocaine-at-lagos-airport-arrests-businessman-south-african/",
-    "date": "2026-12-27"
-   }
-  ],
-  "source_url": "https://freedomonline.com.ng/ndlea-intercepts-21-45kg-of-cocaine-at-lagos-airport-arrests-businessman-south-african/",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-27",
-   "event_date": "2026-12-27",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Incident",
-   "lead": "The National Drug Law Enforcement Agency (NDLEA) has intercepted 21.45 kilogrammes of cocaine destined for South Africa at the Murtala Muhammed International Airport, Lagos, as part of a series of nationwide anti-narcotics operations conducted during the…",
-   "categories": [
-    "Cargo operations",
-    "Drug trafficking"
-   ],
-   "countries": [
-    "Nigeria",
-    "South Africa"
-   ],
-   "airports": [
-    "Lagos Murtala Muhammed (LOS)"
-   ],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 23,
-   "weight_kg": 21.4,
-   "origin": "Thailand",
-   "destination": "South Africa",
-   "terms": [
-    "airport",
-    "network",
-    "networks"
-   ],
-   "agencies": [
-    "NDLEA"
-   ],
-   "outcome": "Arrested",
-   "transport": "Air passenger",
-   "location": {
-    "cities": [
-     "Lagos (Nigeria)",
-     "Abuja (Nigeria)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "The National Drug Law Enforcement Agency (NDLEA) has intercepted 21.45 kilogrammes of cocaine destined for South Africa at the Murtala Muhammed International Airport, Lagos, as part of a series of nationwide anti-narcotics operations conducted during the Christmas festivities. The agency also arrested a South African national with 32.92kg of cannabis at the Nnamdi Azikiwe International Airport, Abuja, while recovering substantial quantities of controlled substances in Lagos, Kano, Bauchi, Katsina and Ekiti states.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [],
-   "transit": [],
-   "interception": "Lagos Murtala Muhammed (LOS) (Nigeria)",
-   "interception_country": "Nigeria",
-   "nationality": [
-    "South Africa"
-   ],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cocaine; Cannabis; Synthetic drugs (other)"
-    ],
-    [
-     "Confirmation status",
-     "Suspected"
-    ],
-    [
-     "Quantity and unit (original)",
-     "21.45 kilogrammes (Cocaine); 32.92kg (Cannabis); 186,600 capsules (Synthetic drugs (other)); 180,000 tramadol capsules (Synthetic drugs (other)); 78kg (Synthetic drugs (other))"
-    ],
-    [
-     "Standardised quantity",
-     "Same as original"
-    ],
-    [
-     "Quantity qualifier",
-     "Exact"
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     "Luggage contents; Cargo cover load"
-    ],
-    [
-     "Shipment / transport type",
-     "Passenger baggage; Sea cargo (port)"
-    ],
-    [
-     "Declared commodity",
-     "dried fish scheduled"
-    ],
-    [
-     "Cover load / goods used as cover",
-     "fish (Frozen or fresh fish and meat)"
-    ],
-    [
-     "Origin",
-     "Thailand"
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "South Africa"
-    ],
-    [
-     "Seizing agency",
-     "NDLEA"
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Arrest; Investigation"
-    ]
-   ],
-   "seizures": [
-    {
-     "substance": "Cocaine",
-     "suspected": false,
-     "original": "21.45 kilogrammes",
-     "qty": 21.45,
-     "unit": "kg",
-     "std_qty": 21.45,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Cannabis",
-     "suspected": false,
-     "original": "32.92kg",
-     "qty": 32.92,
-     "unit": "kg",
-     "std_qty": 32.92,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Synthetic drugs (other)",
-     "suspected": false,
-     "original": "186,600 capsules",
-     "qty": 186600.0,
-     "unit": "tablets",
-     "std_qty": 186600.0,
-     "std_unit": "tablets",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Synthetic drugs (other)",
-     "suspected": false,
-     "original": "180,000 tramadol capsules",
-     "qty": 180000.0,
-     "unit": "tablets",
-     "std_qty": 180000.0,
-     "std_unit": "tablets",
-     "qualifier": "Exact",
-     "background": false,
-     "main": false
-    },
-    {
-     "substance": "Synthetic drugs (other)",
-     "suspected": false,
-     "original": "78kg",
-     "qty": 78.0,
-     "unit": "kg",
-     "std_qty": 78.0,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    }
-   ]
-  },
-  "lead": "The National Drug Law Enforcement Agency (NDLEA) has intercepted 21.45 kilogrammes of cocaine destined for South Africa at the Murtala Muhammed International Airport, Lagos, as part of a series of nationwide anti-narcotics operations conducted during the…",
-  "score": 40,
-  "level": "High",
-  "reasons": [
-   "Organised network or ring (+15: network, networks)",
-   "Detected at an airport or border post (+5: airport)",
-   "Many people involved: 23 (+10)",
-   "Large quantity: about 21.4 kg (+10)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-14557",
-  "primary_category": "Drug trafficking",
-  "tags": [
-   "Cargo operations"
-  ],
-  "groups": [
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-27",
-  "event_date": "2026-12-27",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "Lagos (Nigeria)",
-    "Abuja (Nigeria)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Air passenger",
-  "outcome": "Arrested",
-  "outcome_note": "",
-  "agencies": [
-   "NDLEA"
-  ],
-  "summary_text": "The National Drug Law Enforcement Agency (NDLEA) has intercepted 21.45 kilogrammes of cocaine destined for South Africa at the Murtala Muhammed International Airport, Lagos, as part of a series of nationwide anti-narcotics operations conducted during the Christmas festivities. The agency also arrested a South African national with 32.92kg of cannabis at the Nnamdi Azikiwe International Airport, Abuja, while recovering substantial quantities of controlled substances in Lagos, Kano, Bauchi, Katsina and Ekiti states.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine; Cannabis; Synthetic drugs (other)"
-     ],
-     [
-      "Confirmation status",
-      "Suspected"
-     ],
-     [
-      "Quantity and unit (original)",
-      "21.45 kilogrammes (Cocaine); 32.92kg (Cannabis); 186,600 capsules (Synthetic drugs (other)); 180,000 tramadol capsules (Synthetic drugs (other)); 78kg (Synthetic drugs (other))"
-     ],
-     [
-      "Standardised quantity",
-      "Same as original"
-     ],
-     [
-      "Quantity qualifier",
-      "Exact"
-     ],
-     [
-      "Concealment method",
-      ""
-     ],
-     [
-      "Concealment category",
-      "Luggage contents; Cargo cover load"
-     ],
-     [
-      "Shipment / transport type",
-      "Passenger baggage; Sea cargo (port)"
-     ],
-     [
-      "Declared commodity",
-      "dried fish scheduled"
-     ],
-     [
-      "Cover load / goods used as cover",
-      "fish (Frozen or fresh fish and meat)"
-     ],
-     [
-      "Origin",
-      "Thailand"
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      "South Africa"
-     ],
-     [
-      "Seizing agency",
-      "NDLEA"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Arrest; Investigation"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "South Africa"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-27"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Awaiting review",
-  "journey": {
-   "origin": "Thailand",
-   "transit": [],
-   "destination": "South Africa",
-   "interception": "Lagos Murtala Muhammed (LOS) (Nigeria)",
-   "interception_country": "Nigeria",
-   "completeness": "Complete",
-   "basis": "Explicitly stated in article",
-   "text": "Thailand → South Africa"
-  },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Cannabis",
-   "Synthetic drugs (other)"
-  ],
-  "concealment_types": [
-   "Luggage contents",
-   "Cargo cover load"
-  ],
-  "cover_goods": [
-   "Frozen or fresh fish and meat"
-  ],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "21.45 kilogrammes",
-    "qty": 21.45,
-    "unit": "kg",
-    "std_qty": 21.45,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "32.92kg",
-    "qty": 32.92,
-    "unit": "kg",
-    "std_qty": 32.92,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Synthetic drugs (other)",
-    "suspected": false,
-    "original": "186,600 capsules",
-    "qty": 186600.0,
-    "unit": "tablets",
-    "std_qty": 186600.0,
-    "std_unit": "tablets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Synthetic drugs (other)",
-    "suspected": false,
-    "original": "180,000 tramadol capsules",
-    "qty": 180000.0,
-    "unit": "tablets",
-    "std_qty": 180000.0,
-    "std_unit": "tablets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Synthetic drugs (other)",
-    "suspected": false,
-    "original": "78kg",
-    "qty": 78.0,
-    "unit": "kg",
-    "std_qty": 78.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Freedom Online",
-     "url": "https://freedomonline.com.ng/ndlea-intercepts-21-45kg-of-cocaine-at-lagos-airport-arrests-businessman-south-african/",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for synthetic drugs (other): 180,000 tramadol capsules, 186,600 capsules (may be separate seizures or totals)"
-  ],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-14537",
-   "BWO-2026-14439",
-   "BWO-2026-0618"
-  ]
- },
- {
   "title": "Amazon Leads U.S. Employers in H-1B Approvals as Trump Tightens Visa Rules",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcW9pQjR2Wmw3cXpLRHlnNkhiTGlSMGFSSGYyZHhhMFE0cW42M1lnMUcwZEZxbWNSRkZNeGlaZVdxME1vM0p1UVRlODFORnFhdjRoMENyVGItUndDR3A5czR1ZmFoTHBxNzhjY0RxOFRhZW90cXl5UC05ZXc0Z01Ma2t4ZmtNMWF3X20zZ0pLUDhkQ1pXbG54aDAwVVBORkNlYXc?oc=5",
@@ -6016,6 +5537,26 @@
    "basis": "Place of interception stated in report",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "El Telégrafo (por eliminar)",
+     "url": "https://www.eltelegrafo.com.ec/noticias/nacionales/210/policia-decomisa-mas-de-112-kilos-de-cocaina-en-el-puerto-de-posorja",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-27",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -6039,27 +5580,7 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "El Telégrafo (por eliminar)",
-     "url": "https://www.eltelegrafo.com.ec/noticias/nacionales/210/policia-decomisa-mas-de-112-kilos-de-cocaina-en-el-puerto-de-posorja",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": []
+  ]
  },
  {
   "title": "Bangladesh rises in passport ranking despite fewer visa-free destinations",
@@ -6687,27 +6208,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Canada; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "23 kilograms",
-    "qty": 23.0,
-    "unit": "kg",
-    "std_qty": 23.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -6731,6 +6231,27 @@
   "last_updated": "2026-12-27",
   "related": [
    "BWO-2026-10848"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine",
+   "Firearms"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "23 kilograms",
+    "qty": 23.0,
+    "unit": "kg",
+    "std_qty": 23.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
   ]
  },
  {
@@ -8105,13 +7626,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -8133,7 +7647,14 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Travel ban imposed on ex-DWASA MD Taqsem",
@@ -10088,512 +9609,6 @@
   "related": []
  },
  {
-  "title": "NDLEA Intercepts Cocaine Shipment Destined for South Africa",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUzBYZUwxdlBKQVlXN3VWX0EwNGtjS0ZoMTJzY1B4TjY3T1l2bVY2NmdDY0lIUWJGS0lBLUh3enc4OWtCSk80aEFYNGVTeGI2RkdRN2hHZVBsSmQzVnhfOEFjMjgwSGsyby1nT2J5WVhvR0NrMEJRdXhpVFktYWZqTi1aVWxBQQ?oc=5",
-  "date": "2026-12-27",
-  "source": "Voice of Nigeria",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Incident",
-  "categories": [
-   "Cargo operations",
-   "Drug trafficking"
-  ],
-  "matched_words": [
-   "cocaine",
-   "shipment"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [
-   "South Africa",
-   "Nigeria",
-   "Qatar",
-   "Thailand"
-  ],
-  "airports": [
-   "Lagos Murtala Muhammed (LOS)"
-  ],
-  "origin": "Thailand",
-  "destination": "South Africa",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 21.4,
-  "id": "58808c28d05d",
-  "first_seen": "2026-12-27",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "Voice of Nigeria",
-    "url": "https://von.gov.ng/ndlea-intercepts-cocaine-shipment-destined-for-south-africa/",
-    "date": "2026-12-27"
-   }
-  ],
-  "source_url": "https://von.gov.ng/ndlea-intercepts-cocaine-shipment-destined-for-south-africa/",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-27",
-   "event_date": "2026-12-24",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Incident",
-   "lead": "The National Drug Law Enforcement Agency, NDLEA, has intercepted 21.45 kilogrammes of cocaine concealed in dried fish destined for South Africa, arrested several suspects and seized large quantities of illicit drugs across the country during Christmas week…",
-   "categories": [
-    "Cargo operations",
-    "Drug trafficking"
-   ],
-   "countries": [
-    "South Africa",
-    "Nigeria",
-    "Qatar",
-    "Thailand"
-   ],
-   "airports": [
-    "Lagos Murtala Muhammed (LOS)"
-   ],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 21.4,
-   "origin": "Thailand",
-   "destination": "South Africa",
-   "terms": [
-    "airport",
-    "concealed in",
-    "networks"
-   ],
-   "agencies": [
-    "NDLEA"
-   ],
-   "outcome": "Arrested",
-   "transport": "Mixed: Air passenger, Land",
-   "location": {
-    "cities": [
-     "Lagos (Nigeria)",
-     "Abuja (Nigeria)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "The National Drug Law Enforcement Agency, NDLEA, has intercepted 21.45 kilogrammes of cocaine concealed in dried fish destined for South Africa, arrested several suspects and seized large quantities of illicit drugs across the country during Christmas week 2026. The cocaine shipment was intercepted on December 24 at the export shed of Murtala Muhammed International Airport, Lagos, during a secondary examination.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [],
-   "transit": [],
-   "interception": "Lagos Murtala Muhammed (LOS) (Nigeria)",
-   "interception_country": "Nigeria",
-   "nationality": [
-    "South Africa"
-   ],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cocaine; Cannabis; Synthetic drugs (other)"
-    ],
-    [
-     "Confirmation status",
-     "Suspected"
-    ],
-    [
-     "Quantity and unit (original)",
-     "21.45 kilogrammes (Cocaine); 19 compressed blocks; 32.92 kilogrammes (Cannabis); 6,600 capsules; 2.78 kilogrammes; 180,000 tramadol capsules (Synthetic drugs (other))"
-    ],
-    [
-     "Standardised quantity",
-     "Same as original"
-    ],
-    [
-     "Quantity qualifier",
-     "Exact"
-    ],
-    [
-     "Concealment method",
-     "concealed in dried fish destined for south africa"
-    ],
-    [
-     "Concealment category",
-     "Clothing or footwear; Luggage contents"
-    ],
-    [
-     "Shipment / transport type",
-     "Passenger baggage; Vehicle"
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     "fish (Frozen or fresh fish and meat)"
-    ],
-    [
-     "Origin",
-     "Thailand"
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "South Africa"
-    ],
-    [
-     "Seizing agency",
-     "NDLEA"
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Arrest"
-    ]
-   ],
-   "seizures": [
-    {
-     "substance": "Cocaine",
-     "suspected": false,
-     "original": "21.45 kilogrammes",
-     "qty": 21.45,
-     "unit": "kg",
-     "std_qty": 21.45,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Not reported",
-     "suspected": false,
-     "original": "19 compressed blocks",
-     "qty": 19.0,
-     "unit": "packages",
-     "std_qty": 19.0,
-     "std_unit": "packages",
-     "qualifier": "Exact",
-     "background": false,
-     "main": false
-    },
-    {
-     "substance": "Cannabis",
-     "suspected": false,
-     "original": "32.92 kilogrammes",
-     "qty": 32.92,
-     "unit": "kg",
-     "std_qty": 32.92,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    },
-    {
-     "substance": "Not reported",
-     "suspected": false,
-     "original": "6,600 capsules",
-     "qty": 6600.0,
-     "unit": "tablets",
-     "std_qty": 6600.0,
-     "std_unit": "tablets",
-     "qualifier": "Exact",
-     "background": false,
-     "main": false
-    },
-    {
-     "substance": "Not reported",
-     "suspected": false,
-     "original": "2.78 kilogrammes",
-     "qty": 2.78,
-     "unit": "kg",
-     "std_qty": 2.78,
-     "std_unit": "kg",
-     "qualifier": "Exact",
-     "background": false,
-     "main": false
-    },
-    {
-     "substance": "Synthetic drugs (other)",
-     "suspected": false,
-     "original": "180,000 tramadol capsules",
-     "qty": 180000.0,
-     "unit": "tablets",
-     "std_qty": 180000.0,
-     "std_unit": "tablets",
-     "qualifier": "Exact",
-     "background": false,
-     "main": true
-    }
-   ]
-  },
-  "lead": "The National Drug Law Enforcement Agency, NDLEA, has intercepted 21.45 kilogrammes of cocaine concealed in dried fish destined for South Africa, arrested several suspects and seized large quantities of illicit drugs across the country during Christmas week…",
-  "score": 45,
-  "level": "High",
-  "reasons": [
-   "Organised network or ring (+15: networks)",
-   "Concealment method (body, luggage, cargo) (+15: concealed in)",
-   "Detected at an airport or border post (+5: airport)",
-   "Large quantity: about 21.4 kg (+10)"
-  ],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-14537",
-  "primary_category": "Drug trafficking",
-  "tags": [
-   "Cargo operations"
-  ],
-  "groups": [
-   "Seizures & Contraband"
-  ],
-  "published": "2026-12-27",
-  "event_date": "2026-12-24",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "Lagos (Nigeria)",
-    "Abuja (Nigeria)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "Mixed: Air passenger, Land",
-  "outcome": "Arrested",
-  "outcome_note": "",
-  "agencies": [
-   "NDLEA"
-  ],
-  "summary_text": "The National Drug Law Enforcement Agency, NDLEA, has intercepted 21.45 kilogrammes of cocaine concealed in dried fish destined for South Africa, arrested several suspects and seized large quantities of illicit drugs across the country during Christmas week 2026. The cocaine shipment was intercepted on December 24 at the export shed of Murtala Muhammed International Airport, Lagos, during a secondary examination.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Seizure",
-    [
-     [
-      "Substance / item (as reported)",
-      "Cocaine; Cannabis; Synthetic drugs (other)"
-     ],
-     [
-      "Confirmation status",
-      "Suspected"
-     ],
-     [
-      "Quantity and unit (original)",
-      "21.45 kilogrammes (Cocaine); 19 compressed blocks; 32.92 kilogrammes (Cannabis); 6,600 capsules; 2.78 kilogrammes; 180,000 tramadol capsules (Synthetic drugs (other))"
-     ],
-     [
-      "Standardised quantity",
-      "Same as original"
-     ],
-     [
-      "Quantity qualifier",
-      "Exact"
-     ],
-     [
-      "Concealment method",
-      "concealed in dried fish destined for south africa"
-     ],
-     [
-      "Concealment category",
-      "Clothing or footwear; Luggage contents"
-     ],
-     [
-      "Shipment / transport type",
-      "Passenger baggage; Vehicle"
-     ],
-     [
-      "Declared commodity",
-      ""
-     ],
-     [
-      "Cover load / goods used as cover",
-      "fish (Frozen or fresh fish and meat)"
-     ],
-     [
-      "Origin",
-      "Thailand"
-     ],
-     [
-      "Transit",
-      ""
-     ],
-     [
-      "Destination",
-      "South Africa"
-     ],
-     [
-      "Seizing agency",
-      "NDLEA"
-     ],
-     [
-      "Other seized items",
-      ""
-     ],
-     [
-      "Insider signal (staff named as involved)",
-      ""
-     ],
-     [
-      "Reported valuation",
-      ""
-     ],
-     [
-      "Case development",
-      "Arrest"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "South Africa"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-27"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Awaiting review",
-  "journey": {
-   "origin": "Thailand",
-   "transit": [],
-   "destination": "South Africa",
-   "interception": "Lagos Murtala Muhammed (LOS) (Nigeria)",
-   "interception_country": "Nigeria",
-   "completeness": "Complete",
-   "basis": "Explicitly stated in article",
-   "text": "Thailand → South Africa"
-  },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Cannabis",
-   "Synthetic drugs (other)"
-  ],
-  "concealment_types": [
-   "Clothing or footwear",
-   "Luggage contents"
-  ],
-  "cover_goods": [
-   "Frozen or fresh fish and meat"
-  ],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "21.45 kilogrammes",
-    "qty": 21.45,
-    "unit": "kg",
-    "std_qty": 21.45,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "19 compressed blocks",
-    "qty": 19.0,
-    "unit": "packages",
-    "std_qty": 19.0,
-    "std_unit": "packages",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "32.92 kilogrammes",
-    "qty": 32.92,
-    "unit": "kg",
-    "std_qty": 32.92,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "6,600 capsules",
-    "qty": 6600.0,
-    "unit": "tablets",
-    "std_qty": 6600.0,
-    "std_unit": "tablets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "2.78 kilogrammes",
-    "qty": 2.78,
-    "unit": "kg",
-    "std_qty": 2.78,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   },
-   {
-    "substance": "Synthetic drugs (other)",
-    "suspected": false,
-    "original": "180,000 tramadol capsules",
-    "qty": 180000.0,
-    "unit": "tablets",
-    "std_qty": 180000.0,
-    "std_unit": "tablets",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Voice of Nigeria",
-     "url": "https://von.gov.ng/ndlea-intercepts-cocaine-shipment-destined-for-south-africa/",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-14557",
-   "BWO-2026-14439",
-   "BWO-2026-14570"
-  ]
- },
- {
   "title": "Global Immigration Rules Tighten in 2026 as Work Visas and Settlement Get Harder",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaRnhGeFRsXzhpZXlaSDB0SXNhdzg1U05mc0R1ZVVoQzlMbkFUOHFHaWxwenR3V1BDei1ZN1VfcmlwQWFtRnliSWc2VmFxMTZIUjVKa01PeVo5TW90UVRUR3VRV3RoZk5fVlE?oc=5",
@@ -12407,6 +11422,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Infobae",
+     "url": "https://www.infobae.com/republica-dominicana/2026/12/27/las-incautaciones-de-cocaina-aumentaron-un-17-este-ano-en-republica-dominicana/",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened"
+  ],
+  "last_updated": "2026-12-27",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -12490,29 +11527,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Infobae",
-     "url": "https://www.infobae.com/republica-dominicana/2026/12/27/las-incautaciones-de-cocaina-aumentaron-un-17-este-ano-en-republica-dominicana/",
-     "date": "2026-12-27",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened"
-  ],
-  "last_updated": "2026-12-27",
-  "related": []
+  ]
  },
  {
   "title": "Dominican Republic seizes Cuba-bound diesel shipment as Trump turns up pressure on Havana",
@@ -12827,11 +11842,6 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: Cuba; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -12869,7 +11879,12 @@
    "Not stated in the report: when it happened",
    "Journey only partly stated"
   ],
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Police Busts Suspected Cocaine Trafficking Ring Linked to Canada, Seize 23.2 Kilograms of Drugs",
@@ -13188,28 +12203,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Canada; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine",
-   "Firearms",
-   "Ammunition"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "23.2 kilograms",
-    "qty": 23.2,
-    "unit": "kg",
-    "std_qty": 23.2,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -13233,6 +12226,28 @@
   "last_updated": "2026-12-27",
   "related": [
    "BWO-2026-9732"
+  ],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine",
+   "Firearms",
+   "Ammunition"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "23.2 kilograms",
+    "qty": 23.2,
+    "unit": "kg",
+    "std_qty": 23.2,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": false
+   }
   ]
  },
  {
@@ -13769,26 +12784,6 @@
    "basis": "Place of interception stated in report",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cannabis",
-    "suspected": false,
-    "original": "32.92kg",
-    "qty": 32.92,
-    "unit": "kg",
-    "std_qty": 32.92,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -13810,7 +12805,27 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cannabis",
+    "suspected": false,
+    "original": "32.92kg",
+    "qty": 32.92,
+    "unit": "kg",
+    "std_qty": 32.92,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Illegal Migration Puts Pressure on the State’s Diplomacy",
@@ -14545,14 +13560,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis",
-   "Firearms"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -14574,7 +13581,15 @@
    "Not stated in the report: outcome"
   ],
   "last_updated": "2026-12-27",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis",
+   "Firearms"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "ICYMI: From the Entry/Exit System to the Iran war, these are the biggest stories in travel from 2026",
@@ -14933,6 +13948,7 @@
   "id": "0a523a8d267d",
   "first_seen": "2026-12-27",
   "other_sources": [
+   "Freedom Online",
    "The Hope Newspaper",
    "The Sun Nigeria",
    "Vanguard News",
@@ -14962,6 +13978,16 @@
    {
     "publisher": "The Hope Newspaper",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS3MyZXVBdDhGWTNzTjRwZnpXLUh1VS1XNE1yOWlGYVB3RXpadzhYOXAxTnpYWjFZZ2F5TElrMnNOZER3dDYxdHdCWGQ4VXE5Z1VnRE1FTHhsNXBGVlRYWE90eEZSbW9uVnZWZGp5S09PMlRzeFgxWnd4aTBLazd4SEw2NnhRczJLbGRmWG1BNFFmNUdzZ0lBR1k0dGd1NEk?oc=5",
+    "date": "2026-12-27"
+   },
+   {
+    "publisher": "Voice of Nigeria",
+    "url": "https://von.gov.ng/ndlea-intercepts-cocaine-shipment-destined-for-south-africa/",
+    "date": "2026-12-27"
+   },
+   {
+    "publisher": "Freedom Online",
+    "url": "https://freedomonline.com.ng/ndlea-intercepts-21-45kg-of-cocaine-at-lagos-airport-arrests-businessman-south-african/",
     "date": "2026-12-27"
    }
   ],
@@ -15187,7 +14213,9 @@
    "BWO-2026-14440",
    "BWO-2026-14448",
    "BWO-2026-14523",
+   "BWO-2026-14537",
    "BWO-2026-14542",
+   "BWO-2026-14557",
    "BWO-2026-14575"
   ],
   "primary_category": "Drug trafficking",
@@ -15363,20 +14391,36 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "Voice of Nigeria",
+     "url": "https://von.gov.ng/ndlea-intercepts-cocaine-shipment-destined-for-south-africa/",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Freedom Online",
+     "url": "https://freedomonline.com.ng/ndlea-intercepts-21-45kg-of-cocaine-at-lagos-airport-arrests-businessman-south-african/",
+     "date": "2026-12-27",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 4,
+   "supporting": 6,
    "independent": 1,
-   "relationship": "1 independent source; 4 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-27",
   "related": [
-   "BWO-2026-14557",
-   "BWO-2026-14537",
-   "BWO-2026-11034"
+   "BWO-2026-11034",
+   "BWO-2026-6354",
+   "BWO-2026-1660"
   ],
   "insider_roles": [],
   "substances": [
@@ -18132,6 +17176,33 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: France; origin not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Life Informa",
+     "url": "https://informa.life/trafico-internacional-apreensao-de-cocaina-cresce-71-no-aeroporto-de-guarulhos/",
+     "date": "2026-12-26",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "pt"
+    }
+   ],
+   "type": "News report",
+   "language": "pt",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-27",
+  "related": [
+   "BWO-2026-12015",
+   "BWO-2026-1773",
+   "BWO-2026-1754"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -18214,33 +17285,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Life Informa",
-     "url": "https://informa.life/trafico-internacional-apreensao-de-cocaina-cresce-71-no-aeroporto-de-guarulhos/",
-     "date": "2026-12-26",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "pt"
-    }
-   ],
-   "type": "News report",
-   "language": "pt",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-12015",
-   "BWO-2026-1773",
-   "BWO-2026-1754"
   ]
  },
  {
@@ -26905,315 +25949,6 @@
   ]
  },
  {
-  "title": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbW10WkZsQVVjSXBDYnBqdHdwQXYzcnYwOUd1X3AyeVE1bGZQM1MxYllLeGJ6TkJiMm5MMEEtSEZncDRXeTRLMFczQUlfX3dYVm81SlNSTWpNQW03NXdjWGU3Z2RoQ3lZU0JMWHpZOF8xNHQyZFZBQjVQNGtfSms3VUlpSUhCTk5qbzNfbXU4NDZPdEIwUEZYNVJjMmx6UnpQXzF1SHpSOENCOVVZ?oc=5",
-  "date": "2026-12-26",
-  "source": "Travels Dubai",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Update",
-  "categories": [
-   "Visa and entry policy"
-  ],
-  "matched_words": [
-   "visa rules"
-  ],
-  "action": false,
-  "document_types": [
-   "Visa"
-  ],
-  "countries": [
-   "Saudi Arabia",
-   "United Arab Emirates"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 90,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "8debed27d2c2",
-  "first_seen": "2026-12-27",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "Travels Dubai",
-    "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-    "date": "2026-12-26"
-   }
-  ],
-  "source_url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-27",
-   "event_date": "2026-12-25",
-   "event_date_quality": "approximate",
-   "read": true,
-   "kind": "Update",
-   "lead": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending…",
-   "categories": [
-    "Visa and entry policy"
-   ],
-   "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates"
-   ],
-   "airports": [],
-   "document_types": [
-    "Visa"
-   ],
-   "documents_count": 90,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [
-    "biometric"
-   ],
-   "agencies": [],
-   "outcome": "",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Dubai (United Arab Emirates)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending the permitted stay for single-entry visitors from 30 to 90 days and removing occupation-based restrictions for expatriates living in Gulf Cooperation Council (GCC) countries.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Policy update",
-     [
-      [
-       "Issuing authority",
-       "European Union"
-      ],
-      [
-       "Affected travellers / documents",
-       "tourists"
-      ],
-      [
-       "Announcement date (publication)",
-       "2026-12-26"
-      ],
-      [
-       "Effective date",
-       "30 To 90 (as stated)"
-      ],
-      [
-       "Exceptions",
-       ""
-      ],
-      [
-       "Status",
-       "Active / in force"
-      ],
-      [
-       "Official guidance link",
-       "https://travel-europe.europa.eu/"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     ""
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending…",
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-14499",
-  "primary_category": "Visa and entry policy",
-  "tags": [],
-  "groups": [
-   "Policy & Systems"
-  ],
-  "published": "2026-12-26",
-  "event_date": "2026-12-25",
-  "event_date_quality": "approximate",
-  "location": {
-   "cities": [
-    "Dubai (United Arab Emirates)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Saudi Arabia eases tourist visa rules, UAE residents get more flexibility New eligibility categories include eventgoers, credit card holders and domestic workers DUBAI – Saudi Arabia has introduced sweeping changes to its tourist visa regulations, extending the permitted stay for single-entry visitors from 30 to 90 days and removing occupation-based restrictions for expatriates living in Gulf Cooperation Council (GCC) countries.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      "European Union"
-     ],
-     [
-      "Affected travellers / documents",
-      "tourists"
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-12-26"
-     ],
-     [
-      "Effective date",
-      "30 To 90 (as stated)"
-     ],
-     [
-      "Exceptions",
-      ""
-     ],
-     [
-      "Status",
-      "Active / in force"
-     ],
-     [
-      "Official guidance link",
-      "https://travel-europe.europa.eu/"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-27"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Travels Dubai",
-     "url": "https://www.travelsdubai.com/26-Dec-2026/saudi-arabia-eases-tourist-visa-rules-uae-residents-get-flexibility",
-     "date": "2026-12-26",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [],
-  "last_updated": "2026-12-27",
-  "related": [
-   "BWO-2026-14250",
-   "BWO-2026-14210"
-  ]
- },
- {
   "title": "Lifting the travel ban due to tax debt: How to understand the 180-day period and the June 30, 2028 deadline?",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTDNFT3l0V0NZeXIzLVA1c1pxclMyMmUzSEVCcFU0N2dsOUphY1V2bm9ET29GR25rUk5sWS04bTQ0cmE1bEJQWGx6eS1XUmhWQUgyM09Zc0FYeDZfQWxIZVNwMEMyODJCc1BzMU5YSmktZF95VHM0X0tWT0FiZEo5cGVSX1g0WWVlQVFCUW5Gd2MwM3YwTmpXYmdpQXJMaENhNnFNLTQ1SFdFNkNrUlE?oc=5",
@@ -29105,6 +27840,7 @@
    "BWO-2026-14257",
    "BWO-2026-14369",
    "BWO-2026-14407",
+   "BWO-2026-14499",
    "BWO-2026-14513"
   ],
   "primary_category": "Visa and entry policy",
@@ -29238,7 +27974,6 @@
   "uncertainty": [],
   "last_updated": "2026-12-26",
   "related": [
-   "BWO-2026-14499",
    "BWO-2026-7464"
   ]
  },
@@ -37416,9 +36151,7 @@
   },
   "uncertainty": [],
   "last_updated": "2026-12-26",
-  "related": [
-   "BWO-2026-14499"
-  ],
+  "related": [],
   "merged_ids": [
    "BWO-2026-14347",
    "BWO-2026-14452",
@@ -309860,9 +308593,9 @@
   ],
   "last_updated": "2026-12-20",
   "related": [
-   "BWO-2026-14557",
    "BWO-2026-9366",
-   "BWO-2026-3769"
+   "BWO-2026-3769",
+   "BWO-2026-1939"
   ],
   "insider_roles": [],
   "substances": [
@@ -397394,7 +396127,7 @@
   "related": [
    "BWO-2026-1660",
    "BWO-2026-5634",
-   "BWO-2026-14557"
+   "BWO-2026-14439"
   ],
   "source_url": "https://leadership.ng/court-jails-south-african-kenyan-15-years-each-for-trafficking-50kg-of-cannabis/",
   "lead": "The Federal High Court in Lagos has sentenced a South African professional golfer, Grobler Henlo, and a Kenyan chef, Abubakar Njambi, to 15 years’ imprisonment each for trafficking 50.40 kilogrammes of cannabis from Johannesburg, South Africa, to Nigeria.",
@@ -638408,9 +637141,9 @@
   ],
   "last_updated": "2026-12-14",
   "related": [
-   "BWO-2026-14557",
    "BWO-2026-11887",
-   "BWO-2026-3769"
+   "BWO-2026-3769",
+   "BWO-2026-0618"
   ],
   "lead": "Bolivian Grandmother Arrested With 5kg Cocaine At Enugu Airport Operatives of the National Drug Law Enforcement Agency (NDLEA) have arrested a 45-year-old Bolivian grandmother after discovering 5kg of cocaine concealed in a specially constructed compartment…",
   "insider_roles": [],
@@ -912604,12 +911337,6 @@
     "field": "countries",
     "from": [
      "Ecuador",
-     "Colombia",
-     "Turkey",
-     "Netherlands",
-     "Portugal",
-     "Spain",
-     "Italy",
      "Dominican Republic"
     ],
     "to": [
@@ -934349,14 +933076,14 @@
    },
    {
     "field": "origin",
-    "from": "Mexico",
+    "from": "Not reported",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "United States",
+    "from": "Mexico",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -954076,13 +952803,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Cayman News Service",
+     "url": "https://caymannewsservice.com/2026/11/suspected-smugglers-charged-over-ganja-and-cocaine/",
+     "date": "2026-11-26",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-2425: Suspected smugglers charged over ganja and cocaine (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-2425"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -954099,9 +952835,10 @@
   "duplicates": [
    "BWO-2026-2425",
    "BWO-2026-2425",
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1199405,10 +1198142,10 @@
   ],
   "summary_text": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday. The JCF said that its Firearms and Narcotics Investigation Division (FNID) carried out the arrests as part of intensified efforts to protect Jamaica’s borders and enforce immigration laws.",
   "caribbean_connection": [
-   "Destination (Jamaica)"
+   "Occurred in or named: Jamaica"
   ],
   "jamaica_connection": [
-   "Journey bound for Jamaica"
+   "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
   "specialist": [],
   "nationality": [
@@ -1199435,7 +1198172,6 @@
      "Drug trafficking",
      "Firearms and ammunition",
      "Immigration enforcement",
-     "Irregular migration",
      "Visa and entry policy"
     ],
     "to": [
@@ -1199447,7 +1198183,7 @@
    },
    {
     "field": "destination",
-    "from": "Jamaica",
+    "from": "Not reported",
     "to": "Jamaica",
     "by": "Tiffany",
     "date": "2026-12-10"
@@ -1199488,13 +1198224,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Limapagi",
+     "url": "https://www.limapagi.id/en/jamaica-haitians-border-security-arrests",
+     "date": "2026-12-01",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-4044: Jamaica Arrests 13 Haitians Amid Rising Border Security Concerns (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-4044"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1199511,9 +1198256,10 @@
   "duplicates": [
    "BWO-2026-4044",
    "BWO-2026-4044",
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
   "arrival": [
    "Haiti"
   ],
@@ -1262719,8 +1261465,8 @@
   ],
   "related": [
    "BWO-2026-14570",
-   "BWO-2026-14557",
-   "BWO-2026-14537"
+   "BWO-2026-14439",
+   "BWO-2026-11034"
   ],
   "seizure_background": false,
   "review_seizure": {},
@@ -1592173,8 +1590919,8 @@
   "last_updated": "2026-12-05",
   "related": [
    "BWO-2026-1660",
-   "BWO-2026-14557",
-   "BWO-2026-14537"
+   "BWO-2026-14439",
+   "BWO-2026-11034"
   ],
   "specialist": [
    [
@@ -1637394,13 +1636140,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "WIOD",
+     "url": "https://wiod.iheart.com/alternate/amp/2026-11-18-us-coast-guard-offloads-more-than-18-million-in-cocaine-at-miami-beach-station/",
+     "date": "2026-11-18",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-1369: U.S. Coast Guard Offloads More Than $18 Million in Cocaine at Miami Beach Station (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-1369"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1637416,9 +1636171,10 @@
   "duplicates": [
    "BWO-2026-1369",
    "BWO-2026-1369",
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
@@ -1682136,8 +1680892,8 @@
   "last_updated": "2026-12-05",
   "related": [
    "BWO-2026-1205",
-   "BWO-2026-14557",
-   "BWO-2026-0618"
+   "BWO-2026-0618",
+   "BWO-2026-14570"
   ],
   "article": {
    "tried": true,
@@ -1697515,8 +1696271,8 @@
   "last_updated": "2026-12-05",
   "related": [
    "BWO-2026-14570",
-   "BWO-2026-14537",
-   "BWO-2026-14459"
+   "BWO-2026-14459",
+   "BWO-2026-1224"
   ],
   "article": {
    "tried": true,
@@ -1805938,9 +1804694,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-12-01",
   "related": [
-   "BWO-2026-14557",
    "BWO-2026-1199",
-   "BWO-2026-14570"
+   "BWO-2026-14570",
+   "BWO-2026-14439"
   ],
   "specialist": [
    [
