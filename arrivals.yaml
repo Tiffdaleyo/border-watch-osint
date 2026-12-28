@@ -32,7 +32,7 @@ figures:
 # The paragraph under the figures. No totals here: the figure above is the only one the page gives for arrests.
 context:
   title: "The border security challenge"
-  text: "The Minister of National Security and the Jamaica Constabulary Force have publicly described several difficulties. The Minister has said that many boats can be intercepted, but not all of them. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
+  text: "The Minister of National Security and the Jamaica Constabulary Force have publicly described several difficulties. The Minister has said that many people arriving are intercepted, but that not all can be. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
   sources:
     - source: "Jamaica Observer, 25 Nov 2026"
       url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
