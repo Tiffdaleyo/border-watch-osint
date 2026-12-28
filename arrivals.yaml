@@ -15,7 +15,7 @@ checked: 2026-12-27        # the day somebody last looked through the news for t
 figures:
   - value: "About 160"
     label: "Haitians arrested in 2026"
-    detail: "In 24 incidents, 1 January to 1 December. The police count a few days earlier was 148 people in 22 incidents."
+    detail: "In 24 incidents, 1 January to 1 December. Most faced charges under the Aliens Act."
     source: "Jamaica Gleaner, 1 Dec 2026"
     url: "https://jamaica-gleaner.com/article/news/20261201/border-watch-un-warns-mounting-haiti-deportations-putting-pressure-resources"
   - value: "More than 100"
@@ -29,6 +29,16 @@ figures:
     source: "Jamaica Gleaner, 13 Sep 2026"
     url: "https://jamaica-gleaner.com/article/news/20260913/fleeing-cuba-finding-jamaica"
 
+# The paragraph under the figures. No totals here: the figure above is the only one the page gives for arrests.
+context:
+  title: "The border security challenge"
+  text: "The Ministry of National Security and the Jamaica Constabulary Force say they face more than the arrivals themselves. The Minister has said that many boats can be intercepted, but not all of them. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
+  sources:
+    - source: "Jamaica Observer, 25 Nov 2026"
+      url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
+    - source: "The Philadelphia Inquirer, 30 Nov 2026"
+      url: "https://www.inquirer.com/news/nation-world/jamaica-haiti-border-security-warning-gangs-immigration-el-salvador-20261130.html"
+
 timeline:
   - date: 2026-12-21
     date_note: reported
@@ -39,6 +49,14 @@ timeline:
     text: "Man who came by boat in 2018 fined for illegal entry. The judge said he stays in custody until the fine is paid or his return is arranged."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/12/21/marrying-jcan-doesnt-help-judge-tells-haitian/"
+  - date: 2026-12-06
+    type: Found inland
+    nationality: Haiti
+    people: 4
+    where: "Duhaney Drive, St Andrew"
+    text: "In a car stopped at a police checkpoint. Held while police checked how they entered."
+    source: "Irie FM"
+    url: "https://iriefm.net/four-haitian-nationals-arrested-in-st-andrew/"
   - date: 2026-11-29
     type: Found inland
     nationality: Haiti
@@ -72,6 +90,15 @@ timeline:
     text: "Stopped on the main road. Police were looking into how the group arrived and whether anyone local helped."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/10/09/22-haitians-apprehended-across-three-parishes-one-week/"
+  - date: 2026-10-02
+    date_note: about this date
+    type: Found inland
+    nationality: Haiti
+    people: 2
+    where: "St Elizabeth"
+    text: "Detained during a ganja operation, suspected of entering illegally. The report gives no year; its dates fit 2026."
+    source: "RJR News"
+    url: "https://radiojamaicanewsonline.com/local/large-quantity-of-ganja-seized-several-detained-in-st-elizabeth"
   - date: 2026-09-29
     type: Found inland
     nationality: Haiti
@@ -80,6 +107,14 @@ timeline:
     text: "Two groups found on the same day. The seven in Ocho Rios were on a bus."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/10/09/22-haitians-apprehended-across-three-parishes-one-week/"
+  - date: 2026-08-29
+    type: Found inland
+    nationality: Haiti
+    people: 6
+    where: "Rock, Falmouth, Trelawny"
+    text: "Stopped in a car with a Jamaican driver. Five had wet clothes and luggage."
+    source: "Nationwide 90FM"
+    url: "https://nationwideradiojm.com/six-haitians-one-jamaican-detained-in-falmouth/"
   - date: 2026-08-24
     type: Landing
     nationality: Cuba
@@ -97,6 +132,7 @@ timeline:
     source: "Jamaica Gleaner"
     url: "https://jamaica-gleaner.com/article/news/20260801/deportation-orders-issued-haitians-found-old-harbour-lawyer-mount-legal"
   - date: 2026-07-17
+    date_note: "16 or 17 July"
     type: Landing
     nationality: Haiti
     people: 8
@@ -138,6 +174,22 @@ timeline:
     text: "Pleaded guilty to illegal entry. Fined and ordered deported."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/04/19/another-haitian-entered-island-illegally-ordered-deported/"
+  - date: 2026-03-06
+    type: Found inland
+    nationality: Haiti
+    people: 2
+    where: "Montpelier and Cambridge, St James"
+    text: "Two men found separately, who had come by boat in 2025 and 2023. Both were fined and ordered deported."
+    source: "Jamaica Observer"
+    url: "https://www.jamaicaobserver.com/2026/03/16/haitians-fined-ordered-deported/"
+  - date: 2026-02-28
+    type: Found inland
+    nationality: Haiti
+    people: 3
+    where: "Old Harbour Bay, St Catherine"
+    text: "Found in a shed on the fishing beach. They pleaded guilty to illegal entry, and immigration was arranging their departure."
+    source: "Jamaica Gleaner"
+    url: "https://jamaica-gleaner.com/article/news/20260418/haitians-guilty-illegal-entry-jamaica"
   - date: 2026-01-10
     date_note: reported
     type: Court

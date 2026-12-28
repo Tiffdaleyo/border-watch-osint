@@ -101,7 +101,8 @@
   .arrfig { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:10px 0 14px; }
   .arrfig div { background:var(--panel2); border:1px solid var(--line); border-radius:10px; padding:12px 14px; font-size:12.5px; line-height:1.45; color:var(--muted); }
   .arrfig b { display:block; font-size:26px; line-height:1.1; color:var(--ink); } .arrfig strong { display:block; color:var(--ink); font-size:13.5px; margin:3px 0; }
-  .arrfig a, .arr a { color:var(--accent); }
+  .arrctx { font-size:13.5px; line-height:1.55; margin:0 0 16px; max-width:900px; } .arrctx h3 { font-size:14px; margin:0 0 4px; } .arrctx p { margin:0 0 4px; }
+  .arrfig a, .arrctx a, .arr a { color:var(--accent); }
   .arr { list-style:none; margin:10px 0 0; padding:0; }
   .arr li { display:grid; grid-template-columns:112px 1fr; gap:4px 14px; padding:11px 0; border-top:1px solid var(--line); font-size:13.5px; line-height:1.45; }
   .arr .dt { color:var(--muted); font-variant-numeric:tabular-nums; } .arr .dt small { display:block; font-size:11px; color:var(--dim); }
@@ -365,6 +366,7 @@
       <h2>2026 so far: what has been reported</h2>
       <div class="sub">Put together from the linked articles, last updated <span id="arrdate"></span>. These figures and the timeline do not change with the filters above.</div>
       <div class="arrfig" id="arrfig"></div>
+      <div class="arrctx" id="arrctx" hidden></div>
       <div class="head"><h2>Timeline</h2><div class="arrbtn" id="arrbtn"></div></div>
       <ul class="arr" id="arr"></ul>
       <p class="lk-note"><b>How to read this:</b> the timeline lists only cases found in public news, so it is not complete and its numbers do not add up to the totals above. Nationality is shown because the reports state it. It never affects review priority, and it says nothing about any one person. New reports are collected every day and appear in All reports below.</p>
@@ -1425,6 +1427,10 @@ function drawArrivals(nat) {
   const link = x => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>`;
   $("arrdate").textContent = day(A.checked);
   $("arrfig").innerHTML = A.figures.map(x => `<div><b>${esc(x.value)}</b><strong>${esc(x.label)}</strong>${esc(x.detail)} ${link(x)}</div>`).join("");
+  if (A.context) {
+    $("arrctx").innerHTML = `<h3>${esc(A.context.title)}</h3><p>${esc(A.context.text)}</p>${A.context.sources.map(link).join(" · ")}`;
+    $("arrctx").hidden = false;
+  }
   const nats = [...new Set(all.map(x => x.nationality))].sort();
   $("arrbtn").innerHTML = [["", "All"], ...nats.map(n => [n, "From " + n]), ["Return", "Returns"]].map(([v, l]) =>
     `<button data-v="${esc(v)}" class="${v === nat ? "on" : ""}">${esc(l)}</button>`).join("");

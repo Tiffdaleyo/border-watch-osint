@@ -120,4 +120,5 @@ def load(path):
     for x in d.get("timeline") or []:
         x["date"] = str(x["date"])
     return {"checked": str(d.get("checked", "")), "figures": d.get("figures") or [],
+            "context": d.get("context"),
             "timeline": sorted(d.get("timeline") or [], key=lambda x: x["date"], reverse=True)}
