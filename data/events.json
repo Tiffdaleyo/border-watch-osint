@@ -78968,6 +78968,146 @@
   "lead": "The Enforcement Directorate (ED) has approached the Delhi High Court challenging the discharge of Congress MP Karti P Chidambaram and other accused in a money laundering case linked to the alleged Chinese visa scam."
  },
  {
+  "title": "JCF removes 11 international fugitives from the island in 2026",
+  "summary": "The Jamaica Constabulary Force (JCF) says 11 internationally wanted people have been removed from Jamaica so far in 2026. Eight were extradited to face criminal proceedings overseas, two foreign nationals were deported, and one person was repatriated in a joint operation with the US Marshals Service. They were wanted by law enforcement in the United States, Canada and the Cayman Islands.",
+  "url": "https://iriefm.net/jcf-removes-11-international-fugitives-from-the-island-in-2026/",
+  "date": "2026-12-24",
+  "source": "IRIE FM",
+  "lang": "en",
+  "via": "Added by hand",
+  "kind": "Update",
+  "categories": [
+   "Deportation and returns",
+   "INTERPOL and watch lists"
+  ],
+  "matched_words": [
+   "deported",
+   "extradited"
+  ],
+  "action": false,
+  "document_types": [],
+  "countries": [
+   "Jamaica",
+   "United States",
+   "Canada",
+   "Cayman Islands"
+  ],
+  "airports": [],
+  "origin": "Jamaica",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 11,
+  "weight_kg": 0,
+  "id": "c6a5b2c67342",
+  "first_seen": "2026-12-28",
+  "source_url": "https://iriefm.net/jcf-removes-11-international-fugitives-from-the-island-in-2026/",
+  "article": {
+   "tried": true
+  },
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
+  "home": true,
+  "region": true,
+  "event_id": "BWO-2026-14575",
+  "primary_category": "INTERPOL and watch lists",
+  "tags": [
+   "Deportation and returns"
+  ],
+  "groups": [
+   "Migration & Facilitation",
+   "Border Integrity"
+  ],
+  "published": "2026-12-24",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "The Jamaica Constabulary Force (JCF) says 11 internationally wanted people have been removed from Jamaica so far in 2026. Eight were extradited to face criminal proceedings overseas, two foreign nationals were deported, and one person was repatriated in a joint operation with the US Marshals Service. They were wanted by law enforcement in the United States, Canada and the Cayman Islands.",
+  "caribbean_connection": [
+   "Origin (Jamaica)"
+  ],
+  "jamaica_connection": [
+   "Journey started in Jamaica"
+  ],
+  "specialist": [
+   [
+    "Wanted-person interception",
+    [
+     [
+      "Notice or warrant",
+      ""
+     ],
+     [
+      "Agency reporting it",
+      ""
+     ],
+     [
+      "Stated basis",
+      ""
+     ],
+     [
+      "Reported outcome",
+      "Extradited; Deported / handed over"
+     ]
+    ]
+   ]
+  ],
+  "sources": [
+   {
+    "publisher": "IRIE FM",
+    "url": "https://iriefm.net/jcf-removes-11-international-fugitives-from-the-island-in-2026/",
+    "date": "2026-12-24",
+    "lang": "en"
+   }
+  ],
+  "nationality": [],
+  "corrections": [],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Awaiting review",
+  "journey": {
+   "origin": "Jamaica",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Stated in headline or summary",
+   "text": "Origin: Jamaica; destination not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "IRIE FM",
+     "url": "https://iriefm.net/jcf-removes-11-international-fugitives-from-the-island-in-2026/",
+     "date": "2026-12-24",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-28",
+  "related": []
+ },
+ {
   "title": "US targets four Guatemalan presidential hopefuls with visa restrictions",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYXprTnJfNjVTVno3SzlTRUVQOENuNXhzT3doTWdIS3BBd3U2MzA3clZ1QWNqZElzMTNzZFd0N2ZGZkRRQ2VoVmp2bWtjd0wyUmFRVXRKUlF0Szd6Ui1sVHhTcE1XSE5zb1Jnc1d0RDF6Nkx6OWtySUMyRzg0cTVSRGZDa1lUanpSbmlBQXM4WE9Kd1lwZndjeA?oc=5",
@@ -952818,7 +952958,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -952838,9 +952978,10 @@
    "BWO-2026-2425",
    "BWO-2026-2425",
    "BWO-2026-2425",
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1198241,7 +1198382,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1198261,9 +1198402,10 @@
    "BWO-2026-4044",
    "BWO-2026-4044",
    "BWO-2026-4044",
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
   "arrival": [
    "Haiti"
   ],
@@ -1636159,7 +1636301,7 @@
    "language": "English",
    "supporting": 1,
    "independent": 1,
-   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1636178,9 +1636320,10 @@
    "BWO-2026-1369",
    "BWO-2026-1369",
    "BWO-2026-1369",
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
