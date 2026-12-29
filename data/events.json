@@ -342,8 +342,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -684,6 +684,416 @@
   "related": []
  },
  {
+  "title": "Rs715,000 recovered in work visa fraud case",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUk1Ud19pUWRQUXpPZGY1aHZoTC1yakw1Q1loejhDSmxxVmZLTXF6U0pWT2FoaV9VVTM3Uk9VcGdnSzh5OXFlRm9lUENRc3JteUxfS2t6VnNqbzBmbWwzMHRoOFRvcW1qZzhiSnRMNkJTZzEwOVdQMnFRQ2VsWmN5QVMtWHYzYnc?oc=5",
+  "date": "2026-12-28",
+  "source": "The News Pakistan",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Document fraud",
+   "Human trafficking",
+   "Supporting-document fraud",
+   "Visa and entry policy"
+  ],
+  "matched_words": [
+   "visa fraud",
+   "work visa"
+  ],
+  "action": false,
+  "document_types": [
+   "Visa"
+  ],
+  "countries": [
+   "New Zealand",
+   "Pakistan"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "f0cad2f8ffd2",
+  "first_seen": "2026-12-29",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "The News Pakistan",
+    "url": "https://www.thenews.pk/print/1457139-rs715-000-recovered-in-work-visa-fraud-case",
+    "date": "2026-12-28"
+   }
+  ],
+  "source_url": "https://www.thenews.pk/print/1457139-rs715-000-recovered-in-work-visa-fraud-case",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Incident",
+   "lead": "The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle, Karachi, has recovered and returned Rs715,000 to a citizen who had allegedly been defrauded by a consultancy firm on the pretext of arranging a New Zealand work visa.",
+   "categories": [
+    "Document fraud",
+    "Human trafficking",
+    "Supporting-document fraud",
+    "Visa and entry policy"
+   ],
+   "countries": [
+    "New Zealand",
+    "Pakistan"
+   ],
+   "airports": [],
+   "document_types": [
+    "Visa"
+   ],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [
+    "human trafficking"
+   ],
+   "agencies": [
+    "FIA"
+   ],
+   "outcome": "Charged",
+   "transport": "",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle, Karachi, has recovered and returned Rs715,000 to a citizen who had allegedly been defrauded by a consultancy firm on the pretext of arranging a New Zealand work visa. According to an FIA spokesperson, the complainant had lodged a complaint through the Pakistan Citizen Portal against Nail Consultant, located in Sector G-11/3, Islamabad, alleging that the firm had received Rs715,000 from him for New Zealand work visa processing.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Document fraud",
+     [
+      [
+       "Document type",
+       "Visa"
+      ],
+      [
+       "Issuing country of the document",
+       ""
+      ],
+      [
+       "Reported fraud method",
+       ""
+      ],
+      [
+       "Number of documents",
+       ""
+      ],
+      [
+       "Blank versus issued documents",
+       ""
+      ],
+      [
+       "Detection stage",
+       "Visa or document application"
+      ]
+     ]
+    ],
+    [
+     "Visa / permit fraud",
+     [
+      [
+       "Visa or permit type",
+       "Work visa / permit"
+      ],
+      [
+       "Purported issuing authority",
+       ""
+      ],
+      [
+       "Reported method",
+       "Forged approval or letter"
+      ]
+     ]
+    ],
+    [
+     "Human trafficking",
+     [
+      [
+       "Reported exploitation type",
+       ""
+      ],
+      [
+       "Potential / suspected victims (as stated)",
+       ""
+      ],
+      [
+       "Identified / rescued victims (as stated)",
+       ""
+      ],
+      [
+       "Assistance or referral reported",
+       ""
+      ],
+      [
+       "Proceedings",
+       "Charged"
+      ]
+     ]
+    ]
+   ],
+   "transit": [
+    "Pakistan"
+   ],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     "FIA"
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Charged; Investigation"
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle, Karachi, has recovered and returned Rs715,000 to a citizen who had allegedly been defrauded by a consultancy firm on the pretext of arranging a New Zealand work visa.",
+  "score": 15,
+  "level": "Low",
+  "reasons": [
+   "Exploitation or trafficking indicators (+15: human trafficking)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14847",
+  "primary_category": "Human trafficking",
+  "tags": [
+   "Document fraud",
+   "Supporting-document fraud",
+   "Visa and entry policy"
+  ],
+  "groups": [
+   "Document & Identity Fraud",
+   "Human Trafficking",
+   "Policy & Systems"
+  ],
+  "published": "2026-12-28",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "Charged",
+  "outcome_note": "",
+  "agencies": [
+   "FIA"
+  ],
+  "summary_text": "The Federal Investigation Agency’s (FIA) Anti-Human Trafficking Circle, Karachi, has recovered and returned Rs715,000 to a citizen who had allegedly been defrauded by a consultancy firm on the pretext of arranging a New Zealand work visa. According to an FIA spokesperson, the complainant had lodged a complaint through the Pakistan Citizen Portal against Nail Consultant, located in Sector G-11/3, Islamabad, alleging that the firm had received Rs715,000 from him for New Zealand work visa processing.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "exploitation": [],
+  "victim_assistance": "",
+  "specialist": [
+   [
+    "Document fraud",
+    [
+     [
+      "Document type",
+      "Visa"
+     ],
+     [
+      "Issuing country of the document",
+      ""
+     ],
+     [
+      "Reported fraud method",
+      ""
+     ],
+     [
+      "Number of documents",
+      ""
+     ],
+     [
+      "Blank versus issued documents",
+      ""
+     ],
+     [
+      "Detection stage",
+      "Visa or document application"
+     ]
+    ]
+   ],
+   [
+    "Visa / permit fraud",
+    [
+     [
+      "Visa or permit type",
+      "Work visa / permit"
+     ],
+     [
+      "Purported issuing authority",
+      ""
+     ],
+     [
+      "Reported method",
+      "Forged approval or letter"
+     ]
+    ]
+   ],
+   [
+    "Human trafficking",
+    [
+     [
+      "Reported exploitation type",
+      ""
+     ],
+     [
+      "Potential / suspected victims (as stated)",
+      ""
+     ],
+     [
+      "Identified / rescued victims (as stated)",
+      ""
+     ],
+     [
+      "Assistance or referral reported",
+      ""
+     ],
+     [
+      "Proceedings",
+      "Charged"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [
+    "Pakistan"
+   ],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Transit: Pakistan; origin not reported; destination not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "The News Pakistan",
+     "url": "https://www.thenews.pk/print/1457139-rs715-000-recovered-in-work-visa-fraud-case",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-29",
+  "related": [
+   "BWO-2026-11524",
+   "BWO-2026-0833",
+   "BWO-2026-12757"
+  ]
+ },
+ {
   "title": "Argentina dismantles cocaine ring linked to Bolivian flights",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWRvaC1sWWxNWEpTVkJFTzA5OXlNdktKYkxSS1BtWk1tV0YxSWRDWUhSajJZVTN1a2tXQlFfVG9VNzNlSDhaMGhVektvRHdlS3FrQ0k0ZzJSa2VMdUZPNVhsclZZOXVadGpUQjEtb2ZuM0FaZDlodFA2Y0V1VzQ2bWtZZ0VuOHNp?oc=5",
@@ -720,8 +1130,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -1230,8 +1640,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -2448,6 +2858,300 @@
   "related": []
  },
  {
+  "title": "भारतीयों के लिए वीजा फ्री एंट्री दे रहे हैं ये खूबसूरत देश , जानें से पहले देखें ये जरूरी गाइडलाइन | Visa Free Entry Countries For Indians Essential Guidelines Before Travel",
+  "summary": "",
+  "url": "https://www.punjabkesari.com/travel/visa-free-entry-countries-for-indians-essential-guidelines-before-travel/",
+  "date": "2026-12-28",
+  "source": "punjabkesari.com",
+  "lang": "hi",
+  "via": "GDELT",
+  "kind": "Update",
+  "categories": [
+   "Visa and entry policy"
+  ],
+  "matched_words": [
+   "visa free"
+  ],
+  "action": false,
+  "document_types": [
+   "Visa"
+  ],
+  "countries": [],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "e452d7546a47",
+  "first_seen": "2026-12-29",
+  "source_url": "https://www.punjabkesari.com/travel/visa-free-entry-countries-for-indians-essential-guidelines-before-travel/",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Update",
+   "lead": "à¤¬à¤¹à¥à¤¤ à¤¸à¥ à¤²à¥à¤ à¤à¤¸à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¤, à¤à¥ à¤µà¤¿à¤¦à¥à¤¶ à¤à¥à¤®à¤¨à¤¾ à¤¤à¥ à¤à¤¾à¤¹à¤¤à¥ à¤¹à¥à¤, à¤²à¥à¤à¤¿à¤¨ à¤¬à¤à¤ à¤à¤° à¤µà¥à¤à¤¾ à¤à¥ à¤µà¤à¤¹ à¤¸à¥ à¤à¤¨à¤à¤¾ à¤ªà¥à¤²à¤¾à¤¨ à¤¬à¤¾à¤°-à¤¬à¤¾à¤° à¤à¥à¤à¤¸à¤¿à¤² à¤¹à¥ à¤à¤¾à¤¤à¤¾…",
+   "categories": [
+    "Visa and entry policy"
+   ],
+   "countries": [],
+   "airports": [],
+   "document_types": [
+    "Visa"
+   ],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [],
+   "agencies": [],
+   "outcome": "",
+   "transport": "",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "à¤¬à¤¹à¥à¤¤ à¤¸à¥ à¤²à¥à¤ à¤à¤¸à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¤, à¤à¥ à¤µà¤¿à¤¦à¥à¤¶ à¤à¥à¤®à¤¨à¤¾ à¤¤à¥ à¤à¤¾à¤¹à¤¤à¥ à¤¹à¥à¤, à¤²à¥à¤à¤¿à¤¨ à¤¬à¤à¤ à¤à¤° à¤µà¥à¤à¤¾ à¤à¥ à¤µà¤à¤¹ à¤¸à¥ à¤à¤¨à¤à¤¾ à¤ªà¥à¤²à¤¾à¤¨ à¤¬à¤¾à¤°-à¤¬à¤¾à¤° à¤à¥à¤à¤¸à¤¿à¤² à¤¹à¥ à¤à¤¾à¤¤à¤¾ à¤¹à¥, à¤²à¥à¤à¤¿à¤¨ à¤à¥à¤¯à¤¾ à¤à¤ª à¤à¤¾à¤¨à¤¤à¥ à¤¹à¥à¤ à¤à¤¿ à¤à¤¾à¤°à¤¤ à¤à¥ à¤à¤¸-à¤ªà¤¾à¤¸ à¤à¤¸à¥ à¤à¤ à¤¦à¥à¤¶ à¤¹à¥à¤, à¤à¤¹à¤¾à¤ à¤à¤¾à¤°à¤¤à¥à¤¯ à¤¨à¤¾à¤à¤°à¤¿à¤ à¤à¥ à¤à¤à¤à¥à¤°à¥ à¤«à¥à¤°à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¥¤ à¤¦à¤¿à¤¸à¤à¤¬à¤° 2026 à¤à¥…",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Policy update",
+     [
+      [
+       "Issuing authority",
+       ""
+      ],
+      [
+       "Affected travellers / documents",
+       ""
+      ],
+      [
+       "Announcement date (publication)",
+       "2026-12-28"
+      ],
+      [
+       "Effective date",
+       ""
+      ],
+      [
+       "Exceptions",
+       ""
+      ],
+      [
+       "Status",
+       ""
+      ],
+      [
+       "Official guidance link",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "à¤¬à¤¹à¥à¤¤ à¤¸à¥ à¤²à¥à¤ à¤à¤¸à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¤, à¤à¥ à¤µà¤¿à¤¦à¥à¤¶ à¤à¥à¤®à¤¨à¤¾ à¤¤à¥ à¤à¤¾à¤¹à¤¤à¥ à¤¹à¥à¤, à¤²à¥à¤à¤¿à¤¨ à¤¬à¤à¤ à¤à¤° à¤µà¥à¤à¤¾ à¤à¥ à¤µà¤à¤¹ à¤¸à¥ à¤à¤¨à¤à¤¾ à¤ªà¥à¤²à¤¾à¤¨ à¤¬à¤¾à¤°-à¤¬à¤¾à¤° à¤à¥à¤à¤¸à¤¿à¤² à¤¹à¥ à¤à¤¾à¤¤à¤¾…",
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14846",
+  "primary_category": "Visa and entry policy",
+  "tags": [],
+  "groups": [
+   "Policy & Systems"
+  ],
+  "published": "2026-12-28",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "à¤¬à¤¹à¥à¤¤ à¤¸à¥ à¤²à¥à¤ à¤à¤¸à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¤, à¤à¥ à¤µà¤¿à¤¦à¥à¤¶ à¤à¥à¤®à¤¨à¤¾ à¤¤à¥ à¤à¤¾à¤¹à¤¤à¥ à¤¹à¥à¤, à¤²à¥à¤à¤¿à¤¨ à¤¬à¤à¤ à¤à¤° à¤µà¥à¤à¤¾ à¤à¥ à¤µà¤à¤¹ à¤¸à¥ à¤à¤¨à¤à¤¾ à¤ªà¥à¤²à¤¾à¤¨ à¤¬à¤¾à¤°-à¤¬à¤¾à¤° à¤à¥à¤à¤¸à¤¿à¤² à¤¹à¥ à¤à¤¾à¤¤à¤¾ à¤¹à¥, à¤²à¥à¤à¤¿à¤¨ à¤à¥à¤¯à¤¾ à¤à¤ª à¤à¤¾à¤¨à¤¤à¥ à¤¹à¥à¤ à¤à¤¿ à¤à¤¾à¤°à¤¤ à¤à¥ à¤à¤¸-à¤ªà¤¾à¤¸ à¤à¤¸à¥ à¤à¤ à¤¦à¥à¤¶ à¤¹à¥à¤, à¤à¤¹à¤¾à¤ à¤à¤¾à¤°à¤¤à¥à¤¯ à¤¨à¤¾à¤à¤°à¤¿à¤ à¤à¥ à¤à¤à¤à¥à¤°à¥ à¤«à¥à¤°à¥ à¤¹à¥à¤¤à¥ à¤¹à¥à¥¤ à¤¦à¤¿à¤¸à¤à¤¬à¤° 2026 à¤à¥…",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Policy update",
+    [
+     [
+      "Issuing authority",
+      ""
+     ],
+     [
+      "Affected travellers / documents",
+      ""
+     ],
+     [
+      "Announcement date (publication)",
+      "2026-12-28"
+     ],
+     [
+      "Effective date",
+      ""
+     ],
+     [
+      "Exceptions",
+      ""
+     ],
+     [
+      "Status",
+      ""
+     ],
+     [
+      "Official guidance link",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "sources": [
+   {
+    "publisher": "punjabkesari.com",
+    "url": "https://www.punjabkesari.com/travel/visa-free-entry-countries-for-indians-essential-guidelines-before-travel/",
+    "date": "2026-12-28",
+    "lang": "hi"
+   }
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "punjabkesari.com",
+     "url": "https://www.punjabkesari.com/travel/visa-free-entry-countries-for-indians-essential-guidelines-before-travel/",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "hi"
+    }
+   ],
+   "type": "News report",
+   "language": "hi",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [],
+  "last_updated": "2026-12-29",
+  "related": []
+ },
+ {
   "title": "NBI launches probe into fake citizenship passport operations",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQVBmaWtxazB1TExYN0VVQjRNMjVmMXluWkJONi1VYlBiY05kTGN4UlJ3OEh3dFJRQVRHX2xxaUo3SnhiVXBWOXV6U1dORURPdHlVR282Uk1iTzlZUy1DT043cVA5YmRQcnRUdmViZ0pva3FVV285RjBicHJ4WFFNanB3Q0t6YVhQbDRJS0pVN3laWklmekVR?oc=5",
@@ -2486,8 +3190,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -2650,7 +3354,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -3933,6 +4637,538 @@
   "other_sources": []
  },
  {
+  "title": "Canadá: Alerta sobre el intercambio de equipaje en el aeropuerto; pasajeros inocentes se ven envueltos en una red de narcotráfico.",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcmRhQUZpd2tkcXVDS0lnRDd1QlhFZEVVMVN4X05BbThYSEVlS1BSWXo5TWIxTHB5NkphVjZHSzM1OFUxa2RqTk9HT2pHeVR3Nm1YbjlkWDBCMXg3UXBTQk1Hc3Fud0VYQmdmbWRZT21MVXpwLTN1MFBiMnItNjVBZjhLVWxneUlZek9EblV1OTZHS2pyUDNXYTFkbXRTcWJGbVZvUmRRREdpVHNvMzROb0ZEbHRCZw?oc=5",
+  "date": "2026-12-28",
+  "source": "Vietnam.vn",
+  "lang": "es",
+  "via": "Google News MX",
+  "kind": "Incident",
+  "categories": [
+   "Cargo operations",
+   "Drug trafficking"
+  ],
+  "matched_words": [
+   "narcotrafico"
+  ],
+  "action": false,
+  "document_types": [],
+  "countries": [
+   "Canada",
+   "United States"
+  ],
+  "airports": [],
+  "origin": "Canada",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 20,
+  "weight_kg": 23.0,
+  "id": "cbb15c5a4442",
+  "first_seen": "2026-12-29",
+  "other_sources": [],
+  "sources": [
+   {
+    "publisher": "Vietnam.vn",
+    "url": "https://www.vietnam.vn/es/canada-canh-bao-trao-hanh-ly-tai-san-bay-hanh-khach-vo-toi-dinh-duong-day-buon-lau-ma-tuy",
+    "date": "2026-12-28"
+   }
+  ],
+  "source_url": "https://www.vietnam.vn/es/canada-canh-bao-trao-hanh-ly-tai-san-bay-hanh-khach-vo-toi-dinh-duong-day-buon-lau-ma-tuy",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Incident",
+   "lead": "El modus operandi del grupo consistía en que los operarios de equipaje intercambiaban las etiquetas de las maletas de los pasajeros, las colocaban en maletas que contenían drogas y las introducían de contrabando en vuelos internacionales.",
+   "categories": [
+    "Cargo operations",
+    "Drug trafficking"
+   ],
+   "countries": [
+    "Canada",
+    "United States"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 20,
+   "weight_kg": 23.0,
+   "origin": "Canada",
+   "destination": "",
+   "terms": [
+    "aeropuerto",
+    "aeropuertos"
+   ],
+   "agencies": [],
+   "outcome": "Arrested",
+   "transport": "Air passenger",
+   "location": {
+    "cities": [
+     "New York (United States)",
+     "Toronto (Canada)",
+     "Filipinas (Philippines)"
+    ],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "El modus operandi del grupo consistía en que los operarios de equipaje intercambiaban las etiquetas de las maletas de los pasajeros, las colocaban en maletas que contenían drogas y las introducían de contrabando en vuelos internacionales. Muchos pasajeros se vieron involucrados en la trama sin saberlo y se enfrentaron a cargos por narcotráfico en el extranjero. Canadá: Alerta sobre el intercambio de equipaje en el aeropuerto; pasajeros inocentes se ven envueltos en una red de narcotráfico.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     "Cocaine; Cannabis; Methamphetamine"
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     "Luggage contents; Electronics or appliances"
+    ],
+    [
+     "Shipment / transport type",
+     "Passenger baggage"
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     "Canada"
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Investigation"
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "El modus operandi del grupo consistía en que los operarios de equipaje intercambiaban las etiquetas de las maletas de los pasajeros, las colocaban en maletas que contenían drogas y las introducían de contrabando en vuelos internacionales.",
+  "score": 25,
+  "level": "Medium",
+  "reasons": [
+   "Detected at an airport or border post (+5: aeropuerto, aeropuertos)",
+   "Many people involved: 20 (+10)",
+   "Large quantity: about 23 kg (+10)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14841",
+  "primary_category": "Drug trafficking",
+  "tags": [
+   "Cargo operations"
+  ],
+  "groups": [
+   "Seizures & Contraband"
+  ],
+  "published": "2026-12-28",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [
+    "New York (United States)",
+    "Toronto (Canada)",
+    "Filipinas (Philippines)"
+   ],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "Air passenger",
+  "outcome": "Arrested",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "El modus operandi del grupo consistía en que los operarios de equipaje intercambiaban las etiquetas de las maletas de los pasajeros, las colocaban en maletas que contenían drogas y las introducían de contrabando en vuelos internacionales. Muchos pasajeros se vieron involucrados en la trama sin saberlo y se enfrentaron a cargos por narcotráfico en el extranjero. Canadá: Alerta sobre el intercambio de equipaje en el aeropuerto; pasajeros inocentes se ven envueltos en una red de narcotráfico.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Seizure",
+    [
+     [
+      "Substance / item (as reported)",
+      "Cocaine; Cannabis; Methamphetamine"
+     ],
+     [
+      "Confirmation status",
+      ""
+     ],
+     [
+      "Quantity and unit (original)",
+      ""
+     ],
+     [
+      "Standardised quantity",
+      ""
+     ],
+     [
+      "Quantity qualifier",
+      ""
+     ],
+     [
+      "Concealment method",
+      ""
+     ],
+     [
+      "Concealment category",
+      "Luggage contents; Electronics or appliances"
+     ],
+     [
+      "Shipment / transport type",
+      "Passenger baggage"
+     ],
+     [
+      "Declared commodity",
+      ""
+     ],
+     [
+      "Cover load / goods used as cover",
+      ""
+     ],
+     [
+      "Origin",
+      "Canada"
+     ],
+     [
+      "Transit",
+      ""
+     ],
+     [
+      "Destination",
+      ""
+     ],
+     [
+      "Seizing agency",
+      ""
+     ],
+     [
+      "Other seized items",
+      ""
+     ],
+     [
+      "Insider signal (staff named as involved)",
+      ""
+     ],
+     [
+      "Reported valuation",
+      ""
+     ],
+     [
+      "Case development",
+      "Investigation"
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "Canada",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Origin: Canada; destination not reported"
+  },
+  "insider_roles": [],
+  "substances": [
+   "Cocaine",
+   "Cannabis",
+   "Methamphetamine"
+  ],
+  "concealment_types": [
+   "Luggage contents",
+   "Electronics or appliances"
+  ],
+  "cover_goods": [],
+  "seizures": [],
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Vietnam.vn",
+     "url": "https://www.vietnam.vn/es/canada-canh-bao-trao-hanh-ly-tai-san-bay-hanh-khach-vo-toi-dinh-duong-day-buon-lau-ma-tuy",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-29",
+  "related": [
+   "BWO-2026-14553",
+   "BWO-2026-10848"
+  ]
+ },
+ {
+  "title": "Dad jailed after £35,000 cocaine stash found in kitchen of Port Glasgow home",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUZESS1OczE4eXNjcEJ3QVFJNElxbjRzUzNRTlB1U1pKSERlVC01b1FkamQ2NUoyQjJTQjNhN2xYc015b3JMVWxydW5hcHNfMklJdGNocGR1YjNNdHc5Zl9rUDNQdWlra2ZibzRoSE5zUjFkRjFBMHVBXy1WbHRRd3l5RWt0VXhobHR2SnVZUGRZc1UxSVR3S2REUzlJWUhINUJWeC1qUWN3QQ?oc=5",
+  "date": "2026-12-28",
+  "source": "Greenock Telegraph",
+  "lang": "en",
+  "via": "Google News NG",
+  "kind": "Incident",
+  "categories": [
+   "Drug trafficking"
+  ],
+  "matched_words": [
+   "cocaine"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0.0,
+  "id": "c1b3b636801e",
+  "first_seen": "2026-12-29",
+  "article": {
+   "fails": 1,
+   "tried": false
+  },
+  "score": 0,
+  "level": "Low",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14839",
+  "primary_category": "Drug trafficking",
+  "tags": [],
+  "groups": [
+   "Seizures & Contraband"
+  ],
+  "published": "2026-12-28",
+  "event_date": "",
+  "event_date_quality": "unknown",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "",
+  "outcome": "Sentenced",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Seizure",
+    [
+     [
+      "Substance / item (as reported)",
+      "Cocaine"
+     ],
+     [
+      "Confirmation status",
+      ""
+     ],
+     [
+      "Quantity and unit (original)",
+      ""
+     ],
+     [
+      "Standardised quantity",
+      ""
+     ],
+     [
+      "Quantity qualifier",
+      ""
+     ],
+     [
+      "Concealment method",
+      ""
+     ],
+     [
+      "Concealment category",
+      ""
+     ],
+     [
+      "Shipment / transport type",
+      ""
+     ],
+     [
+      "Declared commodity",
+      ""
+     ],
+     [
+      "Cover load / goods used as cover",
+      ""
+     ],
+     [
+      "Origin",
+      ""
+     ],
+     [
+      "Transit",
+      ""
+     ],
+     [
+      "Destination",
+      ""
+     ],
+     [
+      "Seizing agency",
+      ""
+     ],
+     [
+      "Other seized items",
+      ""
+     ],
+     [
+      "Insider signal (staff named as involved)",
+      ""
+     ],
+     [
+      "Reported valuation",
+      ""
+     ],
+     [
+      "Case development",
+      "Court outcome"
+     ]
+    ]
+   ]
+  ],
+  "sources": [
+   {
+    "publisher": "Greenock Telegraph",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUZESS1OczE4eXNjcEJ3QVFJNElxbjRzUzNRTlB1U1pKSERlVC01b1FkamQ2NUoyQjJTQjNhN2xYc015b3JMVWxydW5hcHNfMklJdGNocGR1YjNNdHc5Zl9rUDNQdWlra2ZibzRoSE5zUjFkRjFBMHVBXy1WbHRRd3l5RWt0VXhobHR2SnVZUGRZc1UxSVR3S2REUzlJWUhINUJWeC1qUWN3QQ?oc=5",
+    "date": "2026-12-28",
+    "lang": "en"
+   }
+  ],
+  "nationality": [],
+  "corrections": [],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [],
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Greenock Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONUZESS1OczE4eXNjcEJ3QVFJNElxbjRzUzNRTlB1U1pKSERlVC01b1FkamQ2NUoyQjJTQjNhN2xYc015b3JMVWxydW5hcHNfMklJdGNocGR1YjNNdHc5Zl9rUDNQdWlra2ZibzRoSE5zUjFkRjFBMHVBXy1WbHRRd3l5RWt0VXhobHR2SnVZUGRZc1UxSVR3S2REUzlJWUhINUJWeC1qUWN3QQ?oc=5",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened, where it happened"
+  ],
+  "last_updated": "2026-12-29",
+  "related": []
+ },
+ {
   "title": "\"Visa-free travel not until January 2024 at the latest\", comes the reaction of the Czech Presidency",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenI0ZThLVjZZaTBRV3poMnI3V2U5bzFaMUliYkl0X1BQN3VLd2J5OFBFdHUyVUZXWk9yWHJQNVQ4TVFRbXgycHU0SWp5TG95eFdNbzRCZWFOWlFCNFo5TU15YnVHOUtKTVl5SVlDb1R2YlFGLU9YMHR0eE5qTmU3X25tYS1LMm1wSG9hNzR1dWV4V1FmNm85NURMTVE0TVotbmxSNGdGd0hreEs0TV9HRlg5YjlGU2ZMUzJFNk5BdFhncjNlUmFr?oc=5",
@@ -3964,13 +5200,159 @@
   "sources": [
    {
     "publisher": "Bota Sot",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenI0ZThLVjZZaTBRV3poMnI3V2U5bzFaMUliYkl0X1BQN3VLd2J5OFBFdHUyVUZXWk9yWHJQNVQ4TVFRbXgycHU0SWp5TG95eFdNbzRCZWFOWlFCNFo5TU15YnVHOUtKTVl5SVlDb1R2YlFGLU9YMHR0eE5qTmU3X25tYS1LMm1wSG9hNzR1dWV4V1FmNm85NURMTVE0TVotbmxSNGdGd0hreEs0TV9HRlg5YjlGU2ZMUzJFNk5BdFhncjNlUmFr?oc=5",
+    "url": "https://www.botasot.info/en/aktuale-lajme/1909129/udhetimi-pa-viza-me-se-largu-ne-janar-te-2024-vjen-reagimi-i-presidences-ceke/",
     "date": "2026-12-28"
    }
   ],
   "article": {
-   "fails": 1,
-   "tried": false
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "",
+   "event_date_quality": "unknown",
+   "read": true,
+   "kind": "Update",
+   "lead": "The Czech Presidency of the European Union has described as an important step today's decision by the ambassadors of EU member states who agreed to give the European Council the mandate for the visa liberalization process for Kosovo.",
+   "categories": [
+    "Visa and entry policy"
+   ],
+   "countries": [],
+   "airports": [],
+   "document_types": [
+    "Visa"
+   ],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [],
+   "agencies": [],
+   "outcome": "",
+   "transport": "",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "The Czech Presidency of the European Union has described as an important step today's decision by the ambassadors of EU member states who agreed to give the European Council the mandate for the visa liberalization process for Kosovo. \"By adopting the mandate at today's meeting of ambassadors, the Council has taken an important step towards visa liberalization with Kosovo,\" the Czech Presidency said in a statement after the decision was made.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Policy update",
+     [
+      [
+       "Issuing authority",
+       "European Union; European Parliament; Parliament"
+      ],
+      [
+       "Affected travellers / documents",
+       ""
+      ],
+      [
+       "Announcement date (publication)",
+       "2026-12-28"
+      ],
+      [
+       "Effective date",
+       ""
+      ],
+      [
+       "Exceptions",
+       ""
+      ],
+      [
+       "Status",
+       ""
+      ],
+      [
+       "Official guidance link",
+       "https://travel-europe.europa.eu/"
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     ""
+    ],
+    [
+     "Declared commodity",
+     "an important step"
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
   },
   "score": 0,
   "level": "Update",
@@ -3995,7 +5377,7 @@
   "outcome": "",
   "outcome_note": "",
   "agencies": [],
-  "summary_text": "",
+  "summary_text": "The Czech Presidency of the European Union has described as an important step today's decision by the ambassadors of EU member states who agreed to give the European Council the mandate for the visa liberalization process for Kosovo. \"By adopting the mandate at today's meeting of ambassadors, the Council has taken an important step towards visa liberalization with Kosovo,\" the Czech Presidency said in a statement after the decision was made.",
   "caribbean_connection": [],
   "jamaica_connection": [],
   "specialist": [
@@ -4004,7 +5386,7 @@
     [
      [
       "Issuing authority",
-      ""
+      "European Union; European Parliament; Parliament"
      ],
      [
       "Affected travellers / documents",
@@ -4028,13 +5410,21 @@
      ],
      [
       "Official guidance link",
-      ""
+      "https://travel-europe.europa.eu/"
      ]
     ]
    ]
   ],
   "nationality": [],
-  "corrections": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
   "review_uncertainty": "",
   "seizure_background": false,
   "review_seizure": {},
@@ -4053,7 +5443,7 @@
    "sources": [
     {
      "publisher": "Bota Sot",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNenI0ZThLVjZZaTBRV3poMnI3V2U5bzFaMUliYkl0X1BQN3VLd2J5OFBFdHUyVUZXWk9yWHJQNVQ4TVFRbXgycHU0SWp5TG95eFdNbzRCZWFOWlFCNFo5TU15YnVHOUtKTVl5SVlDb1R2YlFGLU9YMHR0eE5qTmU3X25tYS1LMm1wSG9hNzR1dWV4V1FmNm85NURMTVE0TVotbmxSNGdGd0hreEs0TV9HRlg5YjlGU2ZMUzJFNk5BdFhncjNlUmFr?oc=5",
+     "url": "https://www.botasot.info/en/aktuale-lajme/1909129/udhetimi-pa-viza-me-se-largu-ne-janar-te-2024-vjen-reagimi-i-presidences-ceke/",
      "date": "2026-12-28",
      "type": "News report",
      "role": "Original (earliest found)",
@@ -4064,11 +5454,13 @@
    "language": "English",
    "supporting": 0,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. The report itself says it is based on an official statement or release"
   },
   "uncertainty": [],
   "last_updated": "2026-12-29",
-  "related": []
+  "related": [],
+  "source_url": "https://www.botasot.info/en/aktuale-lajme/1909129/udhetimi-pa-viza-me-se-largu-ne-janar-te-2024-vjen-reagimi-i-presidences-ceke/",
+  "lead": "The Czech Presidency of the European Union has described as an important step today's decision by the ambassadors of EU member states who agreed to give the European Council the mandate for the visa liberalization process for Kosovo."
  },
  {
   "title": "FIA arrests four for visa fraud",
@@ -4506,7 +5898,8 @@
   "other_sources": [
    "KDBC",
    "KOKH",
-   "WJLA"
+   "WJLA",
+   "WSYX"
   ],
   "sources": [
    {
@@ -4529,6 +5922,12 @@
    {
     "publisher": "WJLA",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcHZZcENDUmFoS1NqM2wyWHQ2UUZvV292LTBORUxlcmhodDRieUx3SkM5X3NESjVmMUQ2dkxJcU5NT0k3cHA1T0Q1TjU4aWxzanNEWEVwRXNRamJwdGdWamJPeWFQYlllWDRHaTV6dlZLVlFHUnBqc2xqcEhyUktYeDdlZ2lteE1ENWJ6WW1pUHY3VVFnVDNRQkVLbFAzdlkzSFpRV1ktcHVIUUtvMkFYVmFDcm9CbGZTYjdiRFY0c0RraURscU1NYlY2OHNqc29UeDBDelZaTVZiLXUzZHVhVXRZRjVNZw?oc=5",
+    "date": "2026-12-28",
+    "lang": "en"
+   },
+   {
+    "publisher": "WSYX",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0NfNGZZS2JvUU5aZkprdXlVNWJ0NC1QcDV2UURQQXkxU1NNTWFqX292RTZQYmJEdzJuMVJfNDBVbmMtVldmUFlvdWxieUp6dzhMSkJOWFBMYTJYMVQ2cWtEM0xIbENNY3BvRkZjaEh0dDBYcEtZeVNVSTVTM1hrcUpWS3IxcDYwVDJMdWJ1OFFQcFVuNnN4SkZudkM3MkQxM1dSMC1tbThabGs2d2xFY0JycEc4ajdkYXJYX2ZBeWVCejFTLWRpelZJbnVWcmp3QkdhSHdkTlZ3MzEzcmxJU3ZvZjJBUGt0M1Zlek9CQ2VjbHM?oc=5",
     "date": "2026-12-28",
     "lang": "en"
    }
@@ -4819,13 +6218,21 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "en"
+    },
+    {
+     "publisher": "WSYX",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0NfNGZZS2JvUU5aZkprdXlVNWJ0NC1QcDV2UURQQXkxU1NNTWFqX292RTZQYmJEdzJuMVJfNDBVbmMtVldmUFlvdWxieUp6dzhMSkJOWFBMYTJYMVQ2cWtEM0xIbENNY3BvRkZjaEh0dDBYcEtZeVNVSTVTM1hrcUpWS3IxcDYwVDJMdWJ1OFFQcFVuNnN4SkZudkM3MkQxM1dSMC1tbThabGs2d2xFY0JycEc4ajdkYXJYX2ZBeWVCejFTLWRpelZJbnVWcmp3QkdhSHdkTlZ3MzEzcmxJU3ZvZjJBUGt0M1Zlek9CQ2VjbHM?oc=5",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 3,
+   "supporting": 4,
    "independent": 1,
-   "relationship": "1 independent source; 3 republications of the same report (not counted as separate confirmations). The report itself says it is based on an official statement or release"
+   "relationship": "1 independent source; 4 republications of the same report (not counted as separate confirmations). The report itself says it is based on an official statement or release"
   },
   "uncertainty": [],
   "related": [
@@ -4833,6 +6240,239 @@
    "BWO-2026-7134",
    "BWO-2026-0726"
   ]
+ },
+ {
+  "title": "Migrant boat reported missing after leaving Dionewar: Two charlatans arrested by the Ndiassane gendarmerie",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNOTJ0allMRExWdXNEeWpWWGJzTWlOaHZkTVJudTBJQzdoaXdRT1R6WFNTcE1CMmR5YjlzRWdoN0R2TFVDVkdEUFc4QU90ZHNjVkJRSGVCQWRIZFl3WlpJN0MwaFVLUEhWV2VxRGJoRHpaa3lRMHB1T3pkdEl0WVJ3NmplQlNuekN6X3pBR1dJZTBGSktRMjhIaHlacjJWUUtlbXNvVTE3TXNSbDVpTVNTY1hMWVJGRzVWNEdCYnE0b2ZBOTlwOG9uamx2YXBLU19EcEVoVW9TdXd0cWFTY3EzejFCcG55VHFaeWhKbEs2S3BaZFVBc0M1T1BSaVg1MG9aM0dFM01hRG9TOFpu?oc=5",
+  "date": "2026-12-28",
+  "source": "Seneweb",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Incident",
+  "categories": [
+   "Irregular migration"
+  ],
+  "matched_words": [
+   "migrant boat"
+  ],
+  "action": true,
+  "document_types": [],
+  "countries": [
+   "Spain"
+  ],
+  "airports": [],
+  "origin": "",
+  "destination": "Spain",
+  "documents_count": 0,
+  "people_count": 200,
+  "weight_kg": 0,
+  "id": "bcaecdf75bd4",
+  "first_seen": "2026-12-29",
+  "source_url": "https://www.seneweb.com/en/news/Immigration/pirogue-de-migrants-portee-disparue-apres-avoir-quitte-dionewar-deux-charlatans-arretes-par-la-gendarmerie-de-ndiassane_n_999007628.html",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "2026-11-20",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Incident",
+   "lead": "Pirogue de migrants portée disparue après avoir quitté Dionewar : Deux charlatans arrêtés par la gendarmerie de Ndiassane A. Diouf, who claims to be a charlatan and security guard at the Tivaouane post office, and O.",
+   "categories": [
+    "Irregular migration"
+   ],
+   "countries": [
+    "Spain"
+   ],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 200,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "Spain",
+   "terms": [
+    "bound for"
+   ],
+   "agencies": [],
+   "outcome": "Charged",
+   "transport": "Mixed: Small vessel, Air passenger",
+   "location": {
+    "cities": [],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "Pirogue de migrants portée disparue après avoir quitté Dionewar : Deux charlatans arrêtés par la gendarmerie de Ndiassane A. Diouf, who claims to be a charlatan and security guard at the Tivaouane post office, and O. Guèye, who presents himself as a merchant and charlatan, were brought before the local police station in Ndiassane. They are being prosecuted in a case of illegal immigration linked to a boat whose passengers have not been heard from since. According to Seneweb sources, I.",
+   "exploitation": [],
+   "victim_assistance": false,
+   "v": 7,
+   "sentence": "",
+   "specialist": [],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     ""
+    ],
+    [
+     "Shipment / transport type",
+     "Vessel"
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     "Spain"
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     "Charged; Investigation"
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "Pirogue de migrants portée disparue après avoir quitté Dionewar : Deux charlatans arrêtés par la gendarmerie de Ndiassane A. Diouf, who claims to be a charlatan and security guard at the Tivaouane post office, and O.",
+  "score": 20,
+  "level": "Medium",
+  "reasons": [
+   "Transit or onward route (+10: bound for)",
+   "Many people involved: 200 (+10)"
+  ],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14838",
+  "primary_category": "Irregular migration",
+  "tags": [],
+  "groups": [
+   "Migration & Facilitation"
+  ],
+  "published": "2026-12-28",
+  "event_date": "2026-11-20",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "Mixed: Small vessel, Air passenger",
+  "outcome": "Charged",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "Pirogue de migrants portée disparue après avoir quitté Dionewar : Deux charlatans arrêtés par la gendarmerie de Ndiassane A. Diouf, who claims to be a charlatan and security guard at the Tivaouane post office, and O. Guèye, who presents himself as a merchant and charlatan, were brought before the local police station in Ndiassane. They are being prosecuted in a case of illegal immigration linked to a boat whose passengers have not been heard from since. According to Seneweb sources, I.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [],
+  "sources": [
+   {
+    "publisher": "Seneweb",
+    "url": "https://www.seneweb.com/en/news/Immigration/pirogue-de-migrants-portee-disparue-apres-avoir-quitte-dionewar-deux-charlatans-arretes-par-la-gendarmerie-de-ndiassane_n_999007628.html",
+    "date": "2026-12-28",
+    "lang": "en"
+   }
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "Spain",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Partial",
+   "basis": "Explicitly stated in article",
+   "text": "Destination: Spain; origin not reported"
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Seneweb",
+     "url": "https://www.seneweb.com/en/news/Immigration/pirogue-de-migrants-portee-disparue-apres-avoir-quitte-dionewar-deux-charlatans-arretes-par-la-gendarmerie-de-ndiassane_n_999007628.html",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Journey only partly stated"
+  ],
+  "last_updated": "2026-12-29",
+  "related": []
  },
  {
   "title": "Automated Border Control available at three Thai airports for eligible travellers from 33 countries",
@@ -5230,8 +6870,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -5879,8 +7519,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -6448,8 +8088,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -7172,7 +8812,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -7298,11 +8938,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -7324,7 +8959,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2026-12-29",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Canada issues travel advisory for Cuba",
@@ -7365,8 +9005,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -7778,11 +9418,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: Mexico; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -7809,7 +9444,13 @@
    "BWO-2026-5421",
    "BWO-2026-3177",
    "BWO-2026-13822"
-  ]
+  ],
+  "other_sources": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Imphal: 538 grams of suspected heroin seized at airport",
@@ -7838,12 +9479,20 @@
   "weight_kg": 0,
   "id": "9bc73c5b758c",
   "first_seen": "2026-12-28",
-  "other_sources": [],
+  "other_sources": [
+   "Mangalorean.com"
+  ],
   "sources": [
    {
     "publisher": "EastMojo",
     "url": "https://eastmojo.com/news/2026/12/28/imphal-538-grams-of-suspected-heroin-seized-at-airport/",
     "date": "2026-12-28"
+   },
+   {
+    "publisher": "Mangalorean.com",
+    "url": "https://www.mangalorean.com/heroin-seized-by-cisf-at-imphal-airport-two-apprehended/",
+    "date": "2026-12-28",
+    "lang": "en"
    }
   ],
   "article": {
@@ -8120,13 +9769,21 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Mangalorean.com",
+     "url": "https://www.mangalorean.com/heroin-seized-by-cisf-at-imphal-airport-two-apprehended/",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [
    "Not stated in the report: where it happened"
@@ -8135,6 +9792,9 @@
   "related": [],
   "source_url": "https://eastmojo.com/news/2026/12/28/imphal-538-grams-of-suspected-heroin-seized-at-airport/",
   "lead": "Imphal: The Central Industrial Security Force (CISF) seized around 538 grams of suspected heroin from two passengers bound for Guwahati during baggage screening at Imphal airport on Sunday, an official said.",
+  "merged_ids": [
+   "BWO-2026-14825"
+  ],
   "insider_roles": [],
   "substances": [
    "Heroin"
@@ -8469,8 +10129,8 @@
   "id": "9969b8258721",
   "first_seen": "2026-12-28",
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -10035,8 +11695,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -11595,8 +13255,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -11901,7 +13561,8 @@
   "event_id": "BWO-2026-14674",
   "merged_ids": [
    "BWO-2026-14713",
-   "BWO-2026-14789"
+   "BWO-2026-14789",
+   "BWO-2026-14843"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -12048,8 +13709,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -12150,8 +13811,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 25,
   "level": "Medium",
@@ -12285,8 +13946,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -12425,8 +14086,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -12850,8 +14511,8 @@
   "id": "67f3c960f93d",
   "first_seen": "2026-12-28",
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -12999,8 +14660,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -13135,8 +14796,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 10,
   "level": "Low",
@@ -13569,8 +15230,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -14230,7 +15891,8 @@
   "related": [
    "BWO-2026-14770",
    "BWO-2026-13131"
-  ]
+  ],
+  "lead": "Indian-origin Silicon Valley CEO Namrata Patnaik has pleaded guilty to a multi-year scheme involving H-1B visa fraud, money laundering, and bank fraud using pandemic relief funds, facing significant prison time and financial penalties."
  },
  {
   "title": "H-1B visa rules and US offshoring review cloud India’s tech hiring outlook",
@@ -16614,8 +18276,10 @@
   "last_updated": "2026-12-29",
   "related": [],
   "merged_ids": [
-   "BWO-2026-14757"
-  ]
+   "BWO-2026-14757",
+   "BWO-2026-14820"
+  ],
+  "lead": "Indian-origin CEO's ₹52-crore fake H-1B visa fraud exposed Namrata Patnaik, Indian-origin CEO of US-based chip design firm PerfectVIPs, has pleaded guilty to filing around 85 fake H-1B visa applications between 2011 and 2017."
  },
  {
   "title": "Israel Travel Advisory December 2026: US Level 3, UK and Canada Warnings and the Areas Governments Say Avoid",
@@ -17726,7 +19390,9 @@
    "BWO-2026-14677",
    "BWO-2026-14714",
    "BWO-2026-14768",
-   "BWO-2026-14790"
+   "BWO-2026-14790",
+   "BWO-2026-14828",
+   "BWO-2026-14844"
   ],
   "primary_category": "Border security",
   "tags": [
@@ -20234,8 +21900,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -20357,7 +22023,7 @@
   "id": "22e56a73ac6c",
   "first_seen": "2026-12-29",
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -20637,7 +22303,8 @@
   "event_id": "BWO-2026-14636",
   "merged_ids": [
    "BWO-2026-14698",
-   "BWO-2026-14782"
+   "BWO-2026-14782",
+   "BWO-2026-14836"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -20751,6 +22418,319 @@
   "lead": "Nigerians will be able to travel to two more African countries without obtaining visas from January 2027, following announcements by Chad and the Republic of the Congo to remove entry visa requirements for citizens of African nations."
  },
  {
+  "title": "NJ State of Emergency today: Is there a travel ban?",
+  "summary": "",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT0xsakx0SlFSR2t3QU1oTHpMdTlHRzVENkZfM3JOMm1ua203bnZZenZQb2RtVzRzS3BFdVdRQW52dmRQalZONkpPczQtMXNLLTVZd3ZnVlYxYjF4OUVPU0JYdnlvX2FXS1d0b0ppNU9xeE9FdVJFLVR2R0szYWtmRg?oc=5",
+  "date": "2026-12-28",
+  "source": "Rolling Out",
+  "lang": "en",
+  "via": "Google News US",
+  "kind": "Update",
+  "categories": [
+   "Visa and entry policy"
+  ],
+  "matched_words": [
+   "travel ban"
+  ],
+  "action": false,
+  "document_types": [],
+  "countries": [],
+  "airports": [],
+  "origin": "",
+  "destination": "",
+  "documents_count": 0,
+  "people_count": 0,
+  "weight_kg": 0,
+  "id": "1e559fedc2cf",
+  "first_seen": "2026-12-29",
+  "other_sources": [
+   "NewsBreak: Local News & Alerts"
+  ],
+  "sources": [
+   {
+    "publisher": "Rolling Out",
+    "url": "https://rollingout.com/2026/12/28/nj-state-of-emergency-nor-easter-updates/",
+    "date": "2026-12-28"
+   },
+   {
+    "publisher": "NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSG5TRC1RdlhTN05wUjd5LUphQmU2R2gwZVF2dXh5MzVaNWJXYXdSVk9EOTVZSEZLamdQWU12M2NUaUtFQjdCUnRrNW8yUGRYcVB2aXBEdnd5Y0p3WVNvakhleGRKOXltQnZIaVVHQ3VLU2NBakhWNTExT2ZlZnY2Mno2aFFhRE41aF96VHU0dVEtTDlFdURwc2pnVUZQbGtscFV4Mm5xdVVSbVZu?oc=5",
+    "date": "2026-12-28",
+    "lang": "en"
+   }
+  ],
+  "last_updated": "2026-12-29",
+  "source_url": "https://rollingout.com/2026/12/28/nj-state-of-emergency-nor-easter-updates/",
+  "article": {
+   "tried": true,
+   "read_on": "2026-12-29",
+   "event_date": "2026-12-27",
+   "event_date_quality": "exact",
+   "read": true,
+   "kind": "Update",
+   "lead": "Mikie Sherrill declared a state of emergency for all 21 New Jersey counties, effective 12 a.m. today, as a nor’easter arrives. No travel ban was announced, but officials are urging residents to avoid unnecessary trips.",
+   "categories": [
+    "Visa and entry policy"
+   ],
+   "countries": [],
+   "airports": [],
+   "document_types": [],
+   "documents_count": 0,
+   "people_count": 0,
+   "weight_kg": 0,
+   "origin": "",
+   "destination": "",
+   "terms": [
+    "airport",
+    "transit"
+   ],
+   "agencies": [],
+   "outcome": "",
+   "transport": "Land",
+   "location": {
+    "cities": [
+     "New York (United States)"
+    ],
+    "ports": [],
+    "crossings": []
+   },
+   "summary_text": "Mikie Sherrill declared a state of emergency for all 21 New Jersey counties, effective 12 a.m. today, as a nor’easter arrives. No travel ban was announced, but officials are urging residents to avoid unnecessary trips. The storm is forecast to bring 1.5 to 3 inches of rain in most areas, with up to about 4 inches possible near the coast. Gusts could reach 60 mph at the shore, and the ground is still soaked from the Christmas Eve storm. What the order does Executive Order No.",
+   "exploitation": [],
+   "victim_assistance": true,
+   "v": 7,
+   "sentence": "",
+   "specialist": [
+    [
+     "Policy update",
+     [
+      [
+       "Issuing authority",
+       ""
+      ],
+      [
+       "Affected travellers / documents",
+       ""
+      ],
+      [
+       "Announcement date (publication)",
+       "2026-12-28"
+      ],
+      [
+       "Effective date",
+       "12 A (as stated)"
+      ],
+      [
+       "Exceptions",
+       ""
+      ],
+      [
+       "Status",
+       "Active / in force"
+      ],
+      [
+       "Official guidance link",
+       ""
+      ]
+     ]
+    ]
+   ],
+   "transit": [],
+   "interception": "",
+   "interception_country": "",
+   "nationality": [],
+   "seizure_rows": [
+    [
+     "Substance / item (as reported)",
+     ""
+    ],
+    [
+     "Confirmation status",
+     ""
+    ],
+    [
+     "Quantity and unit (original)",
+     ""
+    ],
+    [
+     "Standardised quantity",
+     ""
+    ],
+    [
+     "Quantity qualifier",
+     ""
+    ],
+    [
+     "Concealment method",
+     ""
+    ],
+    [
+     "Concealment category",
+     "Liquid or impregnated"
+    ],
+    [
+     "Shipment / transport type",
+     "Vehicle"
+    ],
+    [
+     "Declared commodity",
+     ""
+    ],
+    [
+     "Cover load / goods used as cover",
+     ""
+    ],
+    [
+     "Origin",
+     ""
+    ],
+    [
+     "Transit",
+     ""
+    ],
+    [
+     "Destination",
+     ""
+    ],
+    [
+     "Seizing agency",
+     ""
+    ],
+    [
+     "Other seized items",
+     ""
+    ],
+    [
+     "Insider signal (staff named as involved)",
+     ""
+    ],
+    [
+     "Reported valuation",
+     ""
+    ],
+    [
+     "Case development",
+     ""
+    ]
+   ],
+   "seizures": []
+  },
+  "lead": "Mikie Sherrill declared a state of emergency for all 21 New Jersey counties, effective 12 a.m. today, as a nor’easter arrives. No travel ban was announced, but officials are urging residents to avoid unnecessary trips.",
+  "score": 0,
+  "level": "Update",
+  "reasons": [],
+  "home": false,
+  "region": false,
+  "event_id": "BWO-2026-14818",
+  "primary_category": "Visa and entry policy",
+  "tags": [],
+  "groups": [
+   "Policy & Systems"
+  ],
+  "published": "2026-12-28",
+  "event_date": "2026-12-27",
+  "event_date_quality": "exact",
+  "location": {
+   "cities": [
+    "New York (United States)"
+   ],
+   "ports": [],
+   "crossings": []
+  },
+  "transport_mode": "Land",
+  "outcome": "",
+  "outcome_note": "",
+  "agencies": [],
+  "summary_text": "Mikie Sherrill declared a state of emergency for all 21 New Jersey counties, effective 12 a.m. today, as a nor’easter arrives. No travel ban was announced, but officials are urging residents to avoid unnecessary trips. The storm is forecast to bring 1.5 to 3 inches of rain in most areas, with up to about 4 inches possible near the coast. Gusts could reach 60 mph at the shore, and the ground is still soaked from the Christmas Eve storm. What the order does Executive Order No.",
+  "caribbean_connection": [],
+  "jamaica_connection": [],
+  "specialist": [
+   [
+    "Policy update",
+    [
+     [
+      "Issuing authority",
+      ""
+     ],
+     [
+      "Affected travellers / documents",
+      ""
+     ],
+     [
+      "Announcement date (publication)",
+      "2026-12-28"
+     ],
+     [
+      "Effective date",
+      "12 A (as stated)"
+     ],
+     [
+      "Exceptions",
+      ""
+     ],
+     [
+      "Status",
+      "Active / in force"
+     ],
+     [
+      "Official guidance link",
+      ""
+     ]
+    ]
+   ]
+  ],
+  "nationality": [],
+  "corrections": [
+   {
+    "field": "several",
+    "from": "headline only",
+    "to": "facts taken from the full article",
+    "by": "automatic",
+    "date": "2026-12-29"
+   }
+  ],
+  "review_uncertainty": "",
+  "seizure_background": false,
+  "review_seizure": {},
+  "review_status": "Automatically collected",
+  "journey": {
+   "origin": "",
+   "transit": [],
+   "destination": "",
+   "interception": "",
+   "interception_country": "",
+   "completeness": "Not reported",
+   "basis": "",
+   "text": ""
+  },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Rolling Out",
+     "url": "https://rollingout.com/2026/12/28/nj-state-of-emergency-nor-easter-updates/",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    },
+    {
+     "publisher": "NewsBreak: Local News & Alerts",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSG5TRC1RdlhTN05wUjd5LUphQmU2R2gwZVF2dXh5MzVaNWJXYXdSVk9EOTVZSEZLamdQWU12M2NUaUtFQjdCUnRrNW8yUGRYcVB2aXBEdnd5Y0p3WVNvakhleGRKOXltQnZIaVVHQ3VLU2NBakhWNTExT2ZlZnY2Mno2aFFhRE41aF96VHU0dVEtTDlFdURwc2pnVUZQbGtscFV4Mm5xdVVSbVZu?oc=5",
+     "date": "2026-12-28",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "en"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 1,
+   "independent": 1,
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [],
+  "related": []
+ },
+ {
   "title": "Human trafficking gang member arrested at Dhaka airport",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWSEVXZ0tPNTNkQnpDOGVtVlBhQUNlOEV5RjJvMngtRW4xWUlxUHp5QWhNVS01UGRzRjR4d21HVDBhcFhiejZoUmgyQXZnYUV1VlNEUmdROVdUNVo4TWJKeS1kd3NpRUM2Mjg0b0dSTjFvMzIwcnc?oc=5",
@@ -20785,8 +22765,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 35,
   "level": "Medium",
@@ -21666,7 +23646,8 @@
   "event_id": "BWO-2026-14631",
   "merged_ids": [
    "BWO-2026-14650",
-   "BWO-2026-14759"
+   "BWO-2026-14759",
+   "BWO-2026-14822"
   ],
   "primary_category": "Deportation and returns",
   "tags": [],
@@ -21782,8 +23763,8 @@
   "id": "18fa194b1c7b",
   "first_seen": "2026-12-28",
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -21981,8 +23962,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -23209,7 +25190,8 @@
   "event_id": "BWO-2026-14625",
   "merged_ids": [
    "BWO-2026-14700",
-   "BWO-2026-14783"
+   "BWO-2026-14783",
+   "BWO-2026-14837"
   ],
   "primary_category": "Irregular migration",
   "tags": [],
@@ -24160,7 +26142,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -24732,7 +26714,8 @@
   "event_id": "BWO-2026-14622",
   "merged_ids": [
    "BWO-2026-14676",
-   "BWO-2026-14767"
+   "BWO-2026-14767",
+   "BWO-2026-14827"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -25786,8 +27769,8 @@
   "id": "064f44b6d3c4",
   "first_seen": "2026-12-28",
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -26493,9 +28476,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [
-   "Police or military"
-  ],
   "source_panel": {
    "sources": [
     {
@@ -26533,7 +28513,10 @@
    "Not stated in the report: when it happened"
   ],
   "last_updated": "2026-12-29",
-  "related": []
+  "related": [],
+  "insider_roles": [
+   "Police or military"
+  ]
  },
  {
   "title": "El Salvador Plans to Shut Down $1 Million Bitcoin Citizenship Program, Visa-Free Status Becomes Key Variable",
@@ -27409,7 +29392,8 @@
   "event_id": "BWO-2026-14613",
   "merged_ids": [
    "BWO-2026-14633",
-   "BWO-2026-14753"
+   "BWO-2026-14753",
+   "BWO-2026-14817"
   ],
   "primary_category": "Human trafficking",
   "tags": [
@@ -28085,8 +30069,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -29293,7 +31277,10 @@
    "BWO-2026-14756",
    "BWO-2026-14773",
    "BWO-2026-14780",
-   "BWO-2026-14793"
+   "BWO-2026-14793",
+   "BWO-2026-14819",
+   "BWO-2026-14831",
+   "BWO-2026-14834"
   ],
   "insider_roles": [],
   "substances": [
@@ -29865,8 +31852,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -31145,7 +33132,8 @@
   "event_id": "BWO-2026-14604",
   "merged_ids": [
    "BWO-2026-14647",
-   "BWO-2026-14758"
+   "BWO-2026-14758",
+   "BWO-2026-14821"
   ],
   "primary_category": "Document fraud",
   "tags": [],
@@ -32122,7 +34110,8 @@
   ],
   "merged_ids": [
    "BWO-2026-14708",
-   "BWO-2026-14786"
+   "BWO-2026-14786",
+   "BWO-2026-14840"
   ]
  },
  {
@@ -34315,7 +36304,8 @@
   "event_id": "BWO-2026-14600",
   "merged_ids": [
    "BWO-2026-14683",
-   "BWO-2026-14771"
+   "BWO-2026-14771",
+   "BWO-2026-14830"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -35971,6 +37961,7 @@
   ],
   "last_updated": "2026-12-27",
   "related": [
+   "BWO-2026-14841",
    "BWO-2026-10848"
   ],
   "insider_roles": [],
@@ -37723,8 +39714,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Low",
@@ -38849,7 +40840,10 @@
    "BWO-2026-14697",
    "BWO-2026-14740",
    "BWO-2026-14744",
-   "BWO-2026-14781"
+   "BWO-2026-14781",
+   "BWO-2026-14809",
+   "BWO-2026-14813",
+   "BWO-2026-14835"
   ],
   "primary_category": "Human trafficking",
   "tags": [],
@@ -42023,7 +44017,7 @@
    }
   ],
   "article": {
-   "fails": 1,
+   "fails": 2,
    "tried": false
   },
   "score": 0,
@@ -42161,8 +44155,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 15,
   "level": "Low",
@@ -46626,7 +48620,12 @@
    "BWO-2026-14729",
    "BWO-2026-14733",
    "BWO-2026-14745",
-   "BWO-2026-14787"
+   "BWO-2026-14787",
+   "BWO-2026-14796",
+   "BWO-2026-14799",
+   "BWO-2026-14802",
+   "BWO-2026-14814",
+   "BWO-2026-14842"
   ],
   "primary_category": "Drug trafficking",
   "tags": [
@@ -52917,7 +54916,8 @@
   "merged_ids": [
    "BWO-2026-14412",
    "BWO-2026-14693",
-   "BWO-2026-14776"
+   "BWO-2026-14776",
+   "BWO-2026-14833"
   ]
  },
  {
@@ -54263,7 +56263,8 @@
    "BWO-2026-14449",
    "BWO-2026-14539",
    "BWO-2026-14590",
-   "BWO-2026-14732"
+   "BWO-2026-14732",
+   "BWO-2026-14801"
   ]
  },
  {
@@ -56721,7 +58722,9 @@
    "BWO-2026-14621",
    "BWO-2026-14681",
    "BWO-2026-14750",
-   "BWO-2026-14769"
+   "BWO-2026-14769",
+   "BWO-2026-14816",
+   "BWO-2026-14829"
   ],
   "lead": "Travelers passing through Clark and Cebu may soon spend less time in line at immigration, with automated gates now on trial at both airports."
  },
@@ -59571,7 +61574,8 @@
   "merged_ids": [
    "BWO-2026-14529",
    "BWO-2026-14581",
-   "BWO-2026-14728"
+   "BWO-2026-14728",
+   "BWO-2026-14798"
   ]
  },
  {
@@ -60081,8 +62085,8 @@
    }
   ],
   "article": {
-   "fails": 2,
-   "tried": false
+   "fails": 3,
+   "tried": true
   },
   "score": 0,
   "level": "Update",
@@ -60960,7 +62964,8 @@
    "BWO-2026-14499",
    "BWO-2026-14513",
    "BWO-2026-14689",
-   "BWO-2026-14774"
+   "BWO-2026-14774",
+   "BWO-2026-14832"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -61341,7 +63346,8 @@
    "BWO-2026-14520",
    "BWO-2026-14528",
    "BWO-2026-14580",
-   "BWO-2026-14727"
+   "BWO-2026-14727",
+   "BWO-2026-14797"
   ],
   "primary_category": "Visa and entry policy",
   "tags": [],
@@ -69287,7 +71293,8 @@
    "BWO-2026-14478",
    "BWO-2026-14543",
    "BWO-2026-14592",
-   "BWO-2026-14734"
+   "BWO-2026-14734",
+   "BWO-2026-14803"
   ],
   "lead": "RIYADH: Saudi Arabia has formally enacted updated tourist visit visa regulations that extend single-entry tourist stays from 30 days to 90 days and permanently remove profession restrictions for expatriate residents of Gulf Cooperation Council countries."
  },
@@ -71063,7 +73070,8 @@
   ],
   "merged_ids": [
    "BWO-2026-14669",
-   "BWO-2026-14766"
+   "BWO-2026-14766",
+   "BWO-2026-14826"
   ]
  },
  {
@@ -71727,7 +73735,9 @@
    "BWO-2026-14605",
    "BWO-2026-14607",
    "BWO-2026-14742",
-   "BWO-2026-14743"
+   "BWO-2026-14743",
+   "BWO-2026-14811",
+   "BWO-2026-14812"
   ],
   "other_sources": [
    "The 420.in",
@@ -84103,7 +86113,8 @@
    "BWO-2026-14521",
    "BWO-2026-14619",
    "BWO-2026-14645",
-   "BWO-2026-14749"
+   "BWO-2026-14749",
+   "BWO-2026-14815"
   ],
   "lead": "Indian-origin CEO's ₹52-crore fake H-1B visa fraud exposed Namrata Patnaik, Indian-origin CEO of US-based chip design firm PerfectVIPs, has pleaded guilty to filing around 85 fake H-1B visa applications between 2011 and 2017."
  },
@@ -84419,7 +86430,8 @@
   "related": [],
   "merged_ids": [
    "BWO-2026-14663",
-   "BWO-2026-14765"
+   "BWO-2026-14765",
+   "BWO-2026-14824"
   ],
   "lead": "- Saudi Arabia's tourist visa rules listed the activities visitors cannot carry out, from employment to pilgrimage rites - The regulations tied Hajj to a separate visa or permit and placed a seasonal restriction on Umrah for tourists - The rules also fixed…"
  },
@@ -90372,7 +92384,8 @@
    "BWO-2026-14454",
    "BWO-2026-14544",
    "BWO-2026-14594",
-   "BWO-2026-14735"
+   "BWO-2026-14735",
+   "BWO-2026-14804"
   ],
   "lead": "Delhi Police Registers Case Against 4 Pakistanis For Alleged Fake Indian Passports According to the FIR, the four passengers - Iqbalshad Qawal, Mohammad Dilshad Sabri Qawwal, Mohammad Naushad and Mohammad Irshad - were intercepted by immigration officials at…"
  },
@@ -93143,7 +95156,8 @@
    "BWO-2026-14321",
    "BWO-2026-14596",
    "BWO-2026-14684",
-   "BWO-2026-14737"
+   "BWO-2026-14737",
+   "BWO-2026-14806"
   ],
   "primary_category": "Immigration enforcement",
   "tags": [
@@ -94669,7 +96683,8 @@
   "related": [],
   "merged_ids": [
    "BWO-2026-14657",
-   "BWO-2026-14762"
+   "BWO-2026-14762",
+   "BWO-2026-14823"
   ]
  },
  {
@@ -95340,7 +97355,8 @@
   "merged_ids": [
    "BWO-2026-14545",
    "BWO-2026-14595",
-   "BWO-2026-14736"
+   "BWO-2026-14736",
+   "BWO-2026-14805"
   ],
   "insider_roles": [],
   "substances": [
@@ -96554,7 +98570,8 @@
    "BWO-2026-14561",
    "BWO-2026-14602",
    "BWO-2026-14603",
-   "BWO-2026-14741"
+   "BWO-2026-14741",
+   "BWO-2026-14810"
   ],
   "insider_roles": [],
   "substances": [
@@ -99715,7 +101732,8 @@
    "BWO-2026-14161",
    "BWO-2026-14323",
    "BWO-2026-14599",
-   "BWO-2026-14739"
+   "BWO-2026-14739",
+   "BWO-2026-14808"
   ],
   "primary_category": "Irregular migration",
   "tags": [
@@ -134778,7 +136796,9 @@
    "BWO-2026-14588",
    "BWO-2026-14715",
    "BWO-2026-14731",
-   "BWO-2026-14791"
+   "BWO-2026-14791",
+   "BWO-2026-14800",
+   "BWO-2026-14845"
   ],
   "primary_category": "Human trafficking",
   "tags": [],
@@ -199380,7 +201400,8 @@
    "BWO-2026-13776",
    "BWO-2026-14551",
    "BWO-2026-14598",
-   "BWO-2026-14738"
+   "BWO-2026-14738",
+   "BWO-2026-14807"
   ],
   "primary_category": "Document fraud",
   "tags": [
@@ -501580,6 +503601,7 @@
   ],
   "last_updated": "2026-12-18",
   "related": [
+   "BWO-2026-14841",
    "BWO-2026-14553"
   ],
   "insider_roles": [
@@ -651023,8 +653045,8 @@
   "last_updated": "2026-12-14",
   "related": [
    "BWO-2026-11878",
-   "BWO-2026-11524",
-   "BWO-2026-5338"
+   "BWO-2026-14847",
+   "BWO-2026-11524"
   ]
  },
  {
@@ -1868654,7 +1870676,9 @@
   ],
   "review_status": "Automatically collected",
   "last_updated": "2026-12-01",
-  "related": [],
+  "related": [
+   "BWO-2026-14847"
+  ],
   "specialist": [
    [
     "Document fraud",
