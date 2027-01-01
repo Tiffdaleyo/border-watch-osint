@@ -530,7 +530,8 @@ same page (section 2b).
 Two parts, kept apart on purpose:
 
 1. **The figures, the paragraph under them and the timeline** are written by hand from published articles and live in `arrivals.yaml`. They do **not** update
-   themselves; Claude checks the news and updates them on the 1st of each month. The page gives one arrest total only (the Gleaner's), and the paragraph (`context:`) stays free of totals.
+   themselves; Claude checks the news and updates them on the 1st of each month. The page gives one arrest total only (the Gleaner's), and the paragraphs (`context:`) stay free of arrest totals.
+   What an official says (for example, that no flood of arrivals is expected) goes in `context:`, never in the timeline.
    To add a landing, court case or return, open the file on GitHub, click the pencil, copy a block, change it and
    commit, then run **publish**. Change `checked:` to the day you looked. Every entry needs a public link. Never add a
    name, or anything learned at work.
@@ -744,3 +745,4 @@ Privacy rules are in `watch/privacy.py`.
 | 2026-12-27 | The notice at the top of the dashboard is now one short line. The full explanation is on the **How to read this site** page, which also gained the two points it was missing: click a map bubble to see its stories, and a priority flag is not evidence. |
 | 2026-12-27 | New section **Arrivals in Jamaica**: 2026 figures and a sourced timeline of irregular arrivals and returns (`arrivals.yaml`), plus the matching daily reports. New searches for these stories, and a new rule that keeps headlines naming people by nationality ("28 Haitians in custody after arrival in Portland"), which were skipped before. |
 | 2026-12-27 | Arrivals in Jamaica: one arrest total (Gleaner), a paragraph on the border security challenge, five missing timeline entries, and a monthly news check. |
+| 2027-01-01 | Arrivals in Jamaica: the Minister's 29 December statement on Cuba, with four earlier reports of Cubans arriving by boat (2024 and 2025). No figures changed. |

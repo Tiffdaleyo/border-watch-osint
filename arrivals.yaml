@@ -29,15 +29,40 @@ figures:
     source: "Jamaica Gleaner, 13 Sep 2026"
     url: "https://jamaica-gleaner.com/article/news/20260913/fleeing-cuba-finding-jamaica"
 
-# The paragraph under the figures. No totals here: the figure above is the only one the page gives for arrests.
+# The paragraphs under the figures. No totals here: the figure above is the only one the page gives for arrests.
+# Official statements go here, not in the timeline, because nobody arrived. `earlier` is an optional list of cases
+# from before the year shown; they are not part of the figures either.
 context:
-  title: "The border security challenge"
-  text: "The Minister of National Security and the Jamaica Constabulary Force have publicly described several difficulties. The Minister has said that many people arriving are intercepted, but that not all can be. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
-  sources:
-    - source: "Jamaica Observer, 25 Nov 2026"
-      url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
-    - source: "The Philadelphia Inquirer, 30 Nov 2026"
-      url: "https://www.inquirer.com/news/nation-world/jamaica-haiti-border-security-warning-gangs-immigration-el-salvador-20261130.html"
+  - title: "The border security challenge"
+    text: "The Minister of National Security and the Jamaica Constabulary Force have publicly described several difficulties. The Minister has said that many people arriving are intercepted, but that not all can be. Police say many arrivals are helped by paid local networks. They also say illegal movement between Jamaica and Haiti has in the past coincided with the guns-for-drugs trade, and that security operations in Haiti could push criminals into the wider region. Police and partner agencies say they are on high alert along the coast and inland. At the end of November, no suspected gang members had been reported arrested in Jamaica."
+    sources:
+      - source: "Jamaica Observer, 25 Nov 2026"
+        url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
+      - source: "The Philadelphia Inquirer, 30 Nov 2026"
+        url: "https://www.inquirer.com/news/nation-world/jamaica-haiti-border-security-warning-gangs-immigration-el-salvador-20261130.html"
+  - title: "Watching for arrivals from Cuba"
+    text: "On 29 December 2026, the day after US strikes on Havana, the Minister of National Security said he did not expect a large number of Cubans to arrive. He said the security forces were watching the sea approaches with the coast guard, coastal radar, patrol vessels and aircraft. The north coast is a particular concern because the boat trip from Cuba is easy to make. He accepted that one or two people may slip through, as has happened before. This is a statement, not a report of new arrivals."
+    sources:
+      - source: "Jamaica Observer, 30 Dec 2026"
+        url: "https://www.jamaicaobserver.com/2026/12/30/no-flood-cubans-expected-ready-says-chang/"
+    earlier_title: "Earlier reports of Cubans arriving by boat (2026 cases are in the timeline below)"
+    earlier:
+      - when: "June 2025"
+        text: "Six people landed at Harvey Beach, St James, and were taken into custody."
+        source: "Jamaica Gleaner"
+        url: "https://past.jamaica-gleaner.com/article/lead-stories/20250602/cuban-link"
+      - when: "December 2024"
+        text: "21 people were returned to Santiago de Cuba by sea. A police source said 14 of them had landed in St James in October and November, so some may also be in the October report."
+        source: "RJR News"
+        url: "https://radiojamaicanewsonline.com/local/21-cubans-repatriated-after-illegally-arriving-in-jamaica"
+      - when: "October 2024"
+        text: "Ten people were detained in St James after arriving in four boats: seven on the Unity Hall main road and three at a hotel in Rose Hall."
+        source: "Jamaica Observer"
+        url: "https://www.jamaicaobserver.com/2024/10/27/10-cubans-detained-st-james-immigration-police/"
+      - when: "January 2024"
+        text: "Ten men found at a hotel in Coopers Pen, Trelawny, were charged with illegal entry and pleaded not guilty. Their boat was bound for Florida and was wrecked in bad weather."
+        source: "Jamaica Gleaner"
+        url: "https://past.jamaica-gleaner.com/article/news/20240106/cubans-charged-illegal-entry-remanded"
 
 timeline:
   - date: 2026-12-21
