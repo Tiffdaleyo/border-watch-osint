@@ -10,7 +10,7 @@
 # type:   Landing, Found inland, Court (hearings, fines, deportation orders) or Return (only when a return is reported as done)
 # people: the number the report gives (leave out if it gives none)
 
-checked: 2026-12-27        # the day somebody last looked through the news for this page
+checked: 2027-01-01        # the day somebody last looked through the news for this page
 
 figures:
   - value: "About 160"
@@ -65,8 +65,7 @@ context:
         url: "https://past.jamaica-gleaner.com/article/news/20240106/cubans-charged-illegal-entry-remanded"
 
 timeline:
-  - date: 2026-12-21
-    date_note: reported
+  - date: 2026-12-16
     type: Court
     nationality: Haiti
     people: 1
@@ -224,3 +223,11 @@ timeline:
     text: "Two men who came by boat in 2020 were fined for illegal entry. The judge did not order them deported."
     source: "Jamaica Observer"
     url: "https://www.jamaicaobserver.com/2026/01/10/cubans-entered-jamaica-illegally-spared-deportation-order/"
+  - date: 2026-01-04
+    type: Found inland
+    nationality: Honduras
+    people: 1
+    where: "Spanish Town, St Catherine"
+    text: "Charged with illegal entry. He said he had come to fish for lobster and was left behind on Pedro Cay."
+    source: "Jamaica Gleaner"
+    url: "https://jamaica-gleaner.com/article/news/20260105/honduran-found-st-catherine-charged-illegal-entry"
