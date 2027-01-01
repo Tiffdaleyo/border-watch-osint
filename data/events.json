@@ -731,11 +731,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -755,7 +750,12 @@
   },
   "uncertainty": [],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Cambodia Advances Border Security Modernisation with Focus on Integrated Surveillance Technologies",
@@ -7001,26 +7001,6 @@
    "basis": "Stated in headline or summary",
    "text": "Destination: India; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Cocaine",
-    "suspected": false,
-    "original": "1,550kg",
-    "qty": 1550.0,
-    "unit": "kg",
-    "std_qty": 1550.0,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": true
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -7043,7 +7023,27 @@
    "Journey only partly stated"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Cocaine",
+    "suspected": false,
+    "original": "1,550kg",
+    "qty": 1550.0,
+    "unit": "kg",
+    "std_qty": 1550.0,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": true
+   }
+  ]
  },
  {
   "title": "Officers share rescue story for Human Trafficking Awareness Month in January",
@@ -8616,7 +8616,7 @@
   "origin": "",
   "destination": "",
   "documents_count": 0,
-  "people_count": 0,
+  "people_count": 27,
   "weight_kg": 0,
   "id": "513f550a3df6",
   "first_seen": "2027-01-01",
@@ -8913,7 +8913,8 @@
   "related": [
    "BWO-2026-8757",
    "BWO-2026-0353"
-  ]
+  ],
+  "lead": "The Home Secretary has already announced several measures designed to reduce reliance on cheap foreign labour and bring down immigration levels. Shabana Mahmood vowed to “restore order and fairness to our migration system”."
  },
  {
   "title": "UK Implements New Skilled Worker Visa Rules, 28 Occupations on Temporary List",
@@ -9403,6 +9404,33 @@
    "basis": "Explicitly stated in article",
    "text": "India → Nigeria"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "DailyNews.co.za",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2RiV3h1THVOc1Vsa2l6TGlaMkdwcEZLa0FkdXZhRFRpT1M2QnhWRmNLMTlaV0J2dXFVaWhCNzdvRlZCdGo4eUNmRHBsOUtFV2JJbU9RTDk0STRqdWdLZFFhVk4tY1RhdTB2SzNNUVhhSjRIaDI1VmNMUm5odEVUMmRxMlJId2F6aTBpN0VQeFAyWElkNmNHcVVBZHNOczZTOVIzeDFqd2E3Wi1Z?oc=5",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "en"
+    },
+    {
+     "publisher": "IOL",
+     "url": "https://iol.co.za/dailynews/news/2027-01-01-sars-intercepts-r50m-shipment-of-unregistered-medicines-at-or-tambo/",
+     "date": "2027-01-01",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "en",
+   "supporting": 1,
+   "independent": 1,
+   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
+  },
+  "uncertainty": [],
+  "related": [],
   "insider_roles": [
    "Customs officer"
   ],
@@ -9450,34 +9478,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "DailyNews.co.za",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd2RiV3h1THVOc1Vsa2l6TGlaMkdwcEZLa0FkdXZhRFRpT1M2QnhWRmNLMTlaV0J2dXFVaWhCNzdvRlZCdGo4eUNmRHBsOUtFV2JJbU9RTDk0STRqdWdLZFFhVk4tY1RhdTB2SzNNUVhhSjRIaDI1VmNMUm5odEVUMmRxMlJId2F6aTBpN0VQeFAyWElkNmNHcVVBZHNOczZTOVIzeDFqd2E3Wi1Z?oc=5",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "en"
-    },
-    {
-     "publisher": "IOL",
-     "url": "https://iol.co.za/dailynews/news/2027-01-01-sars-intercepts-r50m-shipment-of-unregistered-medicines-at-or-tambo/",
-     "date": "2027-01-01",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "en",
-   "supporting": 1,
-   "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [],
-  "related": []
+  ]
  },
  {
   "title": "La police marocaine arrête à Marrakech un Français condamné pour tentative d’homicide et recherché par Interpol",
@@ -10657,11 +10658,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -10683,7 +10679,12 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers",
@@ -11532,6 +11533,33 @@
    "basis": "Explicitly stated in article",
    "text": "Thailand → United Kingdom"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "BBC",
+     "url": "https://www.bbc.com/news/articles/cm4gg75y3nw9o",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cannabis: 14.5kg, 32lbs (may be separate seizures or totals)",
+   "Not stated in the report: outcome"
+  ],
+  "last_updated": "2027-01-01",
+  "related": [
+   "BWO-2026-2016",
+   "BWO-2026-2193",
+   "BWO-2026-2144"
+  ],
   "insider_roles": [],
   "substances": [
    "Cannabis"
@@ -11565,33 +11593,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "BBC",
-     "url": "https://www.bbc.com/news/articles/cm4gg75y3nw9o",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cannabis: 14.5kg, 32lbs (may be separate seizures or totals)",
-   "Not stated in the report: outcome"
-  ],
-  "last_updated": "2027-01-01",
-  "related": [
-   "BWO-2026-2016",
-   "BWO-2026-2193",
-   "BWO-2026-2144"
   ]
  },
  {
@@ -13277,6 +13278,28 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Tribune Online",
+     "url": "https://tribuneonlineng.com/oyo-how-police-rescued-76-kidnap-trafficking-victims-in-2026-cp-fakorede/",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: where it happened"
+  ],
+  "last_updated": "2027-01-01",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Firearms",
@@ -13300,29 +13323,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Tribune Online",
-     "url": "https://tribuneonlineng.com/oyo-how-police-rescued-76-kidnap-trafficking-victims-in-2026-cp-fakorede/",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
-  "last_updated": "2027-01-01",
-  "related": []
+  ]
  },
  {
   "title": "US Court Revokes Citizenship of Kenyan-born Former Marine",
@@ -32612,6 +32613,29 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: United States; origin not reported"
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "RCC Media",
+     "url": "https://rccnoticias.com.do/panama-decomisa-1500-paquetes-de-droga-en-contenedor-609652/",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Not stated in the report: when it happened",
+   "Journey only partly stated"
+  ],
+  "last_updated": "2027-01-01",
+  "related": [],
   "insider_roles": [],
   "substances": [
    "Cocaine",
@@ -32670,30 +32694,7 @@
     "background": false,
     "main": true
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "RCC Media",
-     "url": "https://rccnoticias.com.do/panama-decomisa-1500-paquetes-de-droga-en-contenedor-609652/",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Not stated in the report: when it happened",
-   "Journey only partly stated"
-  ],
-  "last_updated": "2027-01-01",
-  "related": []
+  ]
  },
  {
   "title": "Portugal Gives Golden Visa Investors Their Own AIMA Channel",
@@ -39810,11 +39811,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -39836,7 +39832,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Migrant-transfer agreement does not guarantee lifting of U.S. visa restrictions, Greene says",
@@ -49698,11 +49699,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -49724,7 +49720,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Chinese crypto money laundering suspect arrested over visa overstay",
@@ -123215,7 +123216,8 @@
   ],
   "merged_ids": [
    "BWO-2027-0011"
-  ]
+  ],
+  "lead": "Dakarmidi – La République du Congo applique à compter de ce vendredi 1er janvier 2027 l’exemption de visa au bénéfice des ressortissants des pays africains."
  },
  {
   "title": "Frontier Airlines bomb threat at New York LaGuardia Airport",
@@ -1088395,12 +1088397,6 @@
     "field": "countries",
     "from": [
      "Ecuador",
-     "Colombia",
-     "Turkey",
-     "Netherlands",
-     "Portugal",
-     "Spain",
-     "Italy",
      "Dominican Republic"
     ],
     "to": [
@@ -1110142,14 +1110138,14 @@
    },
    {
     "field": "origin",
-    "from": "Mexico",
+    "from": "Not reported",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "United States",
+    "from": "Mexico",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -1129870,13 +1129866,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Cayman News Service",
+     "url": "https://caymannewsservice.com/2026/11/suspected-smugglers-charged-over-ganja-and-cocaine/",
+     "date": "2026-11-26",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-2425: Suspected smugglers charged over ganja and cocaine (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-2425"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -1129898,9 +1129903,10 @@
    "BWO-2026-2425",
    "BWO-2026-2425",
    "BWO-2026-2425",
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1375224,10 +1375230,10 @@
   ],
   "summary_text": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday. The JCF said that its Firearms and Narcotics Investigation Division (FNID) carried out the arrests as part of intensified efforts to protect Jamaica’s borders and enforce immigration laws.",
   "caribbean_connection": [
-   "Destination (Jamaica)"
+   "Occurred in or named: Jamaica"
   ],
   "jamaica_connection": [
-   "Journey bound for Jamaica"
+   "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
   "specialist": [],
   "nationality": [
@@ -1375254,7 +1375260,6 @@
      "Drug trafficking",
      "Firearms and ammunition",
      "Immigration enforcement",
-     "Irregular migration",
      "Visa and entry policy"
     ],
     "to": [
@@ -1375266,7 +1375271,7 @@
    },
    {
     "field": "destination",
-    "from": "Jamaica",
+    "from": "Not reported",
     "to": "Jamaica",
     "by": "Tiffany",
     "date": "2026-12-10"
@@ -1375307,13 +1375312,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Limapagi",
+     "url": "https://www.limapagi.id/en/jamaica-haitians-border-security-arrests",
+     "date": "2026-12-01",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-4044: Jamaica Arrests 13 Haitians Amid Rising Border Security Concerns (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-4044"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1375335,9 +1375349,10 @@
    "BWO-2026-4044",
    "BWO-2026-4044",
    "BWO-2026-4044",
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
   "arrival": [
    "Haiti"
   ],
@@ -1812709,13 +1812724,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "WIOD",
+     "url": "https://wiod.iheart.com/alternate/amp/2026-11-18-us-coast-guard-offloads-more-than-18-million-in-cocaine-at-miami-beach-station/",
+     "date": "2026-11-18",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-1369: U.S. Coast Guard Offloads More Than $18 Million in Cocaine at Miami Beach Station (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-1369"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1812736,9 +1812760,10 @@
    "BWO-2026-1369",
    "BWO-2026-1369",
    "BWO-2026-1369",
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
