@@ -4727,13 +4727,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cannabis"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -4755,7 +4748,14 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cannabis"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "More than 25 missing after migrant boat hits oil platform off Tunisia, charity says",
@@ -7411,11 +7411,6 @@
    "basis": "Explicitly stated in article",
    "text": "Destination: China; origin not reported"
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -7437,7 +7432,12 @@
    "Journey only partly stated"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "FIA arrests suspect in Saudi employment visa fraud case",
@@ -8983,6 +8983,31 @@
    "basis": "",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Yahoo",
+     "url": "https://www.yahoo.com/news/us/articles/over-3-500-pounds-cocaine-141625973.html",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "English"
+    }
+   ],
+   "type": "News report",
+   "language": "English",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cocaine: 1,589 kilograms, 3,503 pounds, more than 3,500 pounds (may be separate seizures or totals)",
+   "Not stated in the report: when it happened"
+  ],
+  "last_updated": "2027-01-01",
+  "related": [
+   "BWO-2026-1176"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -9026,31 +9051,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Yahoo",
-     "url": "https://www.yahoo.com/news/us/articles/over-3-500-pounds-cocaine-141625973.html",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cocaine: 1,589 kilograms, 3,503 pounds, more than 3,500 pounds (may be separate seizures or totals)",
-   "Not stated in the report: when it happened"
-  ],
-  "last_updated": "2027-01-01",
-  "related": [
-   "BWO-2026-1176"
   ]
  },
  {
@@ -9222,11 +9222,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -9248,7 +9243,12 @@
    "Not stated in the report: when it happened, outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Cocaine Worth RM1.4 Million Found In Woman’s Luggage & Shirt Buttons At KLIA",
@@ -9267,13 +9267,17 @@
   ],
   "action": false,
   "document_types": [],
-  "countries": [],
+  "countries": [
+   "Uganda",
+   "Ethiopia",
+   "United Arab Emirates"
+  ],
   "airports": [],
-  "origin": "",
-  "destination": "",
+  "origin": "Uganda",
+  "destination": "Ethiopia",
   "documents_count": 0,
   "people_count": 0,
-  "weight_kg": 0.0,
+  "weight_kg": 0,
   "id": "8ef1d79fe505",
   "first_seen": "2026-12-31",
   "other_sources": [
@@ -9441,9 +9445,12 @@
     }
    ]
   },
-  "score": 0,
-  "level": "Low",
-  "reasons": [],
+  "score": 20,
+  "level": "Medium",
+  "reasons": [
+   "Concealment method (body, luggage, cargo) (+15: concealed in)",
+   "Detected at an airport or border post (+5: airport)"
+  ],
   "home": false,
   "region": false,
   "event_id": "BWO-2026-15691",
@@ -9517,7 +9524,7 @@
      ],
      [
       "Origin",
-      ""
+      "Uganda"
      ],
      [
       "Transit",
@@ -9525,7 +9532,7 @@
      ],
      [
       "Destination",
-      ""
+      "Ethiopia"
      ],
      [
       "Seizing agency",
@@ -9565,14 +9572,14 @@
   "review_seizure": {},
   "review_status": "Automatically collected",
   "journey": {
-   "origin": "",
+   "origin": "Uganda",
    "transit": [],
-   "destination": "",
+   "destination": "Ethiopia",
    "interception": "",
    "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
+   "completeness": "Complete",
+   "basis": "Explicitly stated in article",
+   "text": "Uganda → Ethiopia"
   },
   "source_panel": {
    "sources": [
@@ -9599,14 +9606,13 @@
    "independent": 1,
    "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations)"
   },
-  "uncertainty": [
-   "Not stated in the report: where it happened"
-  ],
+  "uncertainty": [],
   "last_updated": "2027-01-01",
   "related": [],
   "merged_ids": [
    "BWO-2026-15855"
   ],
+  "lead": "SEPANG, Dec 31 — The Customs Department at the Kuala Lumpur International Airport (KLIA) foiled an attempt to smuggle cocaine worth RM1.40 million in an operation on December 24.",
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -10638,24 +10644,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [
-   {
-    "substance": "Not reported",
-    "suspected": false,
-    "original": "10.230 kg",
-    "qty": 10.23,
-    "unit": "kg",
-    "std_qty": 10.23,
-    "std_unit": "kg",
-    "qualifier": "Exact",
-    "background": false,
-    "main": false
-   }
-  ],
   "source_panel": {
    "sources": [
     {
@@ -10677,7 +10665,25 @@
    "Not stated in the report: where it happened"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": [
+   {
+    "substance": "Not reported",
+    "suspected": false,
+    "original": "10.230 kg",
+    "qty": 10.23,
+    "unit": "kg",
+    "std_qty": 10.23,
+    "std_unit": "kg",
+    "qualifier": "Exact",
+    "background": false,
+    "main": false
+   }
+  ]
  },
  {
   "title": "EE.UU. advierte que la frontera marítima está cerrada y que el tráfico de migrantes puede acarrear cadena...",
@@ -11060,13 +11066,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cash"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -11088,7 +11087,14 @@
    "Not stated in the report: outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cash"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Girl rescued as police uncover human trafficking network in Jacobabad",
@@ -13748,7 +13754,8 @@
   "action": false,
   "document_types": [],
   "countries": [
-   "Kenya"
+   "Kenya",
+   "United States"
   ],
   "airports": [],
   "origin": "",
@@ -14062,7 +14069,8 @@
   "related": [
    "BWO-2026-15721",
    "BWO-2026-15414"
-  ]
+  ],
+  "lead": "US revokes citizenship of Kenya-born former marine over indecent images of minors Thursday 31st December, 2026 07:27 AM"
  },
  {
   "title": "Egypt Raises Visa Fees for Bangladeshi Citizens",
@@ -15743,11 +15751,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -15769,7 +15772,12 @@
    "Not stated in the report: when it happened, where it happened"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "US H-1B Visa Fraud Case Brings Odisha Tech Park Ownership Into Focus",
@@ -21353,6 +21361,33 @@
    "basis": "Place of interception stated in report",
    "text": ""
   },
+  "source_panel": {
+   "sources": [
+    {
+     "publisher": "Governo Federal",
+     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-tres-pessoas-e-apreende-mais-de-15-kg-de-cocaina-no-aeroporto-de-guarulhos-sp",
+     "date": "2026-12-31",
+     "type": "News report",
+     "role": "Original (earliest found)",
+     "lang": "Spanish"
+    }
+   ],
+   "type": "News report",
+   "language": "Spanish",
+   "supporting": 0,
+   "independent": 1,
+   "relationship": "Single source"
+  },
+  "uncertainty": [
+   "Different quantities stated for cocaine: 10,348 kg, 15,558 kg, 5,21 kg, mais de 15 kg (may be separate seizures or totals)",
+   "Not stated in the report: when it happened"
+  ],
+  "last_updated": "2027-01-01",
+  "related": [
+   "BWO-2026-1773",
+   "BWO-2026-1754",
+   "BWO-2026-1497"
+  ],
   "insider_roles": [],
   "substances": [
    "Cocaine"
@@ -21410,33 +21445,6 @@
     "background": false,
     "main": false
    }
-  ],
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Governo Federal",
-     "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-prende-tres-pessoas-e-apreende-mais-de-15-kg-de-cocaina-no-aeroporto-de-guarulhos-sp",
-     "date": "2026-12-31",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "Spanish"
-    }
-   ],
-   "type": "News report",
-   "language": "Spanish",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Different quantities stated for cocaine: 10,348 kg, 15,558 kg, 5,21 kg, mais de 15 kg (may be separate seizures or totals)",
-   "Not stated in the report: when it happened"
-  ],
-  "last_updated": "2027-01-01",
-  "related": [
-   "BWO-2026-1773",
-   "BWO-2026-1754",
-   "BWO-2026-1497"
   ]
  },
  {
@@ -21598,13 +21606,6 @@
    "basis": "",
    "text": ""
   },
-  "insider_roles": [],
-  "substances": [
-   "Cocaine"
-  ],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -21626,7 +21627,14 @@
    "Not stated in the report: when it happened, where it happened, outcome"
   ],
   "last_updated": "2027-01-01",
-  "related": []
+  "related": [],
+  "insider_roles": [],
+  "substances": [
+   "Cocaine"
+  ],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Pakistan issues updated visa waiver list for 57 countries",
@@ -25287,11 +25295,6 @@
    "basis": "Explicitly stated in article",
    "text": "Origin: United States; destination not reported"
   },
-  "insider_roles": [],
-  "substances": [],
-  "concealment_types": [],
-  "cover_goods": [],
-  "seizures": [],
   "source_panel": {
    "sources": [
     {
@@ -25318,7 +25321,12 @@
    "BWO-2026-12846",
    "BWO-2026-12488",
    "BWO-2026-7274"
-  ]
+  ],
+  "insider_roles": [],
+  "substances": [],
+  "concealment_types": [],
+  "cover_goods": [],
+  "seizures": []
  },
  {
   "title": "Kenya urges countries to lift Ebola travel restrictions after Kuwait decision",
@@ -33773,326 +33781,6 @@
    "BWO-2026-15479",
    "BWO-2026-9719",
    "BWO-2026-14535"
-  ]
- },
- {
-  "title": "Argentina bars crypto from $500,000 citizenship-by-investment program",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWZWaHlRMUpzczdKanR1MU5YbnhrUDF0YlNfUGM1dkVBMWRXaE1CMmo3dHUxc0ttWnpDb3ZmbzhLTkFENXdHYVlPSTB6cE9ScnBzVjVRLTd3d2c0bzBoc3hHOTlmQ2RfZ1NzVGw0S3VLNXVfcUxUNzJfdV9LN1l4b25oWVVYWXhEbHZwTFM0SzFhWGFWY3NFVkJR?oc=5",
-  "date": "2026-12-30",
-  "source": "Forex Crunch",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Update",
-  "categories": [
-   "Citizenship and naturalisation"
-  ],
-  "matched_words": [
-   "citizenship-by-investment"
-  ],
-  "action": false,
-  "document_types": [],
-  "countries": [
-   "Argentina"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "cb46f2abe902",
-  "first_seen": "2027-01-01",
-  "other_sources": [
-   "Cryptonews.net"
-  ],
-  "sources": [
-   {
-    "publisher": "Forex Crunch",
-    "url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
-    "date": "2026-12-30"
-   },
-   {
-    "publisher": "Cryptonews.net",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNSm5pUmctcFNmMGJhbFV1N3NZVHhKTURDekNmVnRJWVFzREJ0ZzV2emlhNU9ZN2xqa05uck9GcmdENWVMd0wtQ0wxY2tQYWlwQ25VeWh3?oc=5",
-    "date": "2026-12-30"
-   }
-  ],
-  "source_url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
-  "article": {
-   "tried": true,
-   "read_on": "2027-01-01",
-   "event_date": "2026-12-30",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Update",
-   "lead": "Argentina has barred Bitcoin, stablecoins and all crypto assets from its $500,000 citizenship-by-investment program, with the rules taking effect on 30 December 2026.",
-   "categories": [
-    "Citizenship and naturalisation"
-   ],
-   "countries": [
-    "Argentina"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "",
-   "terms": [],
-   "agencies": [],
-   "outcome": "",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Argentine (Argentina)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "Argentina has barred Bitcoin, stablecoins and all crypto assets from its $500,000 citizenship-by-investment program, with the rules taking effect on 30 December 2026. The Economy Ministry’s Resolution 2274/2026, published in the Boletín Oficial on 29 December, allows only foreign-currency bank transfers through local Argentine banks. A government chasing hard currency The design of the program points at where the money must come from.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Policy update",
-     [
-      [
-       "Issuing authority",
-       "European Commission; President"
-      ],
-      [
-       "Affected travellers / documents",
-       ""
-      ],
-      [
-       "Announcement date (publication)",
-       "2026-12-30"
-      ],
-      [
-       "Effective date",
-       "November 20 (as stated)"
-      ],
-      [
-       "Exceptions",
-       ""
-      ],
-      [
-       "Status",
-       "Active / in force"
-      ],
-      [
-       "Official guidance link",
-       ""
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     "Cash"
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     ""
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     "$1 million (source of the estimate not stated)"
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "Argentina has barred Bitcoin, stablecoins and all crypto assets from its $500,000 citizenship-by-investment program, with the rules taking effect on 30 December 2026.",
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-15789",
-  "merged_ids": [
-   "BWO-2026-15791"
-  ],
-  "primary_category": "Citizenship and naturalisation",
-  "tags": [],
-  "groups": [
-   "Citizenship & Residence"
-  ],
-  "published": "2026-12-30",
-  "event_date": "2026-12-30",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "Argentine (Argentina)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "Argentina has barred Bitcoin, stablecoins and all crypto assets from its $500,000 citizenship-by-investment program, with the rules taking effect on 30 December 2026. The Economy Ministry’s Resolution 2274/2026, published in the Boletín Oficial on 29 December, allows only foreign-currency bank transfers through local Argentine banks. A government chasing hard currency The design of the program points at where the money must come from.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      "European Commission; President"
-     ],
-     [
-      "Affected travellers / documents",
-      ""
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-12-30"
-     ],
-     [
-      "Effective date",
-      "November 20 (as stated)"
-     ],
-     [
-      "Exceptions",
-      ""
-     ],
-     [
-      "Status",
-      "Active / in force"
-     ],
-     [
-      "Official guidance link",
-      ""
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2027-01-01"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Not reported",
-   "basis": "",
-   "text": ""
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Forex Crunch",
-     "url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNSm5pUmctcFNmMGJhbFV1N3NZVHhKTURDekNmVnRJWVFzREJ0ZzV2emlhNU9ZN2xqa05uck9GcmdENWVMd0wtQ0wxY2tQYWlwQ25VeWh3?oc=5",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 1,
-   "independent": 1,
-   "relationship": "1 independent source; 1 republication of the same report (not counted as separate confirmations). The report itself says it is based on an official statement or release"
-  },
-  "uncertainty": [],
-  "last_updated": "2027-01-01",
-  "related": [
-   "BWO-2026-15062",
-   "BWO-2026-14918",
-   "BWO-2026-2179"
   ]
  },
  {
@@ -51784,320 +51472,6 @@
   ]
  },
  {
-  "title": "Argentina Raises Prices for Citizenship-by-Investment",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaXNRSVRfak5waTNwdzBibWl5d1dNanZyQWpjT3lFaV9kRzBsSllHVk9XSU1jaDltLXV4QlBGLTlmTDhURnJQbHo3MHVlWWFYYXZsaDAtYTJ1T0x1X1VZN0tMcW5NZ2ZKVWpsRUZhVUpPVjFleGVDX254NEVDeFpyaEtvNE9PZEpQWHBBbDZfV2pBUQ?oc=5",
-  "date": "2026-12-30",
-  "source": "Briefs Finance",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Update",
-  "categories": [
-   "Citizenship and naturalisation"
-  ],
-  "matched_words": [
-   "citizenship-by-investment"
-  ],
-  "action": false,
-  "document_types": [
-   "Passport"
-  ],
-  "countries": [
-   "Argentina",
-   "France"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "France",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "7290166c0661",
-  "first_seen": "2027-01-01",
-  "other_sources": [],
-  "sources": [
-   {
-    "publisher": "Briefs Finance",
-    "url": "https://www.briefs.co/news/eu-pushes-back-as-argentina-moves-ahead-with-golden-passport/",
-    "date": "2026-12-30"
-   }
-  ],
-  "source_url": "https://www.briefs.co/news/eu-pushes-back-as-argentina-moves-ahead-with-golden-passport/",
-  "article": {
-   "tried": true,
-   "read_on": "2027-01-01",
-   "event_date": "2026-12-23",
-   "event_date_quality": "exact",
-   "read": true,
-   "kind": "Update",
-   "lead": "EU Pushes Back as Argentina Moves Ahead with Golden Passport Rules Summary: - Argentina's government bulletin set the individual nonrefundable payment at $500,000, up $150,000 from the previously announced $350,000, and raised the family fee to $660,000 from…",
-   "categories": [
-    "Citizenship and naturalisation"
-   ],
-   "countries": [
-    "Argentina",
-    "France"
-   ],
-   "airports": [],
-   "document_types": [
-    "Passport"
-   ],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "France",
-   "terms": [
-    "golden passport"
-   ],
-   "agencies": [],
-   "outcome": "",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Argentine (Argentina)",
-     "Paris (France)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "EU Pushes Back as Argentina Moves Ahead with Golden Passport Rules Summary: - Argentina's government bulletin set the individual nonrefundable payment at $500,000, up $150,000 from the previously announced $350,000, and raised the family fee to $660,000 from $500,000. - The bulletin lets applicants pay after citizenship approval rather than on application and raised the government bond option to $1 million from $800,000; it's a zero-interest, seven-year note under Argentine local law.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "",
-   "specialist": [
-    [
-     "Policy update",
-     [
-      [
-       "Issuing authority",
-       "European Commission"
-      ],
-      [
-       "Affected travellers / documents",
-       "applicants to already possess a passport providing so-called schengen access"
-      ],
-      [
-       "Announcement date (publication)",
-       "2026-12-30"
-      ],
-      [
-       "Effective date",
-       ""
-      ],
-      [
-       "Exceptions",
-       ""
-      ],
-      [
-       "Status",
-       ""
-      ],
-      [
-       "Official guidance link",
-       "https://travel-europe.europa.eu/"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     ""
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "France"
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     ""
-    ]
-   ],
-   "seizures": []
-  },
-  "lead": "EU Pushes Back as Argentina Moves Ahead with Golden Passport Rules Summary: - Argentina's government bulletin set the individual nonrefundable payment at $500,000, up $150,000 from the previously announced $350,000, and raised the family fee to $660,000 from…",
-  "score": 0,
-  "level": "Update",
-  "reasons": [],
-  "home": false,
-  "region": false,
-  "event_id": "BWO-2026-15757",
-  "primary_category": "Citizenship and naturalisation",
-  "tags": [],
-  "groups": [
-   "Citizenship & Residence"
-  ],
-  "published": "2026-12-30",
-  "event_date": "2026-12-23",
-  "event_date_quality": "exact",
-  "location": {
-   "cities": [
-    "Argentine (Argentina)",
-    "Paris (France)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "EU Pushes Back as Argentina Moves Ahead with Golden Passport Rules Summary: - Argentina's government bulletin set the individual nonrefundable payment at $500,000, up $150,000 from the previously announced $350,000, and raised the family fee to $660,000 from $500,000. - The bulletin lets applicants pay after citizenship approval rather than on application and raised the government bond option to $1 million from $800,000; it's a zero-interest, seven-year note under Argentine local law.",
-  "caribbean_connection": [],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Policy update",
-    [
-     [
-      "Issuing authority",
-      "European Commission"
-     ],
-     [
-      "Affected travellers / documents",
-      "applicants to already possess a passport providing so-called schengen access"
-     ],
-     [
-      "Announcement date (publication)",
-      "2026-12-30"
-     ],
-     [
-      "Effective date",
-      ""
-     ],
-     [
-      "Exceptions",
-      ""
-     ],
-     [
-      "Status",
-      ""
-     ],
-     [
-      "Official guidance link",
-      "https://travel-europe.europa.eu/"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2027-01-01"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "France",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Partial",
-   "basis": "Explicitly stated in article",
-   "text": "Destination: France; origin not reported"
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Briefs Finance",
-     "url": "https://www.briefs.co/news/eu-pushes-back-as-argentina-moves-ahead-with-golden-passport/",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 0,
-   "independent": 1,
-   "relationship": "Single source"
-  },
-  "uncertainty": [
-   "Journey only partly stated"
-  ],
-  "last_updated": "2027-01-01",
-  "related": [
-   "BWO-2026-15046",
-   "BWO-2026-2179",
-   "BWO-2026-1917"
-  ]
- },
- {
   "title": "Baby Formula Milk Tins, Bike Engines used in Pakistan Cocaine Smuggling Racket",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzVkd3lJSlNpR0M4bmNiT3A3eXdaVmx3NVRnaWttSzVObGtrcEY5NnFFdVU3d21ZSFNEU2lHM2J0a1JRaHRkcDdoT3BSOTRqclBPUHpHQlNVa2dncTdJVzA4QW5MaHBZWWxzWkN6ZF9QTVNON1VDT19aVUJBQ1J5Z3FqdGN3ck1kMlpnYXE4WDQxUXNtaGhkcFZlenJiNk1ZeWpheQ?oc=5",
@@ -56548,7 +55922,6 @@
   ],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15102",
    "BWO-2026-14926"
   ]
  },
@@ -76785,7 +76158,6 @@
   "uncertainty": [],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15789",
    "BWO-2026-14918",
    "BWO-2026-2179"
   ],
@@ -80209,6 +79581,11 @@
     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mR2ZGdHFRNlo2VmFBdTV3bFRwcjdXMnpndlZuVGNCNXhCcFd0Q0hoNlZsdUNrTDZOa1VxdnAzNDh6V3dqYllvTTJlVWtKamFuVV84?oc=5",
     "date": "2026-12-30",
     "lang": "en"
+   },
+   {
+    "publisher": "Forex Crunch",
+    "url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
+    "date": "2026-12-30"
    }
   ],
   "article": {
@@ -80585,20 +79962,28 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "en"
+    },
+    {
+     "publisher": "Forex Crunch",
+     "url": "https://www.forexcrunch.com/blog/2026/12/30/argentina-bars-crypto-citizenship-by-investment-2/",
+     "date": "2026-12-30",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 16,
+   "supporting": 17,
    "independent": 1,
-   "relationship": "1 independent source; 16 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 17 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15757",
-   "BWO-2026-15789",
-   "BWO-2026-15033"
+   "BWO-2026-15033",
+   "BWO-2026-14918",
+   "BWO-2026-2179"
   ],
   "merged_ids": [
    "BWO-2026-15215",
@@ -80618,8 +80003,11 @@
    "BWO-2026-15604",
    "BWO-2026-15614",
    "BWO-2026-15753",
+   "BWO-2026-15757",
    "BWO-2026-15779",
    "BWO-2026-15780",
+   "BWO-2026-15789",
+   "BWO-2026-15791",
    "BWO-2026-15798"
   ],
   "lead": "Argentina has raised the minimum contribution for foreigners seeking citizenship through investment from $350,000 to $500,000 before the programme’s launch."
@@ -82723,8 +82111,8 @@
   "last_updated": "2026-12-30",
   "related": [
    "BWO-2026-2179",
-   "BWO-2026-15789",
-   "BWO-2026-15757"
+   "BWO-2026-15046",
+   "BWO-2026-14918"
   ]
  },
  {
@@ -106491,426 +105879,6 @@
   "related": []
  },
  {
-  "title": "US Revokes Citizenship Of Former Ambassador Victor Rocha Convicted Of Spying For Cuba",
-  "summary": "",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUMzWkFOdW9obXhQNDZEV2FsbDRfTXdGeWdmU3RnZEZNWVRaaGdGcnZYdFFNOFJLN1p6ZG1lcHM3SUJMM2k1WlhEODRvUE9WVkNvYXZ3cW5Zc3NIVEpfeFlHVTVKTlFiVFR0S3c0WmxBdkF0Vi1oWjdJVUZSY2JRVmtzVWswWF8xT0RIRV9vaVVPWlNLWFoxRmNDTWJGVFlYY0k3eVBrbHZmeWVuS1cyTFRhMEI?oc=5",
-  "date": "2026-12-29",
-  "source": "Sahara Reporters",
-  "lang": "en",
-  "via": "Google News US",
-  "kind": "Incident",
-  "categories": [
-   "Citizenship and naturalisation"
-  ],
-  "matched_words": [
-   "revokes citizenship"
-  ],
-  "action": true,
-  "document_types": [],
-  "countries": [
-   "Cuba",
-   "United States",
-   "Colombia",
-   "Bolivia"
-  ],
-  "airports": [],
-  "origin": "",
-  "destination": "Bolivia",
-  "documents_count": 0,
-  "people_count": 0,
-  "weight_kg": 0,
-  "id": "43a1cf286648",
-  "first_seen": "2026-12-30",
-  "other_sources": [
-   "Azat TV",
-   "CBS News",
-   "Florida’s Voice",
-   "International Business Times UK",
-   "SSBCrack",
-   "The New York Times",
-   "voz.us"
-  ],
-  "sources": [
-   {
-    "publisher": "Sahara Reporters",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUMzWkFOdW9obXhQNDZEV2FsbDRfTXdGeWdmU3RnZEZNWVRaaGdGcnZYdFFNOFJLN1p6ZG1lcHM3SUJMM2k1WlhEODRvUE9WVkNvYXZ3cW5Zc3NIVEpfeFlHVTVKTlFiVFR0S3c0WmxBdkF0Vi1oWjdJVUZSY2JRVmtzVWswWF8xT0RIRV9vaVVPWlNLWFoxRmNDTWJGVFlYY0k3eVBrbHZmeWVuS1cyTFRhMEI?oc=5",
-    "date": "2026-12-29"
-   },
-   {
-    "publisher": "The New York Times",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU28tLXVZUDV6SGVJUjlsMHdPUmhaZHRuOHViZXl1aHduS3VIT3NqZm5KVWN4LTl6N2JFRi1sNnY1c3I4WF9vdHNfd3NTNmI4Y0p3eTZsMkFhTThweGdsTG9fSlNUR0ZlRDFpUHFqbnExWUl5aUxTSHVJcUs3dEhUREUwZUtaOWJKbXVvMkdxUWNia1B0Mk5LbGd1UFBMbVhQbmVV?oc=5",
-    "date": "2026-12-29"
-   },
-   {
-    "publisher": "Florida’s Voice",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkx2ZVo2eU5zOUpESERwZm5la1BTbFNsRU1iV2pFRkFjM2lNZ1FLRTZKVlBSWGRZYngwM19ETHFCUGtIbU1yZXVpWGtiVkFMb1FuVlNacjFtYm9ENTlTbEY3ZDR3a0tyWjdNVGlCQlZydzhPa25weXV1SG84SUNIbGJORnFWLVFCWWJLZlBGQVROaXNOU29oVnFhdmloQ2MtWGc?oc=5",
-    "date": "2026-12-29"
-   },
-   {
-    "publisher": "voz.us",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkU1YW94Y1kxdzlwRExidGxka2JON2Jjd3JCc1N2SXJIS1czMkVTNWd2LWM2YWFVZlRfUlctZEE1djdYbEtsRkZTdEc2ZHJXeXNjNjFVZUU5NDdqbUpQY1dMWHk4dU9JNzJheF9nZldrdHBnb2xJamhOOU5iVUp3S2taRFZZVzJXMUp1aUVrUEprdmlTdXFqMTdCczVFM3V0NlNnZ0NxWklSYjhFUk1FN0J3UFJnYnFNd3RxN2YzN2NvZm5KUjV6M0loZEEtUXEzZUE?oc=5",
-    "date": "2026-12-29"
-   },
-   {
-    "publisher": "Azat TV",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUpRUVR2VWRkNTdCV24yYXNLTzM0cHpONV9XVlBQeGhnaUd6MXdEelNTTUFUVGh6eUpOVmRBREtXLWJXRC1FWDB1SXZzTHpveVU3Y0ZObWRwOVBjT1Q1ZmVxLVplLUliNWc3Rzdac3Vkd3pEMkRvRUM5VUM1TW02M04xZG40c1cx?oc=5",
-    "date": "2026-12-30"
-   },
-   {
-    "publisher": "International Business Times UK",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWNoOG56ZVltV2dNSUpleGRwblhxLTN5aXVOd2xQb29wd3JVb1gtSXA3am5mcDNtU0JUWnYyYWx6dXB5WTVuRnl5Vy1RLUpmeGpWR0pqSWpYdDR2UDd6NXBacjA1UEN2WDR3ODFnVnhyVndYVzRXMzBrdGRTbGJDR1hXN0I?oc=5",
-    "date": "2026-12-30"
-   },
-   {
-    "publisher": "SSBCrack",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGNNdktEbllpYkJqVGx3YlRoSHdBZ3pkVzAyZUY3Tk1ZRzRoQkRiVjlvY2ZnT2wweWhaTHpzWk9nMHkzb2M2QmI1Skt2RkFQdFdGYWxHVDhnX0cyYXg0UEZnU2JUdF9sQVBCSTdWNVVUVFRkczRJekUwRWtYTlRDaXBoX0lqYUVia3VybHFtTEM?oc=5",
-    "date": "2026-12-30"
-   },
-   {
-    "publisher": "CBS News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2FHN1JOUXFldFVWaDN6YlE4bUF2YjZ0NWEtUmhKdHByZ0NMOHpFb1BxZGJpdUJFWHRIcEhVVms4amV0SmtSY0FiYXZ0aFplcVdDVEQwM1pMUVVreU5MR2NvVGpUT0FHX1pNbVB2SXNVQi1yVU9rcExZYmdlakVkdUk2aE81bnpRalFCS2ZfUUJfT0x4TWFVekU5SU5PNXllOGZKZkJwQUdtbnlnZTNlMVcyc1ZpemRjUkZleUhUUGs3UQ?oc=5",
-    "date": "2026-12-29"
-   }
-  ],
-  "article": {
-   "tried": true,
-   "read_on": "2026-12-30",
-   "event_date": "2026-12-26",
-   "event_date_quality": "approximate",
-   "read": true,
-   "kind": "Incident",
-   "lead": "MIAMI — A federal court has officially revoked the U.S. citizenship of Victor Manuel Rocha, a former American ambassador serving a 15-year prison sentence for secretly working as an agent of Cuba’s communist regime, the Justice Department announced Tuesday.",
-   "categories": [
-    "Citizenship and naturalisation"
-   ],
-   "countries": [
-    "United States",
-    "Cuba",
-    "Colombia",
-    "Bolivia"
-   ],
-   "airports": [],
-   "document_types": [],
-   "documents_count": 0,
-   "people_count": 0,
-   "weight_kg": 0,
-   "origin": "",
-   "destination": "Bolivia",
-   "terms": [],
-   "agencies": [],
-   "outcome": "Convicted",
-   "transport": "",
-   "location": {
-    "cities": [
-     "Florida (United States)",
-     "Miami (United States)"
-    ],
-    "ports": [],
-    "crossings": []
-   },
-   "summary_text": "MIAMI — A federal court has officially revoked the U.S. citizenship of Victor Manuel Rocha, a former American ambassador serving a 15-year prison sentence for secretly working as an agent of Cuba’s communist regime, the Justice Department announced Tuesday. District Court for the Southern District of Florida entered the judgment Monday, revoking Rocha’s naturalization nearly five decades after he obtained American citizenship in 1978.",
-   "exploitation": [],
-   "victim_assistance": false,
-   "v": 7,
-   "sentence": "15 year",
-   "specialist": [
-    [
-     "Citizenship / residence fraud",
-     [
-      [
-       "Programme involved",
-       "Naturalisation"
-      ],
-      [
-       "Application stage",
-       "After grant (revocation)"
-      ],
-      [
-       "Alleged misrepresentation",
-       ""
-      ],
-      [
-       "Documents involved",
-       ""
-      ],
-      [
-       "Administrative or court outcome",
-       "Citizenship or status revoked; Convicted"
-      ]
-     ]
-    ]
-   ],
-   "transit": [],
-   "interception": "",
-   "interception_country": "",
-   "nationality": [
-    "United States"
-   ],
-   "seizure_rows": [
-    [
-     "Substance / item (as reported)",
-     ""
-    ],
-    [
-     "Confirmation status",
-     ""
-    ],
-    [
-     "Quantity and unit (original)",
-     ""
-    ],
-    [
-     "Standardised quantity",
-     ""
-    ],
-    [
-     "Quantity qualifier",
-     ""
-    ],
-    [
-     "Concealment method",
-     ""
-    ],
-    [
-     "Concealment category",
-     ""
-    ],
-    [
-     "Shipment / transport type",
-     ""
-    ],
-    [
-     "Declared commodity",
-     ""
-    ],
-    [
-     "Cover load / goods used as cover",
-     ""
-    ],
-    [
-     "Origin",
-     ""
-    ],
-    [
-     "Transit",
-     ""
-    ],
-    [
-     "Destination",
-     "Bolivia"
-    ],
-    [
-     "Seizing agency",
-     ""
-    ],
-    [
-     "Other seized items",
-     ""
-    ],
-    [
-     "Insider signal (staff named as involved)",
-     ""
-    ],
-    [
-     "Reported valuation",
-     ""
-    ],
-    [
-     "Case development",
-     "Court outcome"
-    ]
-   ],
-   "seizures": []
-  },
-  "score": 0,
-  "level": "Low",
-  "reasons": [],
-  "home": false,
-  "region": true,
-  "event_id": "BWO-2026-15102",
-  "merged_ids": [
-   "BWO-2026-15109",
-   "BWO-2026-15114",
-   "BWO-2026-15133",
-   "BWO-2026-15205",
-   "BWO-2026-15246",
-   "BWO-2026-15299",
-   "BWO-2026-15351",
-   "BWO-2026-15360",
-   "BWO-2026-15365",
-   "BWO-2026-15381",
-   "BWO-2026-15424",
-   "BWO-2026-15485",
-   "BWO-2026-15522",
-   "BWO-2026-15524",
-   "BWO-2026-15530",
-   "BWO-2026-15569",
-   "BWO-2026-15736",
-   "BWO-2026-15760"
-  ],
-  "primary_category": "Citizenship and naturalisation",
-  "tags": [],
-  "groups": [
-   "Citizenship & Residence"
-  ],
-  "published": "2026-12-29",
-  "event_date": "2026-12-26",
-  "event_date_quality": "approximate",
-  "location": {
-   "cities": [
-    "Florida (United States)",
-    "Miami (United States)"
-   ],
-   "ports": [],
-   "crossings": []
-  },
-  "transport_mode": "",
-  "outcome": "Convicted",
-  "outcome_note": "",
-  "agencies": [],
-  "summary_text": "MIAMI — A federal court has officially revoked the U.S. citizenship of Victor Manuel Rocha, a former American ambassador serving a 15-year prison sentence for secretly working as an agent of Cuba’s communist regime, the Justice Department announced Tuesday. District Court for the Southern District of Florida entered the judgment Monday, revoking Rocha’s naturalization nearly five decades after he obtained American citizenship in 1978.",
-  "caribbean_connection": [
-   "Occurred in or named: Cuba"
-  ],
-  "jamaica_connection": [],
-  "specialist": [
-   [
-    "Citizenship / residence fraud",
-    [
-     [
-      "Programme involved",
-      "Naturalisation"
-     ],
-     [
-      "Application stage",
-      "After grant (revocation)"
-     ],
-     [
-      "Alleged misrepresentation",
-      ""
-     ],
-     [
-      "Documents involved",
-      ""
-     ],
-     [
-      "Administrative or court outcome",
-      "Citizenship or status revoked; Convicted"
-     ]
-    ]
-   ]
-  ],
-  "nationality": [
-   "United States"
-  ],
-  "corrections": [
-   {
-    "field": "several",
-    "from": "headline only",
-    "to": "facts taken from the full article",
-    "by": "automatic",
-    "date": "2026-12-30"
-   }
-  ],
-  "review_uncertainty": "",
-  "seizure_background": false,
-  "review_seizure": {},
-  "review_status": "Automatically collected",
-  "journey": {
-   "origin": "",
-   "transit": [],
-   "destination": "Bolivia",
-   "interception": "",
-   "interception_country": "",
-   "completeness": "Partial",
-   "basis": "Explicitly stated in article",
-   "text": "Destination: Bolivia; origin not reported"
-  },
-  "source_panel": {
-   "sources": [
-    {
-     "publisher": "Sahara Reporters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUMzWkFOdW9obXhQNDZEV2FsbDRfTXdGeWdmU3RnZEZNWVRaaGdGcnZYdFFNOFJLN1p6ZG1lcHM3SUJMM2k1WlhEODRvUE9WVkNvYXZ3cW5Zc3NIVEpfeFlHVTVKTlFiVFR0S3c0WmxBdkF0Vi1oWjdJVUZSY2JRVmtzVWswWF8xT0RIRV9vaVVPWlNLWFoxRmNDTWJGVFlYY0k3eVBrbHZmeWVuS1cyTFRhMEI?oc=5",
-     "date": "2026-12-29",
-     "type": "News report",
-     "role": "Original (earliest found)",
-     "lang": "English"
-    },
-    {
-     "publisher": "The New York Times",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU28tLXVZUDV6SGVJUjlsMHdPUmhaZHRuOHViZXl1aHduS3VIT3NqZm5KVWN4LTl6N2JFRi1sNnY1c3I4WF9vdHNfd3NTNmI4Y0p3eTZsMkFhTThweGdsTG9fSlNUR0ZlRDFpUHFqbnExWUl5aUxTSHVJcUs3dEhUREUwZUtaOWJKbXVvMkdxUWNia1B0Mk5LbGd1UFBMbVhQbmVV?oc=5",
-     "date": "2026-12-29",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Florida’s Voice",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkx2ZVo2eU5zOUpESERwZm5la1BTbFNsRU1iV2pFRkFjM2lNZ1FLRTZKVlBSWGRZYngwM19ETHFCUGtIbU1yZXVpWGtiVkFMb1FuVlNacjFtYm9ENTlTbEY3ZDR3a0tyWjdNVGlCQlZydzhPa25weXV1SG84SUNIbGJORnFWLVFCWWJLZlBGQVROaXNOU29oVnFhdmloQ2MtWGc?oc=5",
-     "date": "2026-12-29",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "voz.us",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkU1YW94Y1kxdzlwRExidGxka2JON2Jjd3JCc1N2SXJIS1czMkVTNWd2LWM2YWFVZlRfUlctZEE1djdYbEtsRkZTdEc2ZHJXeXNjNjFVZUU5NDdqbUpQY1dMWHk4dU9JNzJheF9nZldrdHBnb2xJamhOOU5iVUp3S2taRFZZVzJXMUp1aUVrUEprdmlTdXFqMTdCczVFM3V0NlNnZ0NxWklSYjhFUk1FN0J3UFJnYnFNd3RxN2YzN2NvZm5KUjV6M0loZEEtUXEzZUE?oc=5",
-     "date": "2026-12-29",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "CBS News",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2FHN1JOUXFldFVWaDN6YlE4bUF2YjZ0NWEtUmhKdHByZ0NMOHpFb1BxZGJpdUJFWHRIcEhVVms4amV0SmtSY0FiYXZ0aFplcVdDVEQwM1pMUVVreU5MR2NvVGpUT0FHX1pNbVB2SXNVQi1yVU9rcExZYmdlakVkdUk2aE81bnpRalFCS2ZfUUJfT0x4TWFVekU5SU5PNXllOGZKZkJwQUdtbnlnZTNlMVcyc1ZpemRjUkZleUhUUGs3UQ?oc=5",
-     "date": "2026-12-29",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "Azat TV",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUpRUVR2VWRkNTdCV24yYXNLTzM0cHpONV9XVlBQeGhnaUd6MXdEelNTTUFUVGh6eUpOVmRBREtXLWJXRC1FWDB1SXZzTHpveVU3Y0ZObWRwOVBjT1Q1ZmVxLVplLUliNWc3Rzdac3Vkd3pEMkRvRUM5VUM1TW02M04xZG40c1cx?oc=5",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "International Business Times UK",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWNoOG56ZVltV2dNSUpleGRwblhxLTN5aXVOd2xQb29wd3JVb1gtSXA3am5mcDNtU0JUWnYyYWx6dXB5WTVuRnl5Vy1RLUpmeGpWR0pqSWpYdDR2UDd6NXBacjA1UEN2WDR3ODFnVnhyVndYVzRXMzBrdGRTbGJDR1hXN0I?oc=5",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    },
-    {
-     "publisher": "SSBCrack",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGNNdktEbllpYkJqVGx3YlRoSHdBZ3pkVzAyZUY3Tk1ZRzRoQkRiVjlvY2ZnT2wweWhaTHpzWk9nMHkzb2M2QmI1Skt2RkFQdFdGYWxHVDhnX0cyYXg0UEZnU2JUdF9sQVBCSTdWNVVUVFRkczRJekUwRWtYTlRDaXBoX0lqYUVia3VybHFtTEM?oc=5",
-     "date": "2026-12-30",
-     "type": "News report",
-     "role": "Republished (same headline)",
-     "lang": "English"
-    }
-   ],
-   "type": "News report",
-   "language": "English",
-   "supporting": 7,
-   "independent": 1,
-   "relationship": "1 independent source; 7 republications of the same report (not counted as separate confirmations)"
-  },
-  "uncertainty": [
-   "Journey only partly stated"
-  ],
-  "last_updated": "2026-12-30",
-  "related": [
-   "BWO-2026-15221",
-   "BWO-2026-14929",
-   "BWO-2026-14926"
-  ],
-  "lead": "MIAMI — A federal court has officially revoked the U.S. citizenship of Victor Manuel Rocha, a former American ambassador serving a 15-year prison sentence for secretly working as an agent of Cuba’s communist regime, the Justice Department announced Tuesday."
- },
- {
   "title": "Le Congo confirme l’exemption de visa pour les Africains et donne son feu vert à l’e-Visa et à l’ETA",
   "summary": "",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYURGd1lwVHB3aEVuWnlwejdMOG81SzBkTFFfZ3pPdC1nWlBfRHMwS3kzcFF1bGF0VEV0NnN1TE1QMVhqODl1TmZ1WVZmNkJQQ056UUpsSEZ1TWtJeW9DVU1iMXpPdXE4SF9kclpVTTByLUpJb2VGYlJiSG1GbldDT0dSdmxWTTVXeEluUHJlR0Y4eDV4bVlzRHd3U0hoc09uejV6ZU00WjRUS0haakZqcmhtUVlucjRlYURIVg?oc=5",
@@ -108784,7 +107752,6 @@
   ],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15102",
    "BWO-2026-14926"
   ]
  },
@@ -109541,11 +108508,17 @@
   "id": "3b1f5f7a606e",
   "first_seen": "2026-12-30",
   "other_sources": [
+   "Azat TV",
+   "CBS News",
    "Florida’s Voice",
+   "International Business Times UK",
    "Just The News",
+   "SSBCrack",
    "Sahara Reporters",
+   "The New York Times",
    "bsinews.id",
    "cwibc.co.id",
+   "voz.us",
    "www.suaralandak.co.id"
   ],
   "sources": [
@@ -109585,6 +108558,36 @@
    {
     "publisher": "Florida’s Voice",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNkx2ZVo2eU5zOUpESERwZm5la1BTbFNsRU1iV2pFRkFjM2lNZ1FLRTZKVlBSWGRZYngwM19ETHFCUGtIbU1yZXVpWGtiVkFMb1FuVlNacjFtYm9ENTlTbEY3ZDR3a0tyWjdNVGlCQlZydzhPa25weXV1SG84SUNIbGJORnFWLVFCWWJLZlBGQVROaXNOU29oVnFhdmloQ2MtWGc?oc=5",
+    "date": "2026-12-29"
+   },
+   {
+    "publisher": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU28tLXVZUDV6SGVJUjlsMHdPUmhaZHRuOHViZXl1aHduS3VIT3NqZm5KVWN4LTl6N2JFRi1sNnY1c3I4WF9vdHNfd3NTNmI4Y0p3eTZsMkFhTThweGdsTG9fSlNUR0ZlRDFpUHFqbnExWUl5aUxTSHVJcUs3dEhUREUwZUtaOWJKbXVvMkdxUWNia1B0Mk5LbGd1UFBMbVhQbmVV?oc=5",
+    "date": "2026-12-29"
+   },
+   {
+    "publisher": "voz.us",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkU1YW94Y1kxdzlwRExidGxka2JON2Jjd3JCc1N2SXJIS1czMkVTNWd2LWM2YWFVZlRfUlctZEE1djdYbEtsRkZTdEc2ZHJXeXNjNjFVZUU5NDdqbUpQY1dMWHk4dU9JNzJheF9nZldrdHBnb2xJamhOOU5iVUp3S2taRFZZVzJXMUp1aUVrUEprdmlTdXFqMTdCczVFM3V0NlNnZ0NxWklSYjhFUk1FN0J3UFJnYnFNd3RxN2YzN2NvZm5KUjV6M0loZEEtUXEzZUE?oc=5",
+    "date": "2026-12-29"
+   },
+   {
+    "publisher": "Azat TV",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUpRUVR2VWRkNTdCV24yYXNLTzM0cHpONV9XVlBQeGhnaUd6MXdEelNTTUFUVGh6eUpOVmRBREtXLWJXRC1FWDB1SXZzTHpveVU3Y0ZObWRwOVBjT1Q1ZmVxLVplLUliNWc3Rzdac3Vkd3pEMkRvRUM5VUM1TW02M04xZG40c1cx?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "publisher": "International Business Times UK",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWNoOG56ZVltV2dNSUpleGRwblhxLTN5aXVOd2xQb29wd3JVb1gtSXA3am5mcDNtU0JUWnYyYWx6dXB5WTVuRnl5Vy1RLUpmeGpWR0pqSWpYdDR2UDd6NXBacjA1UEN2WDR3ODFnVnhyVndYVzRXMzBrdGRTbGJDR1hXN0I?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "publisher": "SSBCrack",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGNNdktEbllpYkJqVGx3YlRoSHdBZ3pkVzAyZUY3Tk1ZRzRoQkRiVjlvY2ZnT2wweWhaTHpzWk9nMHkzb2M2QmI1Skt2RkFQdFdGYWxHVDhnX0cyYXg0UEZnU2JUdF9sQVBCSTdWNVVUVFRkczRJekUwRWtYTlRDaXBoX0lqYUVia3VybHFtTEM?oc=5",
+    "date": "2026-12-30"
+   },
+   {
+    "publisher": "CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2FHN1JOUXFldFVWaDN6YlE4bUF2YjZ0NWEtUmhKdHByZ0NMOHpFb1BxZGJpdUJFWHRIcEhVVms4amV0SmtSY0FiYXZ0aFplcVdDVEQwM1pMUVVreU5MR2NvVGpUT0FHX1pNbVB2SXNVQi1yVU9rcExZYmdlakVkdUk2aE81bnpRalFCS2ZfUUJfT0x4TWFVekU5SU5PNXllOGZKZkJwQUdtbnlnZTNlMVcyc1ZpemRjUkZleUhUUGs3UQ?oc=5",
     "date": "2026-12-29"
    }
   ],
@@ -109760,7 +108763,26 @@
   "merged_ids": [
    "BWO-2026-14937",
    "BWO-2026-14960",
-   "BWO-2026-14967"
+   "BWO-2026-14967",
+   "BWO-2026-15102",
+   "BWO-2026-15109",
+   "BWO-2026-15114",
+   "BWO-2026-15133",
+   "BWO-2026-15205",
+   "BWO-2026-15246",
+   "BWO-2026-15299",
+   "BWO-2026-15351",
+   "BWO-2026-15360",
+   "BWO-2026-15365",
+   "BWO-2026-15381",
+   "BWO-2026-15424",
+   "BWO-2026-15485",
+   "BWO-2026-15522",
+   "BWO-2026-15524",
+   "BWO-2026-15530",
+   "BWO-2026-15569",
+   "BWO-2026-15736",
+   "BWO-2026-15760"
   ],
   "primary_category": "Citizenship and naturalisation",
   "tags": [],
@@ -109902,19 +108924,67 @@
      "type": "News report",
      "role": "Republished (same headline)",
      "lang": "English"
+    },
+    {
+     "publisher": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU28tLXVZUDV6SGVJUjlsMHdPUmhaZHRuOHViZXl1aHduS3VIT3NqZm5KVWN4LTl6N2JFRi1sNnY1c3I4WF9vdHNfd3NTNmI4Y0p3eTZsMkFhTThweGdsTG9fSlNUR0ZlRDFpUHFqbnExWUl5aUxTSHVJcUs3dEhUREUwZUtaOWJKbXVvMkdxUWNia1B0Mk5LbGd1UFBMbVhQbmVV?oc=5",
+     "date": "2026-12-29",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "voz.us",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkU1YW94Y1kxdzlwRExidGxka2JON2Jjd3JCc1N2SXJIS1czMkVTNWd2LWM2YWFVZlRfUlctZEE1djdYbEtsRkZTdEc2ZHJXeXNjNjFVZUU5NDdqbUpQY1dMWHk4dU9JNzJheF9nZldrdHBnb2xJamhOOU5iVUp3S2taRFZZVzJXMUp1aUVrUEprdmlTdXFqMTdCczVFM3V0NlNnZ0NxWklSYjhFUk1FN0J3UFJnYnFNd3RxN2YzN2NvZm5KUjV6M0loZEEtUXEzZUE?oc=5",
+     "date": "2026-12-29",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY2FHN1JOUXFldFVWaDN6YlE4bUF2YjZ0NWEtUmhKdHByZ0NMOHpFb1BxZGJpdUJFWHRIcEhVVms4amV0SmtSY0FiYXZ0aFplcVdDVEQwM1pMUVVreU5MR2NvVGpUT0FHX1pNbVB2SXNVQi1yVU9rcExZYmdlakVkdUk2aE81bnpRalFCS2ZfUUJfT0x4TWFVekU5SU5PNXllOGZKZkJwQUdtbnlnZTNlMVcyc1ZpemRjUkZleUhUUGs3UQ?oc=5",
+     "date": "2026-12-29",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "Azat TV",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdUpRUVR2VWRkNTdCV24yYXNLTzM0cHpONV9XVlBQeGhnaUd6MXdEelNTTUFUVGh6eUpOVmRBREtXLWJXRC1FWDB1SXZzTHpveVU3Y0ZObWRwOVBjT1Q1ZmVxLVplLUliNWc3Rzdac3Vkd3pEMkRvRUM5VUM1TW02M04xZG40c1cx?oc=5",
+     "date": "2026-12-30",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "International Business Times UK",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQWNoOG56ZVltV2dNSUpleGRwblhxLTN5aXVOd2xQb29wd3JVb1gtSXA3am5mcDNtU0JUWnYyYWx6dXB5WTVuRnl5Vy1RLUpmeGpWR0pqSWpYdDR2UDd6NXBacjA1UEN2WDR3ODFnVnhyVndYVzRXMzBrdGRTbGJDR1hXN0I?oc=5",
+     "date": "2026-12-30",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
+    },
+    {
+     "publisher": "SSBCrack",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNGNNdktEbllpYkJqVGx3YlRoSHdBZ3pkVzAyZUY3Tk1ZRzRoQkRiVjlvY2ZnT2wweWhaTHpzWk9nMHkzb2M2QmI1Skt2RkFQdFdGYWxHVDhnX0cyYXg0UEZnU2JUdF9sQVBCSTdWNVVUVFRkczRJekUwRWtYTlRDaXBoX0lqYUVia3VybHFtTEM?oc=5",
+     "date": "2026-12-30",
+     "type": "News report",
+     "role": "Republished (same headline)",
+     "lang": "English"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 6,
+   "supporting": 12,
    "independent": 1,
-   "relationship": "1 independent source; 6 republications of the same report (not counted as separate confirmations)"
+   "relationship": "1 independent source; 12 republications of the same report (not counted as separate confirmations)"
   },
   "uncertainty": [],
   "related": [
    "BWO-2026-15221",
-   "BWO-2026-15102",
-   "BWO-2026-14929"
+   "BWO-2026-14929",
+   "BWO-2026-14895"
   ]
  },
  {
@@ -112600,9 +111670,9 @@
   "uncertainty": [],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15789",
-   "BWO-2026-15757",
-   "BWO-2026-15062"
+   "BWO-2026-15062",
+   "BWO-2026-15046",
+   "BWO-2026-15033"
   ]
  },
  {
@@ -119346,7 +118416,6 @@
   "uncertainty": [],
   "last_updated": "2026-12-30",
   "related": [
-   "BWO-2026-15102",
    "BWO-2026-14926",
    "BWO-2026-13547"
   ],
@@ -1072067,12 +1071136,6 @@
     "field": "countries",
     "from": [
      "Ecuador",
-     "Colombia",
-     "Turkey",
-     "Netherlands",
-     "Portugal",
-     "Spain",
-     "Italy",
      "Dominican Republic"
     ],
     "to": [
@@ -1093814,14 +1092877,14 @@
    },
    {
     "field": "origin",
-    "from": "Mexico",
+    "from": "Not reported",
     "to": "Mexico",
     "by": "RR",
     "date": "2026-12-08"
    },
    {
     "field": "destination",
-    "from": "United States",
+    "from": "Mexico",
     "to": "United States",
     "by": "RR",
     "date": "2026-12-08"
@@ -1113542,13 +1112605,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Cayman News Service",
+     "url": "https://caymannewsservice.com/2026/11/suspected-smugglers-charged-over-ganja-and-cocaine/",
+     "date": "2026-11-26",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-2425: Suspected smugglers charged over ganja and cocaine (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-2425"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425"
   },
   "uncertainty": [
    "Exact November date not given; where the boat came from is not stated",
@@ -1113569,9 +1112641,10 @@
    "BWO-2026-2425",
    "BWO-2026-2425",
    "BWO-2026-2425",
+   "BWO-2026-2425",
    "BWO-2026-2425"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425, BWO-2026-2425",
   "interception": "Cayman Islands",
   "insider_roles": [],
   "substances": [
@@ -1358894,10 +1357967,10 @@
   ],
   "summary_text": "KINGSTON, Jamaica – The Jamaica Constabulary Force (JCF) says it has arrested 13 Haitians, including a minor, for suspected breaches of the Aliens Act during targeted operations in Trelawny, north-west of here, on Sunday. The JCF said that its Firearms and Narcotics Investigation Division (FNID) carried out the arrests as part of intensified efforts to protect Jamaica’s borders and enforce immigration laws.",
   "caribbean_connection": [
-   "Destination (Jamaica)"
+   "Occurred in or named: Jamaica"
   ],
   "jamaica_connection": [
-   "Journey bound for Jamaica"
+   "Jamaica or a Jamaica place named in the report (role not stated)"
   ],
   "specialist": [],
   "nationality": [
@@ -1358924,7 +1357997,6 @@
      "Drug trafficking",
      "Firearms and ammunition",
      "Immigration enforcement",
-     "Irregular migration",
      "Visa and entry policy"
     ],
     "to": [
@@ -1358936,7 +1358008,7 @@
    },
    {
     "field": "destination",
-    "from": "Jamaica",
+    "from": "Not reported",
     "to": "Jamaica",
     "by": "Tiffany",
     "date": "2026-12-10"
@@ -1358977,13 +1358049,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "Limapagi",
+     "url": "https://www.limapagi.id/en/jamaica-haitians-border-security-arrests",
+     "date": "2026-12-01",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-4044: Jamaica Arrests 13 Haitians Amid Rising Border Security Concerns (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-4044"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044"
   },
   "uncertainty": [
    "The site counts 3 people (the bar group); 13 were arrested. Firearms and gang points came from the unit's name, not the facts. Where they set out from is not stated",
@@ -1359004,9 +1358085,10 @@
    "BWO-2026-4044",
    "BWO-2026-4044",
    "BWO-2026-4044",
+   "BWO-2026-4044",
    "BWO-2026-4044"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044, BWO-2026-4044",
   "arrival": [
    "Haiti"
   ],
@@ -1627400,9 +1626482,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-11-26",
   "related": [
-   "BWO-2026-15789",
-   "BWO-2026-15757",
-   "BWO-2026-15033"
+   "BWO-2026-15033",
+   "BWO-2026-15098",
+   "BWO-2026-15062"
   ],
   "specialist": [
    [
@@ -1693389,9 +1692471,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-11-29",
   "related": [
-   "BWO-2026-15757",
-   "BWO-2026-15789",
-   "BWO-2026-15033"
+   "BWO-2026-15033",
+   "BWO-2026-14918",
+   "BWO-2026-2179"
   ],
   "specialist": [
    [
@@ -1796375,13 +1795457,22 @@
      "type": "News report",
      "role": "Original (earliest found)",
      "lang": "English"
+    },
+    {
+     "publisher": "WIOD",
+     "url": "https://wiod.iheart.com/alternate/amp/2026-11-18-us-coast-guard-offloads-more-than-18-million-in-cocaine-at-miami-beach-station/",
+     "date": "2026-11-18",
+     "type": "News report",
+     "lang": "en",
+     "role": "Duplicate report BWO-2026-1369: U.S. Coast Guard Offloads More Than $18 Million in Cocaine at Miami Beach Station (marked by the reviewer, not counted)",
+     "duplicate_id": "BWO-2026-1369"
     }
    ],
    "type": "News report",
    "language": "English",
-   "supporting": 0,
+   "supporting": 1,
    "independent": 1,
-   "relationship": "Single source"
+   "relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369"
   },
   "uncertainty": [
    "Stopped at sea, not in Jamaica itself; where the boat came from and was going is not stated. No network or transit route named in the article"
@@ -1796401,9 +1795492,10 @@
    "BWO-2026-1369",
    "BWO-2026-1369",
    "BWO-2026-1369",
+   "BWO-2026-1369",
    "BWO-2026-1369"
   ],
-  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
+  "source_relationship": "Single source. Duplicates marked by the reviewer (not counted): BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369, BWO-2026-1369",
   "interception": "Jamaica",
   "insider_roles": [],
   "substances": [
@@ -1985203,9 +1984295,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-11-26",
   "related": [
-   "BWO-2026-15789",
-   "BWO-2026-15757",
-   "BWO-2026-15046"
+   "BWO-2026-15046",
+   "BWO-2026-15033",
+   "BWO-2026-14918"
   ],
   "specialist": [
    [
@@ -2043217,9 +2042309,9 @@
   "review_status": "Automatically collected",
   "last_updated": "2026-11-27",
   "related": [
-   "BWO-2026-15757",
-   "BWO-2026-15789",
-   "BWO-2026-15033"
+   "BWO-2026-15033",
+   "BWO-2026-14918",
+   "BWO-2026-2179"
   ],
   "specialist": [
    [
